@@ -1059,10 +1059,31 @@
         ],
         "count": 2
       }
+    },
+    "2026-11-30": {
+      "FMP": {
+        "attempts": [],
+        "count": 0
+      },
+      "ALPHA_VANTAGE": {
+        "attempts": [
+          {
+            "id": "WMT:income",
+            "at": "2026-11-30T21:23:57.785Z",
+            "status": "AVAILABLE"
+          },
+          {
+            "id": "WMT:balance",
+            "at": "2026-11-30T21:23:58.058Z",
+            "status": "PREMIUM_REQUIRED"
+          }
+        ],
+        "count": 2
+      }
     }
   },
   "cursor": {
     "FMP": 1,
-    "ALPHA_VANTAGE": 3
+    "ALPHA_VANTAGE": 4
   }
 }
