@@ -1,0 +1,71 @@
+name: Build isolated Margin Strategy Lab preview
+
+on:
+  push:
+    branches:
+      - feature/margin-strategy-lab-foundation
+    paths:
+      - "platform-app/**"
+      - ".github/workflows/build-margin-lab-preview.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: margin-strategy-lab-preview
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install dependencies
+        working-directory: platform-app
+        run: npm install --no-audit --no-fund
+      - name: Type-check, integration checks and build isolated preview
+        working-directory: platform-app
+        run: npm run build -- --base=/optioncrafted-tools-demo/margin-preview/
+      - name: Validate built preview
+        run: |
+          test -s platform-app/dist/index.html
+          grep -q '/optioncrafted-tools-demo/margin-preview/' platform-app/dist/index.html
+          grep -q 'margin-lab' platform-app/src/main.tsx
+      - name: Upload compiled preview artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: optioncrafted-margin-lab-preview
+          path: platform-app/dist
+          if-no-files-found: error
+      - name: Publish only margin-preview on main (never touch platform-preview)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            rm -rf margin-preview
+            mkdir -p margin-preview
+            cp -R platform-app/dist/. margin-preview/
+            touch margin-preview/.nojekyll
+            git add -A margin-preview
+            if git diff --cached --quiet; then
+              echo "Margin preview already current."
+              exit 0
+            fi
+            git commit -m "chore: publish isolated Margin Strategy Lab preview [skip ci]"
+            if git push origin HEAD:main; then
+              echo "Published isolated margin-preview without modifying platform-preview."
+              exit 0
+            fi
+            echo "Retrying main update after concurrent push."
+            sleep 2
+          done
+          echo "Could not publish isolated preview." >&2
+          exit 1
