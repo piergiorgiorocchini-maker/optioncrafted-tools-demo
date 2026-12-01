@@ -1,12 +1,12 @@
-import { useState } from "react";
+import { useState, type CSSProperties } from "react";
 import { TradierDisconnectedAdapter } from "../margin/tradierAdapter";
 import type { OptionSide } from "../margin/types";
 
 const adapter = new TradierDisconnectedAdapter();
-const frame: React.CSSProperties = { border: "1px solid #dfe5ec", borderRadius: 12, padding: 18, background: "#fff" };
-const muted: React.CSSProperties = { color: "#607184", fontSize: 13 };
-const input: React.CSSProperties = { width: "100%", padding: "10px 12px", borderRadius: 8, border: "1px solid #d1dce5", background: "#fff", color: "#223345" };
-const field: React.CSSProperties = { display: "grid", gap: 6, color: "#34465d", fontWeight: 600, fontSize: 13 };
+const frame: CSSProperties = { border: "1px solid #dfe5ec", borderRadius: 12, padding: 18, background: "#fff" };
+const muted: CSSProperties = { color: "#607184", fontSize: 13 };
+const input: CSSProperties = { width: "100%", padding: "10px 12px", borderRadius: 8, border: "1px solid #d1dce5", background: "#fff", color: "#223345" };
+const field: CSSProperties = { display: "grid", gap: 6, color: "#34465d", fontWeight: 600, fontSize: 13 };
 const empty = "Not available until Tradier or a manual source is connected";
 
 export function MarginStrategyLab() {
