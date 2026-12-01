@@ -1,4 +1,5 @@
 name: Publish standalone Margin Lab preview
+# Rebuild isolated demo scenario from feature/margin-strategy-lab-foundation
 
 on:
   push:
