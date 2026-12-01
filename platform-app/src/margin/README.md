@@ -36,3 +36,10 @@ redistribution rights need independent approval.
 Docs:
 - https://docs.tradier.com/brokerage-api/markets/get-options-chains
 - https://docs.tradier.com/account-details/get-account-balance
+
+## Dedicated preview deployment
+- Workflow: .github/workflows/build-margin-lab-preview.yml
+- Intended isolated URL after a successful GitHub Actions build:
+  https://piergiorgiorocchini-maker.github.io/optioncrafted-tools-demo/margin-preview/#/margin-lab
+- The existing platform-preview is not replaced; the branch remains separate.
+- Link is **not confirmed live** until compiled margin-preview/index.html appears on main.
