@@ -1,0 +1,68 @@
+name: Publish standalone Margin Lab preview
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/publish-margin-preview.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-standalone-margin-preview
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/margin-strategy-lab-foundation
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install dependencies
+        working-directory: platform-app
+        run: npm install --no-audit --no-fund
+      - name: Type-check and build
+        working-directory: platform-app
+        run: npm run build -- --base=/optioncrafted-tools-demo/margin-preview/
+      - name: Validate built preview
+        run: |
+          test -s platform-app/dist/index.html
+          grep -q '/optioncrafted-tools-demo/margin-preview/' platform-app/dist/index.html
+          grep -q 'margin-lab' platform-app/src/main.tsx
+      - name: Upload compiled preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: isolated-margin-lab-preview
+          path: platform-app/dist
+          if-no-files-found: error
+      - name: Publish isolated directory on main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            rm -rf margin-preview
+            mkdir -p margin-preview
+            cp -R platform-app/dist/. margin-preview/
+            touch margin-preview/.nojekyll
+            git add -A margin-preview
+            if git diff --cached --quiet; then
+              echo "No margin-preview changes."
+              exit 0
+            fi
+            git commit -m "chore: publish standalone Margin Lab preview [skip ci]"
+            if git push origin HEAD:main; then
+              echo "Isolated preview published."
+              exit 0
+            fi
+            sleep 2
+          done
+          exit 1
