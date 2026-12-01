@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OptionsCrafted · Margin Strategy Lab DEMO</title>
+<style>
+:root{color-scheme:light;font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;color:#203549;background:#f4f7fb}
+*{box-sizing:border-box}body{margin:0}.wrap{max-width:1220px;margin:auto;padding:20px 15px 70px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.brand{font-weight:800;letter-spacing:.03em;color:#173b62;font-size:16px}.tag{border:1px solid #e4c995;background:#fff8e9;color:#875b15;border-radius:20px;padding:5px 11px;font-size:11px;font-weight:800}
+h1{font-size:clamp(23px,3vw,34px);line-height:1.2;margin:5px 0 7px}h2{font-size:17px;margin:0 0 14px}p{margin:5px 0 0;color:#64758b}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.card{background:white;border:1px solid #e0e7ef;border-radius:13px;padding:19px;box-shadow:0 2px 6px #25405b07}
+.hero{background:#eaf3fb;border-color:#bad3e9}.hero strong{color:#144e7b}.hero p{font-size:13px}
+.params{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{font-weight:600;font-size:12px;color:#42566e;display:grid;gap:5px}
+input,select{width:100%;border:1px solid #d2dfea;border-radius:8px;padding:10px 11px;background:white;font-size:15px;color:#1c344b;min-width:0}
+input:focus{outline:2px solid #87b3dc;outline-offset:1px}
+.mini{font-size:12px;color:#66798f}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:15px 0}
+.stat{background:#f9fbfd;border:1px solid #dfe7ef;border-radius:11px;padding:15px;min-width:0}.stat .value{font-size:clamp(19px,2.4vw,27px);font-weight:800;color:#164e78;margin:6px 0}
+.row{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #e9eff4;padding:9px 0;font-size:13px}.row span{color:#687a8f}.row b{text-align:right}
+.fan{width:100%;display:block;height:auto;max-height:300px}button{border:1px solid #cbdced;background:white;border-radius:9px;padding:10px 14px;cursor:pointer;color:#1b4d79;font-weight:700}
+.warning{border:1px solid #e8d49e;background:#fffbef;border-radius:9px;padding:11px 13px;color:#765a20;font-size:12px;margin-top:12px}
+.sub{color:#62758a;font-size:12px;margin-top:8px}.status{border-top:1px solid #dfe7ef;padding-top:12px;margin-top:16px;color:#5e7489;font-size:12px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.params{grid-template-columns:1fr 1fr}.card{padding:14px}.stats{gap:7px}.stat{padding:10px}.stat .value{font-size:19px}.wrap{padding:13px 10px 50px}}
+</style></head>
+<body><main class="wrap">
+<div class="top"><div class="brand">OPTIONCRAFTED <span style="font-weight:500;color:#8192a3">/ PREMIUM TOOLS</span></div><span class="tag">DEMO · DATI IPOTETICI</span></div>
+<section class="card hero"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><div><div style="font-weight:800;font-size:12px;color:#1e6093;letter-spacing:.08em">MARGIN STRATEGY LAB</div><h1>SPY · Short Put a margine</h1><p>Simulazione interattiva di strike, volatilità, sizing e stress test. Nessun dato di mercato reale.</p></div><button id="reset">Ripristina esempio</button></div></section>
+<div class="grid" style="margin-top:15px">
+<section class="card"><h2>1 · Configurazione operazione</h2><div class="params">
+<label>Sottostante<select id="ticker"><option>SPY (demo)</option></select></label>
+<label>Strategia<select id="strategy"><option>Short put</option></select></label>
+<label>Prezzo SPY ipotetico ($)<input id="spot" type="number" min="1" step="1" value="600"></label>
+<label>Strike put ($)<input id="strike" type="number" min="1" step="1" value="540"></label>
+<label>Premio per azione ($)<input id="premium" type="number" min="0" step=".1" value="6.50"></label>
+<label>Scadenza (giorni)<input id="days" type="number" min="1" max="365" step="1" value="30"></label>
+<label>IV ipotetica (%)<input id="iv" type="number" min=".1" max="400" step=".5" value="25"></label>
+</div><p class="sub">Moltiplicatore ipotizzato: 100 azioni per contratto standard SPY. La IV serve esclusivamente al modello probabilistico.</p></section>
+<section class="card"><h2>2 · Capitale e sicurezza</h2><div class="params">
+<label>Capitale ($)<input id="capital" type="number" min="1" step="1000" value="100000"></label>
+<label>Allocazione massima (%)<input id="alloc" type="number" min="0" max="100" step=".1" value="33.33"></label>
+<label>Margine per contratto ($)<input id="margin" type="number" min="1" step="100" value="11000"></label>
+<label>Stress ribasso SPY (%)<input id="drop" type="number" min="0" max="99" step="1" value="20"></label>
+<label>Budget perdita stress (%)<input id="loss" type="number" min="0" max="100" step="1" value="10"></label>
+</div><div class="warning">Il margine di $11.000 è un'ipotesi modificabile, NON una richiesta Tradier. Il budget del 33,33% è una regola interna, non una garanzia contro margin call.</div></section>
+</div>
+<div class="stats">
+<div class="stat"><div class="mini">Contratti massimi</div><div class="value" id="qty">—</div><div class="mini">Minimo tra due limiti</div></div>
+<div class="stat"><div class="mini">Premio totale</div><div class="value" id="income">—</div><div class="mini">Solo se scadono OTM</div></div>
+<div class="stat"><div class="mini">Budget margine</div><div class="value" id="marginBudget">—</div><div class="mini">Capitale allocabile</div></div>
+<div class="stat"><div class="mini">Budget perdita</div><div class="value" id="lossBudget">—</div><div class="mini">Stress simulato</div></div>
+</div>
+<div class="grid">
+<section class="card"><h2>3 · Probability Fan</h2><p class="mini">Distribuzione lognormale · drift 0 · IV costante. Intervalli 10–90% (chiaro) e 25–75% (scuro).</p><svg id="chart" class="fan" viewBox="0 0 640 290" role="img" aria-label="Grafico a ventaglio di prezzi possibili, strike e break-even"></svg><div class="grid" style="gap:8px"><div class="stat"><span class="mini">Probabilità sotto strike</span><div class="value" id="pITM">—</div></div><div class="stat"><span class="mini">Probabilità di perdita a scadenza</span><div class="value" id="pLoss">—</div></div></div><p class="sub">Probabilità teoriche del modello, non frequenze empiriche né probabilità di liquidazione. Non sostituiscono le distribuzioni stagionali di Probability Station.</p></section>
+<section class="card"><h2>4 · Valutazione del rischio</h2><div id="riskRows"></div><div class="warning">Stress calcolato sul payoff a scadenza, non sul mark-to-market. Non modella richieste di margine intraday, variazioni della IV o liquidazioni forzate.</div></section>
+</div>
+<div class="card status"><strong>ADATTATORE TRADIER: DISCONNESSO</strong><p>Option chain, Greeks, IV reale, buying power e margini del broker non collegati. Nessun ordine e nessun dato riservato. Questa pagina è una demo standalone indipendente dalla piattaforma principale.</p></div>
+</main>
+<script>
+(()=>{"use strict";
+const defaults={spot:600,strike:540,premium:6.5,days:30,iv:25,capital:100000,alloc:33.33,margin:11000,drop:20,loss:10};
+const ids=Object.keys(defaults);
+const el=id=>document.getElementById(id);
+const $=n=>Number.isFinite(n)?n.toLocaleString("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}):"—";
+const percent=n=>Number.isFinite(n)?(100*n).toFixed(1)+"%":"—";
+const cdf=z=>{const x=Math.abs(z),t=1/(1+.2316419*x),a=.31938153*t-.356563782*t*t+1.781477937*t*t*t-1.821255978*t*t*t*t+1.330274429*t*t*t*t*t;const p=1-Math.exp(-x*x/2)/Math.sqrt(2*Math.PI)*a;return z>=0?p:1-p;};
+const g=()=>{const c={};for(const id of ids){c[id]=Number(el(id).value);if(!Number.isFinite(c[id]))return null;}if(c.spot<=0||c.strike<=0||c.premium<0||c.days<=0||c.days>365||c.iv<=0||c.iv>400||c.capital<=0||c.margin<=0||c.alloc<0||c.alloc>100||c.drop<0||c.drop>=100||c.loss<0||c.loss>100)return null;return c;};
+function plot(c){const svg=el("chart"),W=640,H=290,L=43,R=76,U=13,B=35,T=c.days,v=c.iv/100;
+const f=(t,z)=>c.spot*Math.exp(-.5*v*v*t/365+v*Math.sqrt(t/365)*z);
+const vals=[f(T,-2.05),f(T,2.05),c.strike,c.strike-c.premium,c.spot];const lo=Math.min(...vals)*.95,hi=Math.max(...vals)*1.05;
+const x=t=>L+(W-L-R)*t/T,y=p=>U+(H-U-B)*(hi-p)/(hi-lo);
+const line=z=>Array.from({length:45},(_,i)=>{const t=T*i/44;return(i?"L":"M")+x(t).toFixed(1)+","+y(f(t,z)).toFixed(1)}).join(" ");
+const band=(a,b)=>{let d=line(b);for(let i=44;i>=0;i--){const t=T*i/44;d+="L"+x(t).toFixed(1)+","+y(f(t,a)).toFixed(1)}return d+"Z"};
+const h=Array.from({length:5},(_,i)=>{const p=lo+(hi-lo)*i/4;return '<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(p)+'" y2="'+y(p)+'" stroke="#dce4ec"/><text x="'+(L-8)+'" y="'+(y(p)+4)+'" text-anchor="end" fill="#75869a" font-size="11">'+p.toFixed(0)+'</text>'}).join("");
+svg.innerHTML=h+'<path d="'+band(-1.645,1.645)+'" fill="#7aa6cb" fill-opacity=".19"/><path d="'+band(-.674,.674)+'" fill="#427eaf" fill-opacity=".25"/><path d="'+line(0)+'" fill="none" stroke="#1b5b91" stroke-width="2.4"/><line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(c.strike)+'" y2="'+y(c.strike)+'" stroke="#a9772e" stroke-width="1.7" stroke-dasharray="6 4"/><line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(c.strike-c.premium)+'" y2="'+y(c.strike-c.premium)+'" stroke="#b65d57" stroke-width="1.5" stroke-dasharray="3 5"/><text x="'+(W-R+5)+'" y="'+(y(c.strike)+4)+'" fill="#a9772e" font-size="11">Strike</text><text x="'+(W-R+5)+'" y="'+(y(c.strike-c.premium)+4)+'" fill="#b65d57" font-size="11">B/E</text><text x="'+L+'" y="'+(H-9)+'" fill="#6a7d91" font-size="12">Oggi</text><text x="'+(W-R)+'" y="'+(H-9)+'" text-anchor="end" fill="#6a7d91" font-size="12">Scadenza ('+T+' gg)</text>';
+}
+function update(){const c=g();if(!c){el("qty").textContent="Input non validi";el("income").textContent="—";el("marginBudget").textContent="—";el("lossBudget").textContent="—";el("riskRows").textContent="Correggi i parametri.";el("chart").innerHTML="";return;}
+const margBudget=c.capital*c.alloc/100,lossBudget=c.capital*c.loss/100,stressPrice=c.spot*(1-c.drop/100),lossPer=Math.max(0,(c.strike-stressPrice-c.premium)*100);
+const byMargin=Math.floor(margBudget/c.margin),byStress=lossPer>0?Math.floor(lossBudget/lossPer):Infinity,n=Math.max(0,Math.min(byMargin,byStress,100000)),prem=n*c.premium*100;
+const vol=c.iv/100,t=c.days/365;const itm=cdf((Math.log(c.strike/c.spot)+.5*vol*vol*t)/(vol*Math.sqrt(t))),breakEven=c.strike-c.premium;
+const pLoss=breakEven>0?cdf((Math.log(breakEven/c.spot)+.5*vol*vol*t)/(vol*Math.sqrt(t))):0;
+el("qty").textContent=String(n);el("income").textContent=$(prem);el("marginBudget").textContent=$(margBudget);el("lossBudget").textContent=$(lossBudget);el("pITM").textContent=percent(itm);el("pLoss").textContent=percent(pLoss);
+const pairs=[["Break-even",$(breakEven)],["Max contratti / margine",String(byMargin)],["Max contratti / stress",Number.isFinite(byStress)?String(byStress):"Senza vincolo"],["SPY nello scenario di stress",$(stressPrice)],["Perdita stress / contratto",$(lossPer)],["Perdita stress con "+n+" contratti",$(lossPer*n)],["Margine ipotetico utilizzato",$(n*c.margin)],["Perdita massima put a scadenza",$(Math.max(0,(c.strike-c.premium)*100*n))]];
+el("riskRows").innerHTML=pairs.map(([a,b])=>'<div class="row"><span>'+a+'</span><b>'+b+'</b></div>').join("");
+plot(c);
+}
+for(const id of ids)el(id).addEventListener("input",update);
+el("reset").addEventListener("click",()=>{for(const id of ids)el(id).value=defaults[id];update();});
+update();
+})();
+</script></body></html>
