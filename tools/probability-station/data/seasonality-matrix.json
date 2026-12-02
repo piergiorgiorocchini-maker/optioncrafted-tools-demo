@@ -2338,7 +2338,7 @@
         "February": -7.18,
         "March": -1.76,
         "April": 2.46,
-        "May": 15.42,
+        "May": 15.96,
         "June": 3.25,
         "July": 1.76,
         "August": 12.7,
@@ -2346,7 +2346,7 @@
         "October": -4.82,
         "November": 2.55,
         "December": -12.11,
-        "sum": 12.26
+        "sum": 12.8
       },
       {
         "year": 2017,
@@ -2386,7 +2386,7 @@
       "February": 0.72,
       "March": 0.5,
       "April": 1.33,
-      "May": 2.43,
+      "May": 2.48,
       "June": 0.36,
       "July": 5.77,
       "August": 1.67,
@@ -2532,39 +2532,39 @@
       },
       {
         "year": 2018,
-        "value": 52.83
+        "value": 53.37
       },
       {
         "year": 2019,
-        "value": 75.58
+        "value": 76.12
       },
       {
         "year": 2020,
-        "value": 91.21
+        "value": 91.76
       },
       {
         "year": 2021,
-        "value": 126.73
+        "value": 127.27
       },
       {
         "year": 2022,
-        "value": 136.52
+        "value": 137.06
       },
       {
         "year": 2023,
-        "value": 143.78
+        "value": 144.32
       },
       {
         "year": 2024,
-        "value": 150.97
+        "value": 151.51
       },
       {
         "year": 2025,
-        "value": 144.55
+        "value": 145.09
       },
       {
         "year": 2026,
-        "value": 169.33
+        "value": 169.88
       }
     ]
   },
@@ -4173,7 +4173,7 @@
         "February": 7.36,
         "March": -8.08,
         "April": -10.13,
-        "May": 2.09,
+        "May": 3.72,
         "June": -10.96,
         "July": 7.83,
         "August": -12.01,
@@ -4181,7 +4181,7 @@
         "October": -14.6,
         "November": 13.04,
         "December": -14.52,
-        "sum": -39.98
+        "sum": -38.35
       },
       {
         "year": 2017,
@@ -4221,7 +4221,7 @@
       "February": 6.32,
       "March": -0.59,
       "April": 0.46,
-      "May": 8.28,
+      "May": 8.43,
       "June": 7.27,
       "July": 2.5,
       "August": -2.12,
@@ -4367,39 +4367,39 @@
       },
       {
         "year": 2018,
-        "value": 71.39
+        "value": 73.02
       },
       {
         "year": 2019,
-        "value": 112.6
+        "value": 114.23
       },
       {
         "year": 2020,
-        "value": 169.9
+        "value": 171.52
       },
       {
         "year": 2021,
-        "value": 212.16
+        "value": 213.79
       },
       {
         "year": 2022,
-        "value": 186.68
+        "value": 188.31
       },
       {
         "year": 2023,
-        "value": 218.9
+        "value": 220.53
       },
       {
         "year": 2024,
-        "value": 229.93
+        "value": 231.56
       },
       {
         "year": 2025,
-        "value": 256.71
+        "value": 258.34
       },
       {
         "year": 2026,
-        "value": 321.22
+        "value": 322.85
       }
     ]
   },
@@ -4540,7 +4540,7 @@
         "February": -12.63,
         "March": -22.27,
         "April": 8.91,
-        "May": 26.78,
+        "May": 27.61,
         "June": 8.44,
         "July": 23.85,
         "August": 37.24,
@@ -4548,7 +4548,7 @@
         "October": -40.66,
         "November": 15.7,
         "December": -17.88,
-        "sum": 27.47
+        "sum": 28.31
       },
       {
         "year": 2017,
@@ -4588,7 +4588,7 @@
       "February": 0.25,
       "March": 1.54,
       "April": 8.12,
-      "May": 14.49,
+      "May": 14.56,
       "June": 5.68,
       "July": 13.74,
       "August": 3.94,
@@ -4734,39 +4734,39 @@
       },
       {
         "year": 2018,
-        "value": 195.16
+        "value": 195.99
       },
       {
         "year": 2019,
-        "value": 251.03
+        "value": 251.86
       },
       {
         "year": 2020,
-        "value": 335.49
+        "value": 336.32
       },
       {
         "year": 2021,
-        "value": 401.57
+        "value": 402.4
       },
       {
         "year": 2022,
-        "value": 356.13
+        "value": 356.96
       },
       {
         "year": 2023,
-        "value": 408.06
+        "value": 408.89
       },
       {
         "year": 2024,
-        "value": 370.5
+        "value": 371.33
       },
       {
         "year": 2025,
-        "value": 467.57
+        "value": 468.4
       },
       {
         "year": 2026,
-        "value": 581.45
+        "value": 582.28
       }
     ]
   },
@@ -5641,7 +5641,7 @@
         "February": 3.35,
         "March": -9.36,
         "April": 10.48,
-        "May": 3.94,
+        "May": 4.25,
         "June": 4.69,
         "July": 5.62,
         "August": 12.83,
@@ -5649,7 +5649,7 @@
         "October": -20.97,
         "November": 4.1,
         "December": -15.11,
-        "sum": -0.42
+        "sum": -0.12
       },
       {
         "year": 2017,
@@ -5689,7 +5689,7 @@
       "February": -2.08,
       "March": 2.02,
       "April": 6.89,
-      "May": 3.14,
+      "May": 3.17,
       "June": 2.84,
       "July": 6.29,
       "August": 1.37,
@@ -5835,39 +5835,39 @@
       },
       {
         "year": 2018,
-        "value": 67.36
+        "value": 67.66
       },
       {
         "year": 2019,
-        "value": 87.92
+        "value": 88.22
       },
       {
         "year": 2020,
-        "value": 146.55
+        "value": 146.86
       },
       {
         "year": 2021,
-        "value": 153.5
+        "value": 153.81
       },
       {
         "year": 2022,
-        "value": 105.2
+        "value": 105.51
       },
       {
         "year": 2023,
-        "value": 139.77
+        "value": 140.07
       },
       {
         "year": 2024,
-        "value": 168.29
+        "value": 168.59
       },
       {
         "year": 2025,
-        "value": 168.23
+        "value": 168.54
       },
       {
         "year": 2026,
-        "value": 184.84
+        "value": 185.15
       }
     ]
   },
@@ -6300,10 +6300,10 @@
         "July": 0,
         "August": 0,
         "September": 0,
-        "October": -7.83,
-        "November": 23.97,
+        "October": 163.56,
+        "November": 0,
         "December": 0,
-        "sum": 16.13
+        "sum": 163.56
       },
       {
         "year": 2022,
@@ -6428,8 +6428,8 @@
       "July": -4.83,
       "August": 0.47,
       "September": 2.17,
-      "October": -2.07,
-      "November": -1.56,
+      "October": 13.51,
+      "November": -3.74,
       "December": -2.38
     },
     "empirical10Y": {
@@ -6442,8 +6442,8 @@
       "July": 0,
       "August": 9.09,
       "September": 9.09,
-      "October": 9.09,
-      "November": 9.09,
+      "October": 18.18,
+      "November": 0,
       "December": 0
     },
     "bestMonth10Y": "Best M",
@@ -6510,10 +6510,10 @@
         "July": 0,
         "August": 0,
         "September": 0,
-        "October": -7.83,
-        "November": 23.97,
+        "October": 163.56,
+        "November": 0,
         "December": 0,
-        "sum": 16.13
+        "sum": 163.56
       },
       {
         "year": 2022,
@@ -6542,8 +6542,8 @@
       "July": -10.64,
       "August": 1.03,
       "September": 4.77,
-      "October": -4.55,
-      "November": -3.44,
+      "October": 29.72,
+      "November": -8.23,
       "December": -5.23
     },
     "empirical5Y": {
@@ -6556,8 +6556,8 @@
       "July": 0,
       "August": 20,
       "September": 20,
-      "October": 20,
-      "November": 20,
+      "October": 40,
+      "November": 0,
       "December": 0
     },
     "bestMonth5Y": "Best M",
@@ -6589,19 +6589,19 @@
       },
       {
         "year": 2023,
-        "value": 16.13
+        "value": 163.56
       },
       {
         "year": 2024,
-        "value": 106.18
+        "value": 253.61
       },
       {
         "year": 2025,
-        "value": 78.91
+        "value": 226.34
       },
       {
         "year": 2026,
-        "value": 187.68
+        "value": 335.11
       }
     ]
   },
@@ -7476,7 +7476,7 @@
         "February": 0.66,
         "March": -7.4,
         "April": -1.97,
-        "May": 8.06,
+        "May": 9.23,
         "June": -4.83,
         "July": -7.62,
         "August": -1.93,
@@ -7484,7 +7484,7 @@
         "October": -9.84,
         "November": 5.42,
         "December": 3.71,
-        "sum": -15.74
+        "sum": -14.57
       },
       {
         "year": 2017,
@@ -7524,7 +7524,7 @@
       "February": 0.25,
       "March": 0.14,
       "April": 4.8,
-      "May": 7.49,
+      "May": 7.6,
       "June": 2.76,
       "July": 2.59,
       "August": 1.07,
@@ -7670,39 +7670,39 @@
       },
       {
         "year": 2018,
-        "value": 40.01
+        "value": 41.18
       },
       {
         "year": 2019,
-        "value": 60.82
+        "value": 61.99
       },
       {
         "year": 2020,
-        "value": 107.22
+        "value": 108.39
       },
       {
         "year": 2021,
-        "value": 139.74
+        "value": 140.91
       },
       {
         "year": 2022,
-        "value": 127.31
+        "value": 128.48
       },
       {
         "year": 2023,
-        "value": 184.31
+        "value": 185.48
       },
       {
         "year": 2024,
-        "value": 258.74
+        "value": 259.91
       },
       {
         "year": 2025,
-        "value": 293.42
+        "value": 294.59
       },
       {
         "year": 2026,
-        "value": 300.74
+        "value": 301.91
       }
     ]
   },
@@ -9678,7 +9678,7 @@
         "February": 0.03,
         "March": 0.02,
         "April": 0.11,
-        "May": 0.15,
+        "May": 0.13,
         "June": -0.01,
         "July": 0.14,
         "August": 0.16,
@@ -9686,7 +9686,7 @@
         "October": 0.16,
         "November": 0.16,
         "December": 0.01,
-        "sum": 0.95
+        "sum": 0.93
       },
       {
         "year": 2017,
@@ -9872,39 +9872,39 @@
       },
       {
         "year": 2018,
-        "value": 1.45
+        "value": 1.43
       },
       {
         "year": 2019,
-        "value": 2.13
+        "value": 2.11
       },
       {
         "year": 2020,
-        "value": 2.33
+        "value": 2.31
       },
       {
         "year": 2021,
-        "value": 2.22
+        "value": 2.2
       },
       {
         "year": 2022,
-        "value": 3.07
+        "value": 3.05
       },
       {
         "year": 2023,
-        "value": 5.86
+        "value": 5.84
       },
       {
         "year": 2024,
-        "value": 7.77
+        "value": 7.74
       },
       {
         "year": 2025,
-        "value": 9.26
+        "value": 9.24
       },
       {
         "year": 2026,
-        "value": 11.13
+        "value": 11.11
       }
     ]
   },
@@ -10045,7 +10045,7 @@
         "February": 6.53,
         "March": -0.18,
         "April": 5.19,
-        "May": -2.83,
+        "May": -3.34,
         "June": -3.44,
         "July": 0.79,
         "August": -3.9,
@@ -10053,7 +10053,7 @@
         "October": -6.17,
         "November": 0.49,
         "December": -10.54,
-        "sum": -14.07
+        "sum": -14.58
       },
       {
         "year": 2017,
@@ -10093,7 +10093,7 @@
       "February": 1.28,
       "March": -0.48,
       "April": 3.76,
-      "May": 1.21,
+      "May": 1.16,
       "June": -0.17,
       "July": 3.21,
       "August": 1.33,
@@ -10239,39 +10239,39 @@
       },
       {
         "year": 2018,
-        "value": 35.24
+        "value": 34.73
       },
       {
         "year": 2019,
-        "value": 45.77
+        "value": 45.26
       },
       {
         "year": 2020,
-        "value": 78.1
+        "value": 77.6
       },
       {
         "year": 2021,
-        "value": 97.61
+        "value": 97.1
       },
       {
         "year": 2022,
-        "value": 80.48
+        "value": 79.98
       },
       {
         "year": 2023,
-        "value": 110.73
+        "value": 110.23
       },
       {
         "year": 2024,
-        "value": 128.39
+        "value": 127.89
       },
       {
         "year": 2025,
-        "value": 150.05
+        "value": 149.55
       },
       {
         "year": 2026,
-        "value": 121.43
+        "value": 120.92
       }
     ]
   },
@@ -10401,10 +10401,10 @@
         "July": 1.6,
         "August": 0,
         "September": 0,
-        "October": -8.47,
-        "November": 2.98,
-        "December": 14.37,
-        "sum": 22.98
+        "October": -36.91,
+        "November": 0,
+        "December": 0,
+        "sum": -22.81
       },
       {
         "year": 2018,
@@ -10465,9 +10465,9 @@
       "July": -0.18,
       "August": -0.07,
       "September": -1.87,
-      "October": 1.81,
-      "November": 1.85,
-      "December": -0.24
+      "October": -0.78,
+      "November": 1.58,
+      "December": -1.54
     },
     "empirical10Y": {
       "January": 18.18,
@@ -10480,8 +10480,8 @@
       "August": 36.36,
       "September": 27.27,
       "October": 45.45,
-      "November": 54.55,
-      "December": 18.18
+      "November": 45.45,
+      "December": 9.09
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -10610,35 +10610,35 @@
       },
       {
         "year": 2019,
-        "value": -37.93
+        "value": -83.72
       },
       {
         "year": 2020,
-        "value": -2.47
+        "value": -48.26
       },
       {
         "year": 2021,
-        "value": -7.43
+        "value": -53.22
       },
       {
         "year": 2022,
-        "value": 11.99
+        "value": -33.8
       },
       {
         "year": 2023,
-        "value": 16.3
+        "value": -29.49
       },
       {
         "year": 2024,
-        "value": 60.03
+        "value": 14.24
       },
       {
         "year": 2025,
-        "value": 50.82
+        "value": 5.03
       },
       {
         "year": 2026,
-        "value": 61.59
+        "value": 15.8
       }
     ]
   },
@@ -11880,7 +11880,7 @@
         "February": -6.83,
         "March": -6.36,
         "April": -1.42,
-        "May": 6.17,
+        "May": 8.65,
         "June": -11.1,
         "July": 7.47,
         "August": -2.88,
@@ -11888,7 +11888,7 @@
         "October": -21.02,
         "November": 10.67,
         "December": -10.44,
-        "sum": -35.73
+        "sum": -33.25
       },
       {
         "year": 2017,
@@ -11928,7 +11928,7 @@
       "February": 2.64,
       "March": 1.19,
       "April": 1.22,
-      "May": -0.05,
+      "May": 0.18,
       "June": 3.38,
       "July": 2.36,
       "August": 0.36,
@@ -12074,39 +12074,39 @@
       },
       {
         "year": 2018,
-        "value": 54.09
+        "value": 56.57
       },
       {
         "year": 2019,
-        "value": 66.41
+        "value": 68.89
       },
       {
         "year": 2020,
-        "value": 108.63
+        "value": 111.11
       },
       {
         "year": 2021,
-        "value": 112.12
+        "value": 114.6
       },
       {
         "year": 2022,
-        "value": 128.99
+        "value": 131.47
       },
       {
         "year": 2023,
-        "value": 129.65
+        "value": 132.13
       },
       {
         "year": 2024,
-        "value": 132.76
+        "value": 135.24
       },
       {
         "year": 2025,
-        "value": 170.27
+        "value": 172.75
       },
       {
         "year": 2026,
-        "value": 190.65
+        "value": 193.13
       }
     ]
   },
@@ -20694,9 +20694,9 @@
         "August": 0,
         "September": 0,
         "October": 0,
-        "November": 0,
-        "December": 0,
-        "sum": 0
+        "November": 4.01,
+        "December": -8.38,
+        "sum": -4.37
       },
       {
         "year": 2017,
@@ -20742,8 +20742,8 @@
       "August": 0.32,
       "September": -1.76,
       "October": 1.49,
-      "November": 1.71,
-      "December": -0.02
+      "November": 2.07,
+      "December": -0.78
     },
     "empirical10Y": {
       "January": 9.09,
@@ -20756,7 +20756,7 @@
       "August": 27.27,
       "September": 0,
       "October": 36.36,
-      "November": 54.55,
+      "November": 63.64,
       "December": 27.27
     },
     "bestMonth10Y": "Best M",
@@ -20882,39 +20882,39 @@
       },
       {
         "year": 2018,
-        "value": 0
+        "value": -4.37
       },
       {
         "year": 2019,
-        "value": 13.03
+        "value": 8.66
       },
       {
         "year": 2020,
-        "value": 24.82
+        "value": 20.45
       },
       {
         "year": 2021,
-        "value": 36.34
+        "value": 31.97
       },
       {
         "year": 2022,
-        "value": 41
+        "value": 36.63
       },
       {
         "year": 2023,
-        "value": 37.46
+        "value": 33.09
       },
       {
         "year": 2024,
-        "value": 39.4
+        "value": 35.03
       },
       {
         "year": 2025,
-        "value": 42.49
+        "value": 38.12
       },
       {
         "year": 2026,
-        "value": 69.55
+        "value": 65.18
       }
     ]
   },
@@ -22523,7 +22523,7 @@
         "February": 2.52,
         "March": 6.81,
         "April": -0.9,
-        "May": 2.42,
+        "May": 1.23,
         "June": -4.97,
         "July": -5.13,
         "August": 4.31,
@@ -22531,7 +22531,7 @@
         "October": -5.72,
         "November": 4.03,
         "December": -9.79,
-        "sum": -6.41
+        "sum": -7.6
       },
       {
         "year": 2017,
@@ -22571,7 +22571,7 @@
       "February": 1.29,
       "March": -4.02,
       "April": 1.64,
-      "May": -1.43,
+      "May": -1.54,
       "June": 0.81,
       "July": 1.67,
       "August": 2.45,
@@ -22717,39 +22717,39 @@
       },
       {
         "year": 2018,
-        "value": 24.15
+        "value": 22.97
       },
       {
         "year": 2019,
-        "value": 52.17
+        "value": 50.98
       },
       {
         "year": 2020,
-        "value": 93.06
+        "value": 91.88
       },
       {
         "year": 2021,
-        "value": 139.35
+        "value": 138.16
       },
       {
         "year": 2022,
-        "value": 92.72
+        "value": 91.53
       },
       {
         "year": 2023,
-        "value": 40.72
+        "value": 39.54
       },
       {
         "year": 2024,
-        "value": 0.26
+        "value": -0.93
       },
       {
         "year": 2025,
-        "value": 36.07
+        "value": 34.88
       },
       {
         "year": 2026,
-        "value": 30.43
+        "value": 29.24
       }
     ]
   },
@@ -23257,7 +23257,7 @@
         "February": -9.02,
         "March": -3.58,
         "April": 9.51,
-        "May": 8.24,
+        "May": 7.23,
         "June": -5.46,
         "July": 5.45,
         "August": -2.22,
@@ -23265,7 +23265,7 @@
         "October": -7.1,
         "November": -2.42,
         "December": -7.83,
-        "sum": -14.43
+        "sum": -15.44
       },
       {
         "year": 2017,
@@ -23305,7 +23305,7 @@
       "February": 1.97,
       "March": -1.43,
       "April": 2.96,
-      "May": 2.12,
+      "May": 2.03,
       "June": -0.52,
       "July": 0.28,
       "August": -0.94,
@@ -23451,39 +23451,39 @@
       },
       {
         "year": 2018,
-        "value": -23.95
+        "value": -24.96
       },
       {
         "year": 2019,
-        "value": -20.54
+        "value": -21.55
       },
       {
         "year": 2020,
-        "value": -23.3
+        "value": -24.31
       },
       {
         "year": 2021,
-        "value": -19.03
+        "value": -20.04
       },
       {
         "year": 2022,
-        "value": -5.97
+        "value": -6.98
       },
       {
         "year": 2023,
-        "value": -1.91
+        "value": -2.92
       },
       {
         "year": 2024,
-        "value": 13.07
+        "value": 12.06
       },
       {
         "year": 2025,
-        "value": 15.28
+        "value": 14.27
       },
       {
         "year": 2026,
-        "value": 34.95
+        "value": 33.94
       }
     ]
   },
@@ -25092,7 +25092,7 @@
         "February": -1.47,
         "March": -2.78,
         "April": -7.48,
-        "May": 5.28,
+        "May": 6.39,
         "June": -10.38,
         "July": 19.58,
         "August": 2.6,
@@ -25100,7 +25100,7 @@
         "October": -12.05,
         "November": 14.79,
         "December": -12.87,
-        "sum": -4.76
+        "sum": -3.64
       },
       {
         "year": 2017,
@@ -25140,7 +25140,7 @@
       "February": 2.3,
       "March": 3.42,
       "April": -0.65,
-      "May": -0.73,
+      "May": -0.63,
       "June": 0.38,
       "July": 4.17,
       "August": 0.68,
@@ -25286,39 +25286,39 @@
       },
       {
         "year": 2018,
-        "value": 16.68
+        "value": 17.8
       },
       {
         "year": 2019,
-        "value": 30.38
+        "value": 31.5
       },
       {
         "year": 2020,
-        "value": 73.15
+        "value": 74.27
       },
       {
         "year": 2021,
-        "value": 106.38
+        "value": 107.5
       },
       {
         "year": 2022,
-        "value": 86.76
+        "value": 87.88
       },
       {
         "year": 2023,
-        "value": 106.46
+        "value": 107.58
       },
       {
         "year": 2024,
-        "value": 110.84
+        "value": 111.96
       },
       {
         "year": 2025,
-        "value": 115.47
+        "value": 116.59
       },
       {
         "year": 2026,
-        "value": 148.08
+        "value": 149.19
       }
     ]
   },
@@ -26560,7 +26560,7 @@
         "February": -9.22,
         "March": -3.65,
         "April": 0.23,
-        "May": -0.17,
+        "May": -0.98,
         "June": -10.43,
         "July": 3.51,
         "August": -0.91,
@@ -26568,7 +26568,7 @@
         "October": -8.82,
         "November": 5.1,
         "December": -9.18,
-        "sum": -33.53
+        "sum": -34.34
       },
       {
         "year": 2017,
@@ -26608,7 +26608,7 @@
       "February": -0.52,
       "March": -1,
       "April": -0.61,
-      "May": -0.09,
+      "May": -0.16,
       "June": -0.18,
       "July": 1.14,
       "August": 0.03,
@@ -26754,39 +26754,39 @@
       },
       {
         "year": 2018,
-        "value": 4.8
+        "value": 3.98
       },
       {
         "year": 2019,
-        "value": 7.24
+        "value": 6.43
       },
       {
         "year": 2020,
-        "value": 24.95
+        "value": 24.14
       },
       {
         "year": 2021,
-        "value": -9.29
+        "value": -10.1
       },
       {
         "year": 2022,
-        "value": -35.07
+        "value": -35.88
       },
       {
         "year": 2023,
-        "value": -59.93
+        "value": -60.74
       },
       {
         "year": 2024,
-        "value": -53.23
+        "value": -54.04
       },
       {
         "year": 2025,
-        "value": -42.62
+        "value": -43.43
       },
       {
         "year": 2026,
-        "value": -58.04
+        "value": -58.85
       }
     ]
   },
@@ -28028,7 +28028,7 @@
         "February": -12.69,
         "March": -7.33,
         "April": 4.61,
-        "May": 0.64,
+        "May": 0,
         "June": -5.17,
         "July": 1.12,
         "August": -4.5,
@@ -28036,7 +28036,7 @@
         "October": -22.43,
         "November": -25.07,
         "December": 0.4,
-        "sum": -70.44
+        "sum": -71.08
       },
       {
         "year": 2017,
@@ -28076,7 +28076,7 @@
       "February": 3.16,
       "March": -2.73,
       "April": -0.46,
-      "May": 2.91,
+      "May": 2.85,
       "June": 1.47,
       "July": 0.5,
       "August": -1,
@@ -28090,7 +28090,7 @@
       "February": 72.73,
       "March": 36.36,
       "April": 45.45,
-      "May": 63.64,
+      "May": 54.55,
       "June": 54.55,
       "July": 45.45,
       "August": 45.45,
@@ -28222,39 +28222,39 @@
       },
       {
         "year": 2018,
-        "value": -105.55
+        "value": -106.19
       },
       {
         "year": 2019,
-        "value": -80.23
+        "value": -80.87
       },
       {
         "year": 2020,
-        "value": -73.46
+        "value": -74.1
       },
       {
         "year": 2021,
-        "value": -76.41
+        "value": -77.05
       },
       {
         "year": 2022,
-        "value": -77.91
+        "value": -78.56
       },
       {
         "year": 2023,
-        "value": -33.1
+        "value": -33.74
       },
       {
         "year": 2024,
-        "value": 3.37
+        "value": 2.73
       },
       {
         "year": 2025,
-        "value": 36.76
+        "value": 36.12
       },
       {
         "year": 2026,
-        "value": 52.17
+        "value": 51.53
       }
     ]
   },
@@ -28762,7 +28762,7 @@
         "February": -6.81,
         "March": -7.35,
         "April": -3.6,
-        "May": -6.76,
+        "May": -6.36,
         "June": 5.41,
         "July": 10.08,
         "August": -2.28,
@@ -28770,7 +28770,7 @@
         "October": -11.82,
         "November": 5.48,
         "December": -14.01,
-        "sum": -31.66
+        "sum": -31.26
       },
       {
         "year": 2017,
@@ -28810,7 +28810,7 @@
       "February": -0.31,
       "March": -0.05,
       "April": -1.77,
-      "May": -1.88,
+      "May": -1.84,
       "June": 1.88,
       "July": 0.95,
       "August": 2.38,
@@ -28956,39 +28956,39 @@
       },
       {
         "year": 2018,
-        "value": -34.74
+        "value": -34.34
       },
       {
         "year": 2019,
-        "value": -39.73
+        "value": -39.33
       },
       {
         "year": 2020,
-        "value": -41.96
+        "value": -41.56
       },
       {
         "year": 2021,
-        "value": -33.31
+        "value": -32.91
       },
       {
         "year": 2022,
-        "value": -8.03
+        "value": -7.63
       },
       {
         "year": 2023,
-        "value": -21.17
+        "value": -20.77
       },
       {
         "year": 2024,
-        "value": -10.63
+        "value": -10.23
       },
       {
         "year": 2025,
-        "value": 15.2
+        "value": 15.61
       },
       {
         "year": 2026,
-        "value": 52.61
+        "value": 53.01
       }
     ]
   },
@@ -31331,7 +31331,7 @@
         "February": -5.93,
         "March": -2.04,
         "April": 4.62,
-        "May": 1.69,
+        "May": 2.1,
         "June": -3.15,
         "July": 1.37,
         "August": -1.87,
@@ -31339,7 +31339,7 @@
         "October": -7.19,
         "November": -2.89,
         "December": -7.55,
-        "sum": -22.95
+        "sum": -22.54
       },
       {
         "year": 2017,
@@ -31379,7 +31379,7 @@
       "February": 1.23,
       "March": -0.4,
       "April": 2.47,
-      "May": 0.08,
+      "May": 0.12,
       "June": -1.77,
       "July": 2.45,
       "August": 0.34,
@@ -31525,39 +31525,39 @@
       },
       {
         "year": 2018,
-        "value": 11.86
+        "value": 12.27
       },
       {
         "year": 2019,
-        "value": 19.38
+        "value": 19.79
       },
       {
         "year": 2020,
-        "value": 35.95
+        "value": 36.37
       },
       {
         "year": 2021,
-        "value": 42.96
+        "value": 43.38
       },
       {
         "year": 2022,
-        "value": 56.36
+        "value": 56.78
       },
       {
         "year": 2023,
-        "value": 41.3
+        "value": 41.72
       },
       {
         "year": 2024,
-        "value": 32.36
+        "value": 32.78
       },
       {
         "year": 2025,
-        "value": 42.32
+        "value": 42.73
       },
       {
         "year": 2026,
-        "value": 55.18
+        "value": 55.59
       }
     ]
   },
@@ -32432,7 +32432,7 @@
         "February": -7.42,
         "March": -5.88,
         "April": 0.59,
-        "May": 2.45,
+        "May": 4.2,
         "June": -2.71,
         "July": 11.36,
         "August": -0.54,
@@ -32440,7 +32440,7 @@
         "October": -10.09,
         "November": 0.9,
         "December": -11.92,
-        "sum": -23.27
+        "sum": -21.52
       },
       {
         "year": 2017,
@@ -32480,7 +32480,7 @@
       "February": -0.76,
       "March": -0.61,
       "April": 2.13,
-      "May": 1.89,
+      "May": 2.05,
       "June": -0.36,
       "July": 1.89,
       "August": -0.59,
@@ -32626,39 +32626,39 @@
       },
       {
         "year": 2018,
-        "value": 15.84
+        "value": 17.59
       },
       {
         "year": 2019,
-        "value": 33.98
+        "value": 35.73
       },
       {
         "year": 2020,
-        "value": 66.39
+        "value": 68.14
       },
       {
         "year": 2021,
-        "value": 65.7
+        "value": 67.45
       },
       {
         "year": 2022,
-        "value": 72.87
+        "value": 74.62
       },
       {
         "year": 2023,
-        "value": 68.93
+        "value": 70.68
       },
       {
         "year": 2024,
-        "value": 79.33
+        "value": 81.08
       },
       {
         "year": 2025,
-        "value": 77.82
+        "value": 79.57
       },
       {
         "year": 2026,
-        "value": 93.91
+        "value": 95.66
       }
     ]
   },
@@ -33900,7 +33900,7 @@
         "February": -5.9,
         "March": -5.16,
         "April": -2.89,
-        "May": 4.84,
+        "May": 4.78,
         "June": 1.43,
         "July": 6.99,
         "August": 4.99,
@@ -33908,7 +33908,7 @@
         "October": -14.85,
         "November": 4.48,
         "December": -13.24,
-        "sum": -19.31
+        "sum": -19.36
       },
       {
         "year": 2017,
@@ -34094,39 +34094,39 @@
       },
       {
         "year": 2018,
-        "value": 1.12
+        "value": 1.07
       },
       {
         "year": 2019,
-        "value": 16.7
+        "value": 16.64
       },
       {
         "year": 2020,
-        "value": 51.68
+        "value": 51.63
       },
       {
         "year": 2021,
-        "value": 46.98
+        "value": 46.93
       },
       {
         "year": 2022,
-        "value": 35.07
+        "value": 35.01
       },
       {
         "year": 2023,
-        "value": 24.17
+        "value": 24.11
       },
       {
         "year": 2024,
-        "value": 24.04
+        "value": 23.98
       },
       {
         "year": 2025,
-        "value": 35.75
+        "value": 35.69
       },
       {
         "year": 2026,
-        "value": 62.69
+        "value": 62.63
       }
     ]
   },
@@ -36469,7 +36469,7 @@
         "February": 0.29,
         "March": -1.17,
         "April": -0.14,
-        "May": 6.89,
+        "May": 7.82,
         "June": -10.1,
         "July": -1.92,
         "August": 0.77,
@@ -36477,7 +36477,7 @@
         "October": 0.19,
         "November": 5.03,
         "December": -6.14,
-        "sum": -6.29
+        "sum": -5.36
       },
       {
         "year": 2017,
@@ -36517,7 +36517,7 @@
       "February": 1.48,
       "March": 3.48,
       "April": 3.83,
-      "May": 1.98,
+      "May": 2.07,
       "June": 1.77,
       "July": -4.56,
       "August": -0.38,
@@ -36663,39 +36663,39 @@
       },
       {
         "year": 2018,
-        "value": 30.92
+        "value": 31.85
       },
       {
         "year": 2019,
-        "value": 51.51
+        "value": 52.44
       },
       {
         "year": 2020,
-        "value": 35.43
+        "value": 36.36
       },
       {
         "year": 2021,
-        "value": 27.36
+        "value": 28.29
       },
       {
         "year": 2022,
-        "value": -20.29
+        "value": -19.36
       },
       {
         "year": 2023,
-        "value": 28.05
+        "value": 28.98
       },
       {
         "year": 2024,
-        "value": -23.25
+        "value": -22.32
       },
       {
         "year": 2025,
-        "value": -10.91
+        "value": -9.98
       },
       {
         "year": 2026,
-        "value": 120.29
+        "value": 121.22
       }
     ]
   },
@@ -39038,7 +39038,7 @@
         "February": -6.76,
         "March": 1.62,
         "April": 0.28,
-        "May": 3.47,
+        "May": 3.29,
         "June": 2.46,
         "July": 0.88,
         "August": 3.28,
@@ -39046,7 +39046,7 @@
         "October": -2.4,
         "November": 4.6,
         "December": -8.85,
-        "sum": -1.42
+        "sum": -1.6
       },
       {
         "year": 2017,
@@ -39086,7 +39086,7 @@
       "February": -0.23,
       "March": -0.89,
       "April": 1.33,
-      "May": 0.56,
+      "May": 0.55,
       "June": 1.24,
       "July": 2.93,
       "August": -0.49,
@@ -39232,39 +39232,39 @@
       },
       {
         "year": 2018,
-        "value": 12.49
+        "value": 12.31
       },
       {
         "year": 2019,
-        "value": 16.72
+        "value": 16.54
       },
       {
         "year": 2020,
-        "value": 23.51
+        "value": 23.33
       },
       {
         "year": 2021,
-        "value": 49.82
+        "value": 49.64
       },
       {
         "year": 2022,
-        "value": 19.72
+        "value": 19.53
       },
       {
         "year": 2023,
-        "value": 10.45
+        "value": 10.27
       },
       {
         "year": 2024,
-        "value": 6.73
+        "value": 6.55
       },
       {
         "year": 2025,
-        "value": 6.41
+        "value": 6.23
       },
       {
         "year": 2026,
-        "value": 14.93
+        "value": 14.74
       }
     ]
   },
@@ -39772,7 +39772,7 @@
         "February": -7.45,
         "March": -3.52,
         "April": -1.04,
-        "May": -5.3,
+        "May": -4.24,
         "June": 1,
         "July": 9.21,
         "August": 1.74,
@@ -39780,7 +39780,7 @@
         "October": 1.25,
         "November": 4.88,
         "December": -11.35,
-        "sum": -10.59
+        "sum": -9.53
       },
       {
         "year": 2017,
@@ -39820,7 +39820,7 @@
       "February": 0.69,
       "March": 0.62,
       "April": 0.88,
-      "May": -1.71,
+      "May": -1.61,
       "June": 2.58,
       "July": 2.75,
       "August": -0.4,
@@ -39966,39 +39966,39 @@
       },
       {
         "year": 2018,
-        "value": 21.26
+        "value": 22.33
       },
       {
         "year": 2019,
-        "value": 30.04
+        "value": 31.11
       },
       {
         "year": 2020,
-        "value": 42.11
+        "value": 43.18
       },
       {
         "year": 2021,
-        "value": 41.08
+        "value": 42.15
       },
       {
         "year": 2022,
-        "value": 45.91
+        "value": 46.98
       },
       {
         "year": 2023,
-        "value": 42.64
+        "value": 43.71
       },
       {
         "year": 2024,
-        "value": 28.24
+        "value": 29.31
       },
       {
         "year": 2025,
-        "value": 53.37
+        "value": 54.44
       },
       {
         "year": 2026,
-        "value": 82.3
+        "value": 83.37
       }
     ]
   },
@@ -41974,7 +41974,7 @@
         "February": -2.95,
         "March": -6.79,
         "April": -3.86,
-        "May": 5.16,
+        "May": 4.43,
         "June": -4.65,
         "July": -4.17,
         "August": -8.04,
@@ -41982,7 +41982,7 @@
         "October": -15.15,
         "November": 2.3,
         "December": -17.65,
-        "sum": -55.8
+        "sum": -56.54
       },
       {
         "year": 2017,
@@ -42022,7 +42022,7 @@
       "February": -0.2,
       "March": -2.88,
       "April": -0.96,
-      "May": 0.02,
+      "May": -0.05,
       "June": 2.03,
       "July": 0.45,
       "August": -0.09,
@@ -42168,39 +42168,39 @@
       },
       {
         "year": 2018,
-        "value": -4.03
+        "value": -4.77
       },
       {
         "year": 2019,
-        "value": 7.57
+        "value": 6.83
       },
       {
         "year": 2020,
-        "value": 59.39
+        "value": 58.66
       },
       {
         "year": 2021,
-        "value": -18.62
+        "value": -19.36
       },
       {
         "year": 2022,
-        "value": -42.13
+        "value": -42.86
       },
       {
         "year": 2023,
-        "value": -60.95
+        "value": -61.69
       },
       {
         "year": 2024,
-        "value": -67.13
+        "value": -67.87
       },
       {
         "year": 2025,
-        "value": -73.33
+        "value": -74.06
       },
       {
         "year": 2026,
-        "value": -113.08
+        "value": -113.82
       }
     ]
   },
@@ -42708,7 +42708,7 @@
         "February": 33.8,
         "March": 0.33,
         "April": -20.05,
-        "May": 19.09,
+        "May": 16.8,
         "June": -1.01,
         "July": -9.37,
         "August": 25.74,
@@ -42716,7 +42716,7 @@
         "October": -9.82,
         "November": -21.1,
         "December": -10.62,
-        "sum": 7
+        "sum": 4.72
       },
       {
         "year": 2017,
@@ -42756,7 +42756,7 @@
       "February": 12,
       "March": 1.29,
       "April": -3.9,
-      "May": 4.4,
+      "May": 4.19,
       "June": 8.22,
       "July": 4.64,
       "August": 5.23,
@@ -42902,39 +42902,39 @@
       },
       {
         "year": 2018,
-        "value": 139.79
+        "value": 137.51
       },
       {
         "year": 2019,
-        "value": 202.3
+        "value": 200.02
       },
       {
         "year": 2020,
-        "value": 234.55
+        "value": 232.26
       },
       {
         "year": 2021,
-        "value": 252.26
+        "value": 249.97
       },
       {
         "year": 2022,
-        "value": 197.42
+        "value": 195.13
       },
       {
         "year": 2023,
-        "value": 167.66
+        "value": 165.37
       },
       {
         "year": 2024,
-        "value": 198.46
+        "value": 196.17
       },
       {
         "year": 2025,
-        "value": 330.02
+        "value": 327.74
       },
       {
         "year": 2026,
-        "value": 422.18
+        "value": 419.89
       }
     ]
   },
@@ -43442,7 +43442,7 @@
         "February": 0.05,
         "March": 0.73,
         "April": -8.14,
-        "May": 9.61,
+        "May": 7.66,
         "June": -13.45,
         "July": 12.12,
         "August": -8.85,
@@ -43450,7 +43450,7 @@
         "October": -5.91,
         "November": 10.1,
         "December": -15.4,
-        "sum": -19.14
+        "sum": -21.09
       },
       {
         "year": 2017,
@@ -43490,7 +43490,7 @@
       "February": 2.73,
       "March": 0.36,
       "April": 2.51,
-      "May": 8.3,
+      "May": 8.12,
       "June": 5.99,
       "July": 4.3,
       "August": -2.27,
@@ -43636,39 +43636,39 @@
       },
       {
         "year": 2018,
-        "value": 80.36
+        "value": 78.41
       },
       {
         "year": 2019,
-        "value": 124.32
+        "value": 122.37
       },
       {
         "year": 2020,
-        "value": 185.49
+        "value": 183.53
       },
       {
         "year": 2021,
-        "value": 222.13
+        "value": 220.18
       },
       {
         "year": 2022,
-        "value": 195
+        "value": 193.04
       },
       {
         "year": 2023,
-        "value": 237.82
+        "value": 235.87
       },
       {
         "year": 2024,
-        "value": 245.12
+        "value": 243.16
       },
       {
         "year": 2025,
-        "value": 293.31
+        "value": 291.36
       },
       {
         "year": 2026,
-        "value": 343.42
+        "value": 341.46
       }
     ]
   },
@@ -44543,7 +44543,7 @@
         "February": -32.48,
         "March": -48.88,
         "April": 53.39,
-        "May": -17.75,
+        "May": -23.08,
         "June": -31.88,
         "July": 15.38,
         "August": -6.67,
@@ -44551,7 +44551,7 @@
         "October": -20.34,
         "November": 2.92,
         "December": -40.57,
-        "sum": -126.88
+        "sum": -132.2
       },
       {
         "year": 2017,
@@ -44591,7 +44591,7 @@
       "February": 14.83,
       "March": -12.25,
       "April": 0.55,
-      "May": 4.04,
+      "May": 3.56,
       "June": 11.08,
       "July": 20.65,
       "August": 1.9,
@@ -44737,39 +44737,39 @@
       },
       {
         "year": 2018,
-        "value": 4.97
+        "value": -0.36
       },
       {
         "year": 2019,
-        "value": 31.23
+        "value": 25.91
       },
       {
         "year": 2020,
-        "value": 416.57
+        "value": 411.24
       },
       {
         "year": 2021,
-        "value": 584.03
+        "value": 578.7
       },
       {
         "year": 2022,
-        "value": 523.3
+        "value": 517.97
       },
       {
         "year": 2023,
-        "value": 577.16
+        "value": 571.84
       },
       {
         "year": 2024,
-        "value": 627.69
+        "value": 622.37
       },
       {
         "year": 2025,
-        "value": 558.46
+        "value": 553.13
       },
       {
         "year": 2026,
-        "value": 549.88
+        "value": 544.55
       }
     ]
   },
@@ -44910,7 +44910,7 @@
         "February": -6.22,
         "March": -1.55,
         "April": -8.07,
-        "May": 17.04,
+        "May": 17.21,
         "June": -6.99,
         "July": 3.57,
         "August": -7.88,
@@ -44918,7 +44918,7 @@
         "October": -17.05,
         "November": 13.19,
         "December": -7.91,
-        "sum": -21.87
+        "sum": -21.7
       },
       {
         "year": 2017,
@@ -44958,7 +44958,7 @@
       "February": 1.93,
       "March": -3.36,
       "April": 6.16,
-      "May": 6.45,
+      "May": 6.47,
       "June": 1.36,
       "July": 1.53,
       "August": 0.76,
@@ -45104,39 +45104,39 @@
       },
       {
         "year": 2018,
-        "value": 47.62
+        "value": 47.78
       },
       {
         "year": 2019,
-        "value": 81.71
+        "value": 81.87
       },
       {
         "year": 2020,
-        "value": 133.13
+        "value": 133.3
       },
       {
         "year": 2021,
-        "value": 151.04
+        "value": 151.2
       },
       {
         "year": 2022,
-        "value": 151.54
+        "value": 151.71
       },
       {
         "year": 2023,
-        "value": 165
+        "value": 165.17
       },
       {
         "year": 2024,
-        "value": 141.64
+        "value": 141.81
       },
       {
         "year": 2025,
-        "value": 173.67
+        "value": 173.84
       },
       {
         "year": 2026,
-        "value": 188.32
+        "value": 188.49
       }
     ]
   },
@@ -45277,7 +45277,7 @@
         "February": -1.67,
         "March": -7.41,
         "April": -4.98,
-        "May": -0.38,
+        "May": 0.66,
         "June": 3.76,
         "July": 5.99,
         "August": -1.29,
@@ -45285,7 +45285,7 @@
         "October": -2.42,
         "November": 7.02,
         "December": -10.71,
-        "sum": -12.1
+        "sum": -11.06
       },
       {
         "year": 2017,
@@ -45325,7 +45325,7 @@
       "February": -0.36,
       "March": -0.23,
       "April": 3.74,
-      "May": -0.56,
+      "May": -0.47,
       "June": -0.87,
       "July": 2.36,
       "August": -1.15,
@@ -45339,7 +45339,7 @@
       "February": 27.27,
       "March": 36.36,
       "April": 81.82,
-      "May": 36.36,
+      "May": 45.45,
       "June": 36.36,
       "July": 72.73,
       "August": 18.18,
@@ -45471,39 +45471,39 @@
       },
       {
         "year": 2018,
-        "value": -19.04
+        "value": -18
       },
       {
         "year": 2019,
-        "value": -5.3
+        "value": -4.26
       },
       {
         "year": 2020,
-        "value": 6.93
+        "value": 7.97
       },
       {
         "year": 2021,
-        "value": 20.42
+        "value": 21.46
       },
       {
         "year": 2022,
-        "value": 23.86
+        "value": 24.9
       },
       {
         "year": 2023,
-        "value": 31.03
+        "value": 32.07
       },
       {
         "year": 2024,
-        "value": 1.5
+        "value": 2.54
       },
       {
         "year": 2025,
-        "value": 1.55
+        "value": 2.59
       },
       {
         "year": 2026,
-        "value": 22.93
+        "value": 23.97
       }
     ]
   },
@@ -45644,7 +45644,7 @@
         "February": -0.1,
         "March": -10.67,
         "April": -2.48,
-        "May": -14.31,
+        "May": -10.94,
         "June": 1.13,
         "July": 16.58,
         "August": 0.1,
@@ -45652,7 +45652,7 @@
         "October": -5.62,
         "November": 6.37,
         "December": -18.86,
-        "sum": -27.86
+        "sum": -24.49
       },
       {
         "year": 2017,
@@ -45692,7 +45692,7 @@
       "February": 1.58,
       "March": -1.58,
       "April": 3.58,
-      "May": 7.67,
+      "May": 7.97,
       "June": 0.39,
       "July": 7.76,
       "August": 3.79,
@@ -45838,39 +45838,39 @@
       },
       {
         "year": 2018,
-        "value": 72.36
+        "value": 75.73
       },
       {
         "year": 2019,
-        "value": 131.86
+        "value": 135.23
       },
       {
         "year": 2020,
-        "value": 248.31
+        "value": 251.69
       },
       {
         "year": 2021,
-        "value": 234.52
+        "value": 237.89
       },
       {
         "year": 2022,
-        "value": 201.75
+        "value": 205.13
       },
       {
         "year": 2023,
-        "value": 239.12
+        "value": 242.49
       },
       {
         "year": 2024,
-        "value": 215.87
+        "value": 219.24
       },
       {
         "year": 2025,
-        "value": 224.45
+        "value": 227.82
       },
       {
         "year": 2026,
-        "value": 206.82
+        "value": 210.19
       }
     ]
   },
@@ -47846,7 +47846,7 @@
         "February": -9.25,
         "March": -1.84,
         "April": 8.21,
-        "May": 0.89,
+        "May": 1.21,
         "June": 0.95,
         "July": 8.78,
         "August": 4.37,
@@ -47854,7 +47854,7 @@
         "October": 3.57,
         "November": 7.5,
         "December": -3.9,
-        "sum": 19.28
+        "sum": 19.6
       },
       {
         "year": 2017,
@@ -47894,7 +47894,7 @@
       "February": -0.66,
       "March": 1.12,
       "April": 0.77,
-      "May": -0.09,
+      "May": -0.06,
       "June": 2.68,
       "July": -0.73,
       "August": 2.05,
@@ -48040,39 +48040,39 @@
       },
       {
         "year": 2018,
-        "value": 31.11
+        "value": 31.43
       },
       {
         "year": 2019,
-        "value": 46.75
+        "value": 47.07
       },
       {
         "year": 2020,
-        "value": 47.7
+        "value": 48.02
       },
       {
         "year": 2021,
-        "value": 39.66
+        "value": 39.98
       },
       {
         "year": 2022,
-        "value": 75.46
+        "value": 75.78
       },
       {
         "year": 2023,
-        "value": 69.96
+        "value": 70.28
       },
       {
         "year": 2024,
-        "value": 50.13
+        "value": 50.45
       },
       {
         "year": 2025,
-        "value": 49.89
+        "value": 50.21
       },
       {
         "year": 2026,
-        "value": 77.32
+        "value": 77.64
       }
     ]
   },
@@ -48580,7 +48580,7 @@
         "February": 0.87,
         "March": -14.3,
         "April": -3.74,
-        "May": 8.35,
+        "May": 10.61,
         "June": -1.96,
         "July": 1.09,
         "August": -2.91,
@@ -48588,7 +48588,7 @@
         "October": -15.37,
         "November": -2.01,
         "December": -2.06,
-        "sum": -32.04
+        "sum": -29.78
       },
       {
         "year": 2017,
@@ -48628,7 +48628,7 @@
       "February": -0.94,
       "March": -1.6,
       "April": 5.46,
-      "May": 12.24,
+      "May": 12.44,
       "June": 7.14,
       "July": 3.39,
       "August": 1.3,
@@ -48774,39 +48774,39 @@
       },
       {
         "year": 2018,
-        "value": 63.08
+        "value": 65.35
       },
       {
         "year": 2019,
-        "value": 101.58
+        "value": 103.85
       },
       {
         "year": 2020,
-        "value": 180
+        "value": 182.27
       },
       {
         "year": 2021,
-        "value": 225.53
+        "value": 227.8
       },
       {
         "year": 2022,
-        "value": 173.92
+        "value": 176.18
       },
       {
         "year": 2023,
-        "value": 211.76
+        "value": 214.03
       },
       {
         "year": 2024,
-        "value": 251.1
+        "value": 253.37
       },
       {
         "year": 2025,
-        "value": 235.08
+        "value": 237.34
       },
       {
         "year": 2026,
-        "value": 355.84
+        "value": 358.11
       }
     ]
   },
@@ -51149,7 +51149,7 @@
         "February": -1.99,
         "March": -4.64,
         "April": 3.67,
-        "May": 5.62,
+        "May": 6.25,
         "June": 8.64,
         "July": -2.13,
         "August": 7.45,
@@ -51157,7 +51157,7 @@
         "October": -11.82,
         "November": -0.15,
         "December": -3.84,
-        "sum": 0.81
+        "sum": 1.44
       },
       {
         "year": 2017,
@@ -51197,7 +51197,7 @@
       "February": -0.39,
       "March": -5.61,
       "April": -0.79,
-      "May": -0.74,
+      "May": -0.68,
       "June": 2.42,
       "July": 2.28,
       "August": -0.95,
@@ -51343,39 +51343,39 @@
       },
       {
         "year": 2018,
-        "value": -1.83
+        "value": -1.2
       },
       {
         "year": 2019,
-        "value": 12.37
+        "value": 13
       },
       {
         "year": 2020,
-        "value": 58.74
+        "value": 59.37
       },
       {
         "year": 2021,
-        "value": 76.89
+        "value": 77.52
       },
       {
         "year": 2022,
-        "value": 37.23
+        "value": 37.86
       },
       {
         "year": 2023,
-        "value": 26.17
+        "value": 26.8
       },
       {
         "year": 2024,
-        "value": -13
+        "value": -12.37
       },
       {
         "year": 2025,
-        "value": -22.1
+        "value": -21.47
       },
       {
         "year": 2026,
-        "value": -61.75
+        "value": -61.12
       }
     ]
   },
@@ -52984,7 +52984,7 @@
         "February": -5.71,
         "March": 1.61,
         "April": -8.7,
-        "May": 18.38,
+        "May": 16.54,
         "June": -5.37,
         "July": -1.19,
         "August": 3.67,
@@ -52992,7 +52992,7 @@
         "October": -19.75,
         "November": 4.21,
         "December": -11.37,
-        "sum": -24.21
+        "sum": -26.05
       },
       {
         "year": 2017,
@@ -53032,7 +53032,7 @@
       "February": 6.3,
       "March": -0.41,
       "April": -1.19,
-      "May": 1.82,
+      "May": 1.65,
       "June": 1.98,
       "July": 7.08,
       "August": 1.2,
@@ -53178,39 +53178,39 @@
       },
       {
         "year": 2018,
-        "value": 64.9
+        "value": 63.06
       },
       {
         "year": 2019,
-        "value": 98.63
+        "value": 96.79
       },
       {
         "year": 2020,
-        "value": 147.06
+        "value": 145.22
       },
       {
         "year": 2021,
-        "value": 205.09
+        "value": 203.25
       },
       {
         "year": 2022,
-        "value": 192.47
+        "value": 190.63
       },
       {
         "year": 2023,
-        "value": 203.57
+        "value": 201.73
       },
       {
         "year": 2024,
-        "value": 209.38
+        "value": 207.54
       },
       {
         "year": 2025,
-        "value": 199.79
+        "value": 197.95
       },
       {
         "year": 2026,
-        "value": 228.77
+        "value": 226.93
       }
     ]
   },
@@ -54819,7 +54819,7 @@
         "February": 10.77,
         "March": 3.91,
         "April": 7,
-        "May": 8.51,
+        "May": 9.36,
         "June": -0.26,
         "July": -3.25,
         "August": 15.26,
@@ -54827,7 +54827,7 @@
         "October": -19.31,
         "November": -6.24,
         "December": 6.59,
-        "sum": 22.98
+        "sum": 23.82
       },
       {
         "year": 2017,
@@ -54867,7 +54867,7 @@
       "February": -0.7,
       "March": -1.49,
       "April": 3.6,
-      "May": 7.81,
+      "May": 7.89,
       "June": 5.14,
       "July": 0.49,
       "August": 5.03,
@@ -55013,39 +55013,39 @@
       },
       {
         "year": 2018,
-        "value": -7.15
+        "value": -6.31
       },
       {
         "year": 2019,
-        "value": 8.49
+        "value": 9.34
       },
       {
         "year": 2020,
-        "value": 70.85
+        "value": 71.69
       },
       {
         "year": 2021,
-        "value": 114.7
+        "value": 115.55
       },
       {
         "year": 2022,
-        "value": 108.11
+        "value": 108.96
       },
       {
         "year": 2023,
-        "value": 182.12
+        "value": 182.96
       },
       {
         "year": 2024,
-        "value": 186.07
+        "value": 186.92
       },
       {
         "year": 2025,
-        "value": 173.66
+        "value": 174.5
       },
       {
         "year": 2026,
-        "value": 271.45
+        "value": 272.29
       }
     ]
   },
@@ -55553,7 +55553,7 @@
         "February": -6.75,
         "March": -10.09,
         "April": -3.46,
-        "May": -1.98,
+        "May": 1.23,
         "June": -2.83,
         "July": 9.01,
         "August": 4.44,
@@ -55561,7 +55561,7 @@
         "October": -16.8,
         "November": 8.11,
         "December": -9.46,
-        "sum": -29.81
+        "sum": -26.6
       },
       {
         "year": 2017,
@@ -55601,7 +55601,7 @@
       "February": 0.43,
       "March": -1.97,
       "April": -0.16,
-      "May": -2.16,
+      "May": -1.86,
       "June": 2.24,
       "July": 4.46,
       "August": -1.31,
@@ -55615,7 +55615,7 @@
       "February": 63.64,
       "March": 45.45,
       "April": 45.45,
-      "May": 36.36,
+      "May": 45.45,
       "June": 54.55,
       "July": 72.73,
       "August": 27.27,
@@ -55747,39 +55747,39 @@
       },
       {
         "year": 2018,
-        "value": 0.05
+        "value": 3.26
       },
       {
         "year": 2019,
-        "value": 17.34
+        "value": 20.55
       },
       {
         "year": 2020,
-        "value": 41.17
+        "value": 44.38
       },
       {
         "year": 2021,
-        "value": 34.84
+        "value": 38.05
       },
       {
         "year": 2022,
-        "value": 52
+        "value": 55.21
       },
       {
         "year": 2023,
-        "value": 79.41
+        "value": 82.63
       },
       {
         "year": 2024,
-        "value": 82.5
+        "value": 85.71
       },
       {
         "year": 2025,
-        "value": 79.74
+        "value": 82.95
       },
       {
         "year": 2026,
-        "value": 82.74
+        "value": 85.96
       }
     ]
   },
@@ -57388,7 +57388,7 @@
         "February": -1.74,
         "March": 2.25,
         "April": -1.2,
-        "May": -0.84,
+        "May": -0.94,
         "June": -4.1,
         "July": -2.46,
         "August": -2.33,
@@ -57396,7 +57396,7 @@
         "October": 2.95,
         "November": -0.61,
         "December": 4.46,
-        "sum": -3.62
+        "sum": -3.71
       },
       {
         "year": 2017,
@@ -57436,7 +57436,7 @@
       "February": 2.01,
       "March": 1.53,
       "April": 1.11,
-      "May": -0.24,
+      "May": -0.25,
       "June": -1.27,
       "July": 1.94,
       "August": 0.37,
@@ -57582,39 +57582,39 @@
       },
       {
         "year": 2018,
-        "value": 8.58
+        "value": 8.49
       },
       {
         "year": 2019,
-        "value": 16.61
+        "value": 16.51
       },
       {
         "year": 2020,
-        "value": 32.58
+        "value": 32.49
       },
       {
         "year": 2021,
-        "value": 19.15
+        "value": 19.05
       },
       {
         "year": 2022,
-        "value": 15.24
+        "value": 15.15
       },
       {
         "year": 2023,
-        "value": 22.03
+        "value": 21.94
       },
       {
         "year": 2024,
-        "value": 36.53
+        "value": 36.43
       },
       {
         "year": 2025,
-        "value": 64.34
+        "value": 64.25
       },
       {
         "year": 2026,
-        "value": 48.28
+        "value": 48.19
       }
     ]
   },
@@ -59223,7 +59223,7 @@
         "February": -1.64,
         "March": -5.78,
         "April": -0.82,
-        "May": 10.68,
+        "May": 10.05,
         "June": 1.62,
         "July": -0.74,
         "August": 12.27,
@@ -59231,7 +59231,7 @@
         "October": -4.47,
         "November": 1.94,
         "December": -3.67,
-        "sum": 9.39
+        "sum": 8.76
       },
       {
         "year": 2017,
@@ -59271,7 +59271,7 @@
       "February": -4.1,
       "March": -1.09,
       "April": 4.41,
-      "May": 1.25,
+      "May": 1.2,
       "June": 1.15,
       "July": 7.71,
       "August": 0.3,
@@ -59417,39 +59417,39 @@
       },
       {
         "year": 2018,
-        "value": 80.94
+        "value": 80.3
       },
       {
         "year": 2019,
-        "value": 103.68
+        "value": 103.04
       },
       {
         "year": 2020,
-        "value": 192.03
+        "value": 191.4
       },
       {
         "year": 2021,
-        "value": 170.15
+        "value": 169.52
       },
       {
         "year": 2022,
-        "value": 97.36
+        "value": 96.73
       },
       {
         "year": 2023,
-        "value": 66.13
+        "value": 65.5
       },
       {
         "year": 2024,
-        "value": 82.61
+        "value": 81.98
       },
       {
         "year": 2025,
-        "value": 52.89
+        "value": 52.26
       },
       {
         "year": 2026,
-        "value": 61.94
+        "value": 61.3
       }
     ]
   },
@@ -61425,7 +61425,7 @@
         "February": -21.53,
         "March": -35.95,
         "April": 10.91,
-        "May": -2.24,
+        "May": -2.38,
         "June": -7.94,
         "July": 3.34,
         "August": -5.69,
@@ -61433,7 +61433,7 @@
         "October": -36.9,
         "November": -21.52,
         "December": -21.76,
-        "sum": -139.28
+        "sum": -139.42
       },
       {
         "year": 2017,
@@ -61473,7 +61473,7 @@
       "February": 19.38,
       "March": 3.92,
       "April": 6.87,
-      "May": 9.48,
+      "May": 9.47,
       "June": 3.14,
       "July": 9.79,
       "August": 0.28,
@@ -61619,39 +61619,39 @@
       },
       {
         "year": 2018,
-        "value": 124.21
+        "value": 124.07
       },
       {
         "year": 2019,
-        "value": 143.4
+        "value": 143.26
       },
       {
         "year": 2020,
-        "value": 549.02
+        "value": 548.88
       },
       {
         "year": 2021,
-        "value": 708.54
+        "value": 708.4
       },
       {
         "year": 2022,
-        "value": 621.32
+        "value": 621.18
       },
       {
         "year": 2023,
-        "value": 714.29
+        "value": 714.15
       },
       {
         "year": 2024,
-        "value": 749.16
+        "value": 749.02
       },
       {
         "year": 2025,
-        "value": 735.73
+        "value": 735.59
       },
       {
         "year": 2026,
-        "value": 819.89
+        "value": 819.75
       }
     ]
   },
@@ -62159,7 +62159,7 @@
         "February": -4.61,
         "March": -0.15,
         "April": -5.88,
-        "May": 5.57,
+        "May": 4.47,
         "June": -1.38,
         "July": 10.11,
         "August": -1.05,
@@ -62167,7 +62167,7 @@
         "October": -5.42,
         "November": 4.94,
         "December": -11.56,
-        "sum": -9.43
+        "sum": -10.53
       },
       {
         "year": 2017,
@@ -62207,7 +62207,7 @@
       "February": 1.41,
       "March": 1.69,
       "April": 1.31,
-      "May": 1.14,
+      "May": 1.05,
       "June": 1.37,
       "July": 3.77,
       "August": -0.13,
@@ -62353,39 +62353,39 @@
       },
       {
         "year": 2018,
-        "value": 42.06
+        "value": 40.96
       },
       {
         "year": 2019,
-        "value": 63.31
+        "value": 62.21
       },
       {
         "year": 2020,
-        "value": 83.71
+        "value": 82.61
       },
       {
         "year": 2021,
-        "value": 101.31
+        "value": 100.22
       },
       {
         "year": 2022,
-        "value": 90.96
+        "value": 89.87
       },
       {
         "year": 2023,
-        "value": 116.48
+        "value": 115.39
       },
       {
         "year": 2024,
-        "value": 110.97
+        "value": 109.87
       },
       {
         "year": 2025,
-        "value": 94.87
+        "value": 93.78
       },
       {
         "year": 2026,
-        "value": 115.78
+        "value": 114.69
       }
     ]
   },
@@ -62526,7 +62526,7 @@
         "February": -4.6,
         "March": -2.77,
         "April": 4.16,
-        "May": -1.89,
+        "May": -1.91,
         "June": 6.57,
         "July": 3.8,
         "August": 10.04,
@@ -62534,7 +62534,7 @@
         "October": -0.99,
         "November": -11.72,
         "December": -5.81,
-        "sum": -3.21
+        "sum": -3.24
       },
       {
         "year": 2017,
@@ -62720,39 +62720,39 @@
       },
       {
         "year": 2018,
-        "value": 29.11
+        "value": 29.08
       },
       {
         "year": 2019,
-        "value": 46.07
+        "value": 46.05
       },
       {
         "year": 2020,
-        "value": 74.84
+        "value": 74.81
       },
       {
         "year": 2021,
-        "value": 78.42
+        "value": 78.4
       },
       {
         "year": 2022,
-        "value": 89.15
+        "value": 89.13
       },
       {
         "year": 2023,
-        "value": 105.16
+        "value": 105.14
       },
       {
         "year": 2024,
-        "value": 110.47
+        "value": 110.44
       },
       {
         "year": 2025,
-        "value": 121.69
+        "value": 121.67
       },
       {
         "year": 2026,
-        "value": 141.6
+        "value": 141.57
       }
     ]
   },
@@ -64728,7 +64728,7 @@
         "February": -3.77,
         "March": 2.21,
         "April": -1.49,
-        "May": 1.64,
+        "May": 1.07,
         "June": -3.44,
         "July": -2.33,
         "August": -6.18,
@@ -64736,7 +64736,7 @@
         "October": -0.93,
         "November": -2.96,
         "December": 6.59,
-        "sum": -10.64
+        "sum": -11.21
       },
       {
         "year": 2017,
@@ -64776,7 +64776,7 @@
       "February": -0.67,
       "March": -0.58,
       "April": 1.23,
-      "May": 2.14,
+      "May": 2.09,
       "June": -1.99,
       "July": 4.88,
       "August": 0.63,
@@ -64922,39 +64922,39 @@
       },
       {
         "year": 2018,
-        "value": 2.27
+        "value": 1.7
       },
       {
         "year": 2019,
-        "value": 5.63
+        "value": 5.06
       },
       {
         "year": 2020,
-        "value": 52.36
+        "value": 51.79
       },
       {
         "year": 2021,
-        "value": 15.79
+        "value": 15.22
       },
       {
         "year": 2022,
-        "value": 13.31
+        "value": 12.74
       },
       {
         "year": 2023,
-        "value": 20.24
+        "value": 19.67
       },
       {
         "year": 2024,
-        "value": 33.88
+        "value": 33.31
       },
       {
         "year": 2025,
-        "value": 97.24
+        "value": 96.67
       },
       {
         "year": 2026,
-        "value": 53.25
+        "value": 52.68
       }
     ]
   },
@@ -66563,7 +66563,7 @@
         "February": -8.01,
         "March": -4.61,
         "April": 3.01,
-        "May": 2.46,
+        "May": 3.13,
         "June": -2.36,
         "July": 5.05,
         "August": 14.47,
@@ -66571,7 +66571,7 @@
         "October": -9.71,
         "November": 2.67,
         "December": -9.38,
-        "sum": -6.41
+        "sum": -5.74
       },
       {
         "year": 2017,
@@ -66611,7 +66611,7 @@
       "February": 0.17,
       "March": 1.35,
       "April": 3.43,
-      "May": 6.24,
+      "May": 6.3,
       "June": 2.84,
       "July": 4.45,
       "August": 5.64,
@@ -66757,39 +66757,39 @@
       },
       {
         "year": 2018,
-        "value": 72.53
+        "value": 73.2
       },
       {
         "year": 2019,
-        "value": 107.89
+        "value": 108.55
       },
       {
         "year": 2020,
-        "value": 180.01
+        "value": 180.68
       },
       {
         "year": 2021,
-        "value": 212.09
+        "value": 212.76
       },
       {
         "year": 2022,
-        "value": 210.84
+        "value": 211.51
       },
       {
         "year": 2023,
-        "value": 261.09
+        "value": 261.76
       },
       {
         "year": 2024,
-        "value": 267.35
+        "value": 268.02
       },
       {
         "year": 2025,
-        "value": 285.05
+        "value": 285.72
       },
       {
         "year": 2026,
-        "value": 270
+        "value": 270.67
       }
     ]
   },
@@ -71334,7 +71334,7 @@
         "February": -5.73,
         "March": -26.83,
         "April": 14.7,
-        "May": -0.61,
+        "May": -3.01,
         "June": 17.21,
         "July": -17.17,
         "August": 1.21,
@@ -71342,7 +71342,7 @@
         "October": 10.35,
         "November": 3.64,
         "December": -7.54,
-        "sum": -10.77
+        "sum": -13.17
       },
       {
         "year": 2017,
@@ -71382,7 +71382,7 @@
       "February": -2.23,
       "March": -3.73,
       "April": 4.08,
-      "May": 3.51,
+      "May": 3.29,
       "June": 9.25,
       "July": 3.9,
       "August": 7.75,
@@ -71528,39 +71528,39 @@
       },
       {
         "year": 2018,
-        "value": 1.74
+        "value": -0.66
       },
       {
         "year": 2019,
-        "value": 45
+        "value": 42.6
       },
       {
         "year": 2020,
-        "value": 271.49
+        "value": 269.09
       },
       {
         "year": 2021,
-        "value": 328.63
+        "value": 326.22
       },
       {
         "year": 2022,
-        "value": 279.7
+        "value": 277.3
       },
       {
         "year": 2023,
-        "value": 323.21
+        "value": 320.81
       },
       {
         "year": 2024,
-        "value": 404.24
+        "value": 401.84
       },
       {
         "year": 2025,
-        "value": 392.19
+        "value": 389.79
       },
       {
         "year": 2026,
-        "value": 389.05
+        "value": 386.65
       }
     ]
   },
@@ -73903,7 +73903,7 @@
         "February": -6.6,
         "March": -8.66,
         "April": 0,
-        "May": -0.52,
+        "May": -0.82,
         "June": -0.18,
         "July": 6.83,
         "August": 1.5,
@@ -73911,7 +73911,7 @@
         "October": -1.28,
         "November": 3.95,
         "December": -16.73,
-        "sum": -21.69
+        "sum": -21.99
       },
       {
         "year": 2017,
@@ -73951,7 +73951,7 @@
       "February": -0.84,
       "March": -6.46,
       "April": 1.22,
-      "May": -0.62,
+      "May": -0.65,
       "June": 0.62,
       "July": 5.09,
       "August": -0.74,
@@ -74097,39 +74097,39 @@
       },
       {
         "year": 2018,
-        "value": 5.55
+        "value": 5.25
       },
       {
         "year": 2019,
-        "value": 23.31
+        "value": 23.01
       },
       {
         "year": 2020,
-        "value": 27.99
+        "value": 27.69
       },
       {
         "year": 2021,
-        "value": 48.76
+        "value": 48.46
       },
       {
         "year": 2022,
-        "value": 25.64
+        "value": 25.34
       },
       {
         "year": 2023,
-        "value": 3.04
+        "value": 2.74
       },
       {
         "year": 2024,
-        "value": 13.82
+        "value": 13.52
       },
       {
         "year": 2025,
-        "value": 23.62
+        "value": 23.32
       },
       {
         "year": 2026,
-        "value": 37.92
+        "value": 37.63
       }
     ]
   },
@@ -74637,7 +74637,7 @@
         "February": -3.48,
         "March": -3.95,
         "April": 6.38,
-        "May": 3.04,
+        "May": 2.98,
         "June": 0.5,
         "July": 3.62,
         "August": 6.64,
@@ -74645,7 +74645,7 @@
         "October": -8.64,
         "November": 1.95,
         "December": -9.01,
-        "sum": -2.94
+        "sum": -3
       },
       {
         "year": 2017,
@@ -74831,39 +74831,39 @@
       },
       {
         "year": 2018,
-        "value": 30.68
+        "value": 30.62
       },
       {
         "year": 2019,
-        "value": 63.62
+        "value": 63.56
       },
       {
         "year": 2020,
-        "value": 82.69
+        "value": 82.63
       },
       {
         "year": 2021,
-        "value": 92.1
+        "value": 92.04
       },
       {
         "year": 2022,
-        "value": 90.95
+        "value": 90.88
       },
       {
         "year": 2023,
-        "value": 102.27
+        "value": 102.21
       },
       {
         "year": 2024,
-        "value": 112.58
+        "value": 112.51
       },
       {
         "year": 2025,
-        "value": 117.67
+        "value": 117.61
       },
       {
         "year": 2026,
-        "value": 143.42
+        "value": 143.36
       }
     ]
   },
@@ -76839,7 +76839,7 @@
         "February": -4.84,
         "March": -2.69,
         "April": -2.27,
-        "May": -1.83,
+        "May": -1.72,
         "June": -6.89,
         "July": 5.56,
         "August": -3.4,
@@ -76847,7 +76847,7 @@
         "October": -8.17,
         "November": 3.2,
         "December": -6.37,
-        "sum": -27.71
+        "sum": -27.6
       },
       {
         "year": 2017,
@@ -76887,7 +76887,7 @@
       "February": -0.32,
       "March": -1.19,
       "April": 1.24,
-      "May": 0.4,
+      "May": 0.41,
       "June": 0.97,
       "July": 1.65,
       "August": 0.19,
@@ -77033,39 +77033,39 @@
       },
       {
         "year": 2018,
-        "value": 3.24
+        "value": 3.35
       },
       {
         "year": 2019,
-        "value": 11.55
+        "value": 11.66
       },
       {
         "year": 2020,
-        "value": 35.83
+        "value": 35.94
       },
       {
         "year": 2021,
-        "value": 23.88
+        "value": 23.99
       },
       {
         "year": 2022,
-        "value": 0.75
+        "value": 0.86
       },
       {
         "year": 2023,
-        "value": -4.56
+        "value": -4.45
       },
       {
         "year": 2024,
-        "value": -5.13
+        "value": -5.02
       },
       {
         "year": 2025,
-        "value": 5.17
+        "value": 5.28
       },
       {
         "year": 2026,
-        "value": 9.34
+        "value": 9.45
       }
     ]
   },
@@ -77573,7 +77573,7 @@
         "February": 4.13,
         "March": -2.1,
         "April": -0.79,
-        "May": 5.64,
+        "May": 6.3,
         "June": -1.25,
         "July": 3.35,
         "August": 25.02,
@@ -77581,7 +77581,7 @@
         "October": -9.63,
         "November": 22.8,
         "December": -2.92,
-        "sum": 44.25
+        "sum": 44.91
       },
       {
         "year": 2017,
@@ -77621,7 +77621,7 @@
       "February": -1.79,
       "March": -2.35,
       "April": -0.01,
-      "May": 3.32,
+      "May": 3.38,
       "June": -1.01,
       "July": 4.32,
       "August": 10.09,
@@ -77767,39 +77767,39 @@
       },
       {
         "year": 2018,
-        "value": 93.51
+        "value": 94.17
       },
       {
         "year": 2019,
-        "value": 92.06
+        "value": 92.72
       },
       {
         "year": 2020,
-        "value": 127.64
+        "value": 128.3
       },
       {
         "year": 2021,
-        "value": 153.84
+        "value": 154.5
       },
       {
         "year": 2022,
-        "value": 110.03
+        "value": 110.69
       },
       {
         "year": 2023,
-        "value": 160.34
+        "value": 161
       },
       {
         "year": 2024,
-        "value": 146.21
+        "value": 146.87
       },
       {
         "year": 2025,
-        "value": 121.08
+        "value": 121.74
       },
       {
         "year": 2026,
-        "value": 104.36
+        "value": 105.02
       }
     ]
   },
@@ -78307,7 +78307,7 @@
         "February": -12.25,
         "March": 3.69,
         "April": -1.71,
-        "May": 7.43,
+        "May": 7.64,
         "June": 7.89,
         "July": 0.14,
         "August": 7.08,
@@ -78315,7 +78315,7 @@
         "October": 3.07,
         "November": 8.62,
         "December": -4.04,
-        "sum": 19.93
+        "sum": 20.13
       },
       {
         "year": 2017,
@@ -78355,7 +78355,7 @@
       "February": 1.71,
       "March": -1,
       "April": 3.07,
-      "May": 1.77,
+      "May": 1.79,
       "June": 4.42,
       "July": 3.05,
       "August": 0.31,
@@ -78501,39 +78501,39 @@
       },
       {
         "year": 2018,
-        "value": 25.45
+        "value": 25.66
       },
       {
         "year": 2019,
-        "value": 19.39
+        "value": 19.6
       },
       {
         "year": 2020,
-        "value": 27.87
+        "value": 28.07
       },
       {
         "year": 2021,
-        "value": 60.58
+        "value": 60.78
       },
       {
         "year": 2022,
-        "value": 44.17
+        "value": 44.37
       },
       {
         "year": 2023,
-        "value": 62.05
+        "value": 62.25
       },
       {
         "year": 2024,
-        "value": 82.72
+        "value": 82.93
       },
       {
         "year": 2025,
-        "value": 111.45
+        "value": 111.66
       },
       {
         "year": 2026,
-        "value": 139.36
+        "value": 139.56
       }
     ]
   },
@@ -79041,7 +79041,7 @@
         "February": -15.94,
         "March": -5.12,
         "April": 0.55,
-        "May": -5.85,
+        "May": -4.04,
         "June": 1.16,
         "July": 4.17,
         "August": 7.87,
@@ -79049,7 +79049,7 @@
         "October": 6.36,
         "November": -2.31,
         "December": -4.96,
-        "sum": -14.09
+        "sum": -12.27
       },
       {
         "year": 2017,
@@ -79089,7 +79089,7 @@
       "February": -0.41,
       "March": 0.87,
       "April": 3.71,
-      "May": -1.22,
+      "May": -1.05,
       "June": 0.8,
       "July": 2.94,
       "August": 0.85,
@@ -79235,39 +79235,39 @@
       },
       {
         "year": 2018,
-        "value": 35.85
+        "value": 37.67
       },
       {
         "year": 2019,
-        "value": 47.46
+        "value": 49.27
       },
       {
         "year": 2020,
-        "value": 77.92
+        "value": 79.73
       },
       {
         "year": 2021,
-        "value": 80.25
+        "value": 82.07
       },
       {
         "year": 2022,
-        "value": 87.38
+        "value": 89.19
       },
       {
         "year": 2023,
-        "value": 96
+        "value": 97.81
       },
       {
         "year": 2024,
-        "value": 128.72
+        "value": 130.53
       },
       {
         "year": 2025,
-        "value": 142.5
+        "value": 144.31
       },
       {
         "year": 2026,
-        "value": 169.53
+        "value": 171.34
       }
     ]
   },
@@ -80876,7 +80876,7 @@
         "February": -4.41,
         "March": -6.65,
         "April": -0.44,
-        "May": -0.77,
+        "May": 0.07,
         "June": -2.87,
         "July": 5.99,
         "August": 0.71,
@@ -80884,7 +80884,7 @@
         "October": -5.26,
         "November": 2.35,
         "December": -12.94,
-        "sum": -24.28
+        "sum": -23.44
       },
       {
         "year": 2017,
@@ -80924,7 +80924,7 @@
       "February": 0.48,
       "March": -3.47,
       "April": 2.34,
-      "May": 0.24,
+      "May": 0.32,
       "June": 0.25,
       "July": 3.44,
       "August": 0.7,
@@ -80938,7 +80938,7 @@
       "February": 45.45,
       "March": 36.36,
       "April": 54.55,
-      "May": 45.45,
+      "May": 54.55,
       "June": 45.45,
       "July": 90.91,
       "August": 45.45,
@@ -81070,39 +81070,39 @@
       },
       {
         "year": 2018,
-        "value": 19.4
+        "value": 20.24
       },
       {
         "year": 2019,
-        "value": 37.7
+        "value": 38.54
       },
       {
         "year": 2020,
-        "value": 52.07
+        "value": 52.91
       },
       {
         "year": 2021,
-        "value": 74.73
+        "value": 75.57
       },
       {
         "year": 2022,
-        "value": 64.68
+        "value": 65.52
       },
       {
         "year": 2023,
-        "value": 63.52
+        "value": 64.36
       },
       {
         "year": 2024,
-        "value": 81.39
+        "value": 82.23
       },
       {
         "year": 2025,
-        "value": 87.43
+        "value": 88.27
       },
       {
         "year": 2026,
-        "value": 94.06
+        "value": 94.9
       }
     ]
   },
@@ -81243,7 +81243,7 @@
         "February": -1.7,
         "March": -6.56,
         "April": 0.46,
-        "May": 6.91,
+        "May": 6.88,
         "June": -0.4,
         "July": 2.96,
         "August": 5.82,
@@ -81251,7 +81251,7 @@
         "October": -8.6,
         "November": -2.1,
         "December": -11,
-        "sum": -14.2
+        "sum": -14.23
       },
       {
         "year": 2017,
@@ -81291,7 +81291,7 @@
       "February": 0.3,
       "March": -0.08,
       "April": 2.96,
-      "May": 5.63,
+      "May": 5.62,
       "June": 2.78,
       "July": 3.25,
       "August": 2.13,
@@ -81437,39 +81437,39 @@
       },
       {
         "year": 2018,
-        "value": 25.07
+        "value": 25.04
       },
       {
         "year": 2019,
-        "value": 55.62
+        "value": 55.59
       },
       {
         "year": 2020,
-        "value": 95.94
+        "value": 95.91
       },
       {
         "year": 2021,
-        "value": 124.02
+        "value": 123.99
       },
       {
         "year": 2022,
-        "value": 102
+        "value": 101.96
       },
       {
         "year": 2023,
-        "value": 135.88
+        "value": 135.84
       },
       {
         "year": 2024,
-        "value": 150.89
+        "value": 150.86
       },
       {
         "year": 2025,
-        "value": 166.73
+        "value": 166.7
       },
       {
         "year": 2026,
-        "value": 186.45
+        "value": 186.42
       }
     ]
   },
@@ -82711,7 +82711,7 @@
         "February": -3.9,
         "March": -5.51,
         "April": 3,
-        "May": 2.83,
+        "May": 2.32,
         "June": 3.05,
         "July": 2.54,
         "August": 5.01,
@@ -82719,7 +82719,7 @@
         "October": -10.63,
         "November": 2.08,
         "December": -10.16,
-        "sum": -11.7
+        "sum": -12.2
       },
       {
         "year": 2017,
@@ -82759,7 +82759,7 @@
       "February": -1.26,
       "March": -1.4,
       "April": 2.94,
-      "May": 1.14,
+      "May": 1.09,
       "June": 1.7,
       "July": 3.73,
       "August": 0.46,
@@ -82905,39 +82905,39 @@
       },
       {
         "year": 2018,
-        "value": 12.36
+        "value": 11.86
       },
       {
         "year": 2019,
-        "value": 26.67
+        "value": 26.17
       },
       {
         "year": 2020,
-        "value": 64.59
+        "value": 64.09
       },
       {
         "year": 2021,
-        "value": 89.21
+        "value": 88.71
       },
       {
         "year": 2022,
-        "value": 56.72
+        "value": 56.22
       },
       {
         "year": 2023,
-        "value": 69.68
+        "value": 69.18
       },
       {
         "year": 2024,
-        "value": 88.36
+        "value": 87.86
       },
       {
         "year": 2025,
-        "value": 84.96
+        "value": 84.45
       },
       {
         "year": 2026,
-        "value": 86.3
+        "value": 85.8
       }
     ]
   },
