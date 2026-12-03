@@ -1,0 +1,81 @@
+OPTIONSCRAFTED — UNIVERSAL FINANCIAL DATA ARCHITECTURE
+ADR / technical handover — 2026-12-03 — revision 1
+STATUS: design and repository audit; implementation and acceptance tests pending.
+Scope: all instruments, not a STZ-specific patch. Preserve existing UI, models and working legacy tools.
+
+1. EVIDENCE AND ROOT CAUSE
+Repository main inspected 2026-12-03. See docs/GOOGLE_SHEETS_DATA_PIPELINE_HANDOVER_2026-11-04.txt and docs/CHANGELOG_OPTIONSCRAFTED.txt for prior decisions.
+Assets master: Tabella Stagionalità, A ticker source, B sorted unique, C:W market metrics and cache lookups. 230 tickers after STZ insertion; formulas currently provisioned to row 1001. Never attach identity to a mutable sorted row.
+Observed published snapshots: tools/probability-station/data/assets.json and platform-app/src/data/assetsSnapshot.json have 230 records; INTU 276.53, STZ 143.89. STZ snapshot name STZ, sector empty, category Unclassified; no STZ in googleSheetsSecAnnual.json or googleSheetsManualFinancials.json. Source build 3d303281aefdb7be5bdd0a321a6cfeec912abb5d; generated preview 1df5801596fa010eded479b908229cb8953f5d8e; build run 47096414006 and Pages run 47096528371 successful. Browser freshness not independently verified.
+main.tsx imports assetsSnapshot.json statically and calls buildValuationTriangulation; CompanyIntelligence renders asset.price and shared valuation. RealResearch.tsx also imports snapshot. Vite build embeds these data.
+valuationTriangulation.ts profileGate rejects unknown sector/profile; STZ therefore has all family outputs pending. verifiedFinancialProfile uses admin classification and pilot data; exact industrial string and broader NON_FINANCIAL_CORPORATION taxonomy must be reconciled, not guessed from name.
+googleSheetsManualFinancials.ts uses a single Dataset (currently NVDA); rejects other symbols and requires 11 metrics before returning any TTM data. Partial useful inputs are discarded.
+secFinancialBridge.ts uses manual TTM/balance + verified annual history; returns metadata alone if neither history nor manual TTM exists.
+visibleDcfComposite.ts uses verifiedFcf and getWaccValuation; WACC currently hardcodes ADBE in waccValuation.ts dataByTicker, USD only, forecast labels hardcoded 2026+year.
+import-sec-sheets.mjs is an AAPL-specific import; universe SEC workflow already exists, normalizes raw snapshots and explicitly dispatches rebuild. Do not remove working ingestion before replacement.
+Existing export handover describes refreshGoogleSheetsDataToGitHub as full seasonality batches of 20 followed by market export; historical triggers 16:15 and 23:15 Europe/Rome, provider 13:15. Current Apps Script source and installed trigger list not independently inspected today; verify before editing.
+STZ Fundamentals and Financial_History rows exist in Sheets, manual rows marked READY by user direction, source confidence Medium. They are NOT independently reconciled against SEC; do not promote to SEC verified. Historical values and links require source audit before use as authoritative facts. Shares outstanding is not diluted weighted-average shares.
+
+2. NON-NEGOTIABLE DESIGN
+Ticker is data, never a code branch. Exceptions must be data-driven, documented and scoped by instrument/metric/tag/period, not hidden assumptions. SEC pilot fixtures remain test fixtures, not production providers.
+One canonical read interface for all modules; no component-specific formula copies. Separate identity, market, financial facts, model assumptions and outputs. No storing a valuation as if it were a reported fact.
+Google Sheets is operational staging/master universe; SEC/provider source facts retain provenance. Preserve all originals and use explicit deterministic resolution. No public credentials; restrict published datasets to authorized fields and distribution rights.
+Missing is null with reason, never zero; legitimate zero retained. Negative earnings/cash flow are valid facts but may make a particular model inapplicable. Partial completeness is not an issuer-wide veto.
+Maintain legacy APIs and UI while migrating through compatibility adapters.
+
+3. CANONICAL CONTRACT (proposed schema v1)
+Identity: instrumentId stable (exchange/MIC + ticker + currency or durable ID), symbol, aliases, legalName, CIK where applicable, instrumentType, valuationProfile, sector, industry, currency.
+Market snapshot: price, currency, quoteAsOf (true observation time if supplied; otherwise date/precision and fetchedAt separately), marketCap, beta + window, EPS/PE as provider market fields, average volume, 52w, dividend forward/TTM distinct. Date-only source must not be fabricated as precise timestamp. Never overwrite financial dates with quote dates.
+Financial fact key: instrumentId, metricId, periodType (FY/Q/TTM/instant), fiscalYear, periodStart, periodEnd, currency, basis (GAAP/adjusted/normalized/estimate), definitionVersion. Value normalized USD or reporting currency absolute units, per-share explicit; original unit/scale, source, sourceUrl, filing date, retrievedAt, reviewStatus, confidence, calculation lineage and flags.
+Assumptions: modelId, scenarioId, currency, asOf, horizon, growth, terminalGrowth, tax, riskFree, ERP, debtCost, NWC policy; label defaults/user overrides separately. Rates canonical decimal, percent display only.
+Output: instrumentId, modelId, status AVAILABLE/PENDING/NOT_APPLICABLE/INVALID, missingInputs[], reasons[], inputsUsed with source/period, output value per share and currency, range, assumptionsVersion, dataVersion, modelVersion. No hidden defaults.
+Manifest: schemaVersion, runId, generatedAt, per-domain updatedAt, count, checksum, previous version, status and freshness. Atomic release pointer only after validation; retain last good release.
+Canonical source map: Assets/ProviderCache/DividendCache -> market; Ticker_Classification -> identity; SEC_Raw -> reported facts; Financial_History -> annual facts (with provenance); Fundamentals -> aggregate TTM and ratios; Manual_Financials_Input -> approved supplemental facts; Manual_Statement_Detail -> detail; Metric_Catalog -> dictionary. Data Census derived, not source. Prevent circular dependencies and double-counting.
+
+4. RESOLUTION AND QUALITY
+Normalize and join by stable identity, not row. Reject ambiguous symbol/currency/exchange matches. CIK maps issuer not share class. Never coerce conflicting classes.
+For same metric/period/basis: comparable reported primary SEC/issuer facts preferred; approved manual/provider fills gaps, newer restatements replace older same basis with lineage. A deliberate override requires reason, approval and audit. Derived metrics recompute from resolved inputs. Do not blend periods or GAAP/adjusted. No silently combining consolidated and parent-only facts.
+Manual READY signifies accepted operational import, not independent source verification; preserve confidence. Existing VERIFIED status in Sheets is operational, not a guarantee of accuracy. Pending review cannot silently become SEC verified.
+Handle blank, N/A, zero, sign conventions, dates/localized decimal strings, scales, currency, duplicates, fiscal calendars and splits. TTM via four quarters or FY+YTD-current minus prior YTD; point-in-time balance never summed. Cross-check OCF-CapEx, balance equation, units, debt/cash definitions, marketCap vs shares*price only diagnostic, annualized dividend vs frequency.
+Record each rejected/conflicting fact; last valid value may be served with stale badge; never refresh its timestamp on failure.
+
+5. MODEL DEPENDENCY CONTRACT
+Operating corporate eligibility based on taxonomy, not name regex alone. Map COMMON_STOCK + NON_FINANCIAL_CORPORATION to operating profile when identity verified; unknown => pending classification. Bank/insurance/REIT/ETF/index/crypto use appropriate separate model or N/A, never force industrial DCF.
+Graham: EPS basis explicit, sector growth assumption, AAA yield where formula requires; book value only for Graham Number. Each formula independently eligible.
+Lynch: EPS, defensible growth assumption, optional yield for PEGY; zero yield is distinct from missing. Nonpositive growth/earnings handled explicitly; avoid double counting yield and growth.
+Manual/CAPM equity DCF: resolved FCF/share (OCF-CapEx proxy for FCFE with debt-flow assumption disclosed), discount/growth/horizon; CAPM additionally beta, Rf, ERP. Do not subtract net debt again. FCF per share uses appropriate shares, not a silently substituted outstanding count.
+WACC enterprise DCF: EBIT, tax, D&A, CapEx, change in operating NWC or explicit scenario assumption, debt, cash/excess investments, market equity, beta, Rf, ERP, cost of debt (market estimate preferred or historical interest/average debt proxy), appropriate diluted shares, terminal growth. Normalize units before formulas; positive denominators; WACC > terminal growth in base and sensitivity. Forecast labels relative to fiscal year, no 2026 constant. FCFF=NOPAT+D&A-CapEx-deltaNWC; EV less net debt and applicable claims plus nonoperating assets = equity. Label proxy and limitations. Do not substitute ADBE assumptions for any issuer.
+Dividend model: forward dividend, cost of equity > growth; distinguish dividend timing. Not required for nonpayers.
+Composite: same visible methods/inputs in Premium Analysis, Company Intelligence, Valuation Lab and dashboard. DCF family is one contribution, not three independent votes. Missing methods excluded from divisor; single family indicative; existing weights retained until explicit methodological change. Scenario overrides isolated from reference fair value. No STZ hardcoded fair value.
+Coverage: evaluate missing fields per method, not all-or-nothing TTM gate; display precise reason and stale flags. PQR/scanner consume canonical metrics with same definitions.
+
+6. MIGRATION PLAN AND RELEASE GATES
+P0 freeze new functionality; inventory actual consumers (including HomeDashboard, LiveUniverseExplorer, PortfolioStudio, OptionsWorkspace, FDVEResearch, premium and legacy Probability Station), scripts and credentials boundaries. Save baseline outputs for AAPL/NVDA/ADBE and category samples; capture data coverage and source hashes. Audit STZ data accuracy. Review actual Apps Script sources/trigger list; don't infer deployed script from historical handover.
+P1 implement versioned multi-ticker data exporter and validation. Read existing Sheets in bounded batches via service account or Apps Script, reuse existing access; no credentials in output. Join classification and provider cache by identity. Publish a manifest and immutable staged datasets with rollback. Unit tests for mapping, units, dedupe, missing/zero, period and conflict resolution. No UI change.
+P2 canonical resolver plus compatibility adapters for verifiedFinancials/secFinancialBridge/googleSheetsManualFinancials. Preserve NVDA/ADBE/AAPL legacy results where inputs unchanged; support partial facts and arbitrary new symbol. Compare old/new outputs across universe; report reason for every intentional change. Switch with feature flag after parity.
+P3 replace WACC dataByTicker with general input builder, remove static year/USD assumptions when valid matching rate data available. Keep model math and existing panels. Verify every eligible model separately, numerical edge cases and cross-module equality. Do not disable protective gates to make coverage appear higher.
+P4 decouple market export from expensive seasonality export. Independent market job at established twice-daily cadence (confirm time zone and actual triggers), SEC/provider jobs separate; use lock, idempotency, cursor, bounded retries/backoff and budget ledger. Runtime market loader uses versioned manifest, cache revalidation and last-good snapshot; no browser secrets or direct provider credentials. Keep static build fallback explicitly stale; compare network asset version with manifest, do not claim live. Price-dependent P/E/yield/upside use same market revision. No need for React rebuild solely for quote change after migration. Keep legacy exports compatible.
+P5 automated admin coverage, deployment smoke tests and rollback. Validate all 230 current instruments plus synthetic new ticker added without source code edit; report eligible/available/pending/N/A by model and reasons. Ensure no regressions in probability/options/portfolio, desktop/mobile. Increase capacity beyond prefilled 1000 only after load and export tests.
+Release separately per phase; no mega-commit. GitHub Actions build includes TypeScript + verify-integration.mjs; add behavioral tests, not only text assertions. Use run IDs and deployed manifest to verify success; source commit alone is not deployment. Rollback by pointer or revert tested commits, retain prior snapshot, avoid destructive Sheet edits.
+
+7. ACCEPTANCE TEST MATRIX (not yet executed)
+T01 New arbitrary operating ticker with valid facts/classification: all supported methods computed without code modification.
+T02 STZ: verify identity, dates, GAAP/adjusted separation, partial input coverage; valid methods show numeric values, incomplete WACC shows exact missing inputs.
+T03 NVDA/ADBE/AAPL: baseline regression, same inputs same outputs; no issuer-specific production branch.
+T04 ETF, index, bank, insurer, REIT, crypto: correct profile/N/A and no industrial valuation leakage.
+T05 Missing FCF but valid EPS: Graham available independent of DCF; missing interest only affects relevant models.
+T06 Zero dividend, negative EPS, invalid rate <= growth, zero shares: explicit legitimate zero or invalid status, no NaN/Infinity.
+T07 FX, duplicate symbols, split, fiscal February, restatement, scale and locale: correct identity/period/units.
+T08 Reorder Assets B, add/remove ticker, repeated import, overlapping batch/retry: no row drift/duplication; removal controlled.
+T09 Quote refresh without fundamentals update or rebuild: same quote/date across modules; stale timestamp visible when network fails.
+T10 Partial export, corrupt JSON, older release, failed deploy: no partial manifest promotion; previous version usable.
+T11 Company Intelligence/Premium/Valuation Lab/Football Field: same model version, assumptions and composite; user overrides clearly isolated.
+T12 full-universe coverage report, source reconciliation and numerical benchmark; no fixed target percentage by fabricating inputs.
+T13 Browser smoke test deployed URL, mobile/desktop, manifest hash and observed data version; no horizontal overflow regression.
+T14 Provider quotas and no credential exposure; check published data rights.
+Definition of done: tests executed with logs, coverage report, commit + build/deploy evidence, documented rollback, user-visible results; no claim that all 230 have every valuation if facts are unavailable.
+
+8. OPERATIONS AND CHANGE CONTROL
+Each phase update docs/CHANGELOG_OPTIONSCRAFTED.txt with date, files, change, inputs, tests pass/fail, missing items, commit/run/deploy, rollback. Maintain schema/version changelog and metric dictionary. Admin show source, freshness, eligibility, missing fields, confidence, last run and next scheduled job only if known. No automatic silent overwrite of formulas or existing source facts.
+Open decisions requiring explicit implementation validation: exact source precedence for adjusted EPS; market debt cost and tax rate defaults; current Apps Script deployed code/triggers; runtime public dataset hosting/cache policy; data redistribution permissions; baseline test artifacts. Existing math/weights unchanged unless separately approved.
+This document is a technical design and audit, not a claim of implementation. No production code, Sheets data, or automation schedules changed by this documentation commit.
