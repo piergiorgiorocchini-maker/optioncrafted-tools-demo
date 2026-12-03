@@ -1,6 +1,12 @@
+import marketSnapshot from "../data/assetsSnapshot.json";
+import researchOverrides from "../data/waccResearchOverrides.json";
+import {googleSheetsSecAnnualHistory} from "../data/googleSheetsSecFinancials";
+import {verifiedFinancialProfile} from "../data/verifiedFinancials";
 export type WaccInputs={
  ticker:string;
  company:string;
+ forecastBaseYear?:number;
+ source?:string;
  financialAsOf:string;
  marketAsOf:string;
  revenueTtm:number;
@@ -25,34 +31,24 @@ export type WaccInputs={
  terminalGrowth:number;
 };
 
-const adobeInputs:WaccInputs={
- ticker:"ADBE",
- company:"Adobe Inc.",
- financialAsOf:"2026-08-28",
- marketAsOf:"2026-11-13",
- revenueTtm:25970,
- revenuePriorTtm:23181,
- fy26RevenueGrowth:0.11914678783289157,
- ebitTtm:9271,
- interestExpenseTtm:260,
- priorYearDebt:6210,
- totalDebt:6363,
- cash:4359,
- shortTermInvestments:1280,
- depreciation:766,
- capex:214,
- historicalNwcCashRelease:498,
- taxRate:0.225,
- dilutedShares:400,
- price:243.08,
- marketCap:94610,
- beta:1.38,
- riskFreeRate:0.0515,
- equityRiskPremium:0.0441,
- terminalGrowth:0.038
-};
-
-export const dataByTicker:Record<string,WaccInputs>={ADBE:adobeInputs};
+// Legacy research scenarios are data, not ticker-specific model logic.
+const overrides=researchOverrides.records as WaccInputs[];
+export function getWaccInputs(ticker:string,currency="USD"):WaccInputs|null {
+ if(currency!=="USD")return null;
+ const symbol=ticker.trim().toUpperCase();
+ const override=overrides.find(r=>r.ticker===symbol);
+ if(override)return override;
+ if(verifiedFinancialProfile(symbol)!=="NON_FINANCIAL_CORPORATION")return null;
+ const market=marketSnapshot.records.find(r=>r.ticker===symbol&&r.currency===currency);
+ const history=googleSheetsSecAnnualHistory(symbol,currency),latest=history.at(-1),prior=history.at(-2);
+ if(!market||!latest||!prior)return null;
+ const fields=[latest.revenue,prior.revenue,latest.operatingIncome,latest.interestExpense,prior.totalDebt,latest.totalDebt,latest.cash,latest.shortTermInvestments,latest.depreciationAndAmortization,latest.capex,latest.dilutedShares,market.price,market.marketCap,market.beta];
+ if(fields.some(x=>typeof x!=="number"||!Number.isFinite(x)))return null;
+ const [revenue,priorRevenue,ebit,interest,priorDebt,debt,cash,investments,da,capex,shares,price,marketCap,beta]=fields as number[];
+ if(revenue<=0||priorRevenue<=0||shares<=0||price<=0||marketCap<=0||beta<0||debt<0||priorDebt<0||interest<0||capex<0||cash<0||investments<0||(debt+priorDebt)<=0)return null;
+ const m=(n:number)=>n/1e6;
+ return {ticker:symbol,company:market.name,financialAsOf:latest.periodEnd,marketAsOf:market.priceDate??"N/D",revenueTtm:m(revenue),revenuePriorTtm:m(priorRevenue),fy26RevenueGrowth:revenue/priorRevenue-1,ebitTtm:m(ebit),interestExpenseTtm:m(interest),priorYearDebt:m(priorDebt),totalDebt:m(debt),cash:m(cash),shortTermInvestments:m(investments),depreciation:m(da),capex:m(capex),historicalNwcCashRelease:0,taxRate:0.21,dilutedShares:m(shares),price,marketCap:m(marketCap),beta,riskFreeRate:0.04,equityRiskPremium:0.055,terminalGrowth:0.025,forecastBaseYear:Number(latest.fiscalYear),source:"SEC annual financials; USD scenario defaults: tax 21%, risk-free 4%, ERP 5.5%, terminal growth 2.5%, forecast delta NWC zero"};
+}
 export const formatMillions=(value:number)=>"$"+new Intl.NumberFormat("en-US",{maximumFractionDigits:1}).format(value)+"m";
 export const formatNumber=(value:number,digits=1)=>new Intl.NumberFormat("en-US",{maximumFractionDigits:digits}).format(value);
 export const formatPct=(value:number,digits=2)=>(value*100).toFixed(digits)+"%";
@@ -84,7 +80,7 @@ export function buildModel(input:WaccInputs){
   const deltaNwc=0;
   const fcff = nopat + depreciation - capex + deltaNwc;
   const discountFactor=1/Math.pow(1+wacc,year);
-  return {year:2026+year,growth,revenue,ebitMargin,ebit,taxRate:input.taxRate,nopat,depreciation,capex,deltaNwc,fcff,discountFactor,pvFcff:fcff*discountFactor};
+  return {year:(input.forecastBaseYear??Number(input.financialAsOf.slice(0,4)))+year,growth,revenue,ebitMargin,ebit,taxRate:input.taxRate,nopat,depreciation,capex,deltaNwc,fcff,discountFactor,pvFcff:fcff*discountFactor};
  });
  const finalFcff=projections[projections.length-1].fcff;
  const terminalValue=finalFcff*(1+input.terminalGrowth)/(wacc-input.terminalGrowth);
@@ -97,6 +93,7 @@ export function buildModel(input:WaccInputs){
  const terminalCases=[0.03,0.035,input.terminalGrowth];
  const sensitivity=waccCases.map((scenarioWacc)=>terminalCases.map((growth)=>{
   const forecastPv=projections.reduce((total,row,index)=>total+row.fcff/Math.pow(1+scenarioWacc,index+1),0);
+  if(scenarioWacc<=growth)return NaN;
   const terminalAtYear5=finalFcff*(1+growth)/(scenarioWacc-growth);
   const presentValue=terminalAtYear5/Math.pow(1+scenarioWacc,5);
   return (forecastPv+presentValue-netDebt)/input.dilutedShares;
@@ -109,7 +106,7 @@ export function buildModel(input:WaccInputs){
 // published valuation bridge. Missing tickers never inherit Adobe assumptions.
 export function getWaccValuation(ticker:string,currency:string="USD"){
  if(currency!=="USD")return null;
- const input=dataByTicker[ticker.toUpperCase()];
+ const input=getWaccInputs(ticker,currency);
  if(!input||input.ticker.toUpperCase()!==ticker.toUpperCase())return null;
  if(!Number.isFinite(input.dilutedShares)||input.dilutedShares<=0)return null;
  const result=buildModel(input);

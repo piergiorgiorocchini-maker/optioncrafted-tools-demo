@@ -212,7 +212,7 @@ export function buildValuationTriangulation(asset:AssetForValuation,options:Valu
     // replace the automatic calculator's current EPS and growth assumptions.
     const manualGraham=options.grahamManual;
     const grahamEps=manualGraham?manualGraham.eps:currentEps;
-    const growthPolicy=grahamSectorGrowth(asset.sector);
+    const growthPolicy=grahamSectorGrowth(asset.sector||universalFinancialRecord(asset.ticker,currency)?.classification?.sector||"");
     const grahamGrowthRate=manualGraham?manualGraham.growth:growthPolicy.rate;
     const grahamAaaYield=manualGraham?manualGraham.aaaYield:aaaYieldSnapshot.value;
     if(!validPositive(grahamEps)){
@@ -368,7 +368,7 @@ export function buildValuationTriangulation(asset:AssetForValuation,options:Valu
     dcfHorizonRange,
     dcfComponents,
     grahamComponents,
-    source:manualTtm?"Google Sheets SEC_Raw + NVDA manual TTM statement snapshot · annual SEC history for growth + shared family-balanced model":"Google Sheets SEC_Raw · verified annual SEC facts + shared family-balanced model",
+    source:manualTtm?"Google Sheets SEC_Raw + manual TTM statement snapshot · annual SEC history for growth + shared family-balanced model":"Google Sheets SEC_Raw · verified annual SEC facts + shared family-balanced model",
     sourceAsOf,
     importedAt:manualTtm?.importedAt??googleSheetsSecFinancialsMetadata.sourceImportedAt,
     profileBasis:profile.basis,

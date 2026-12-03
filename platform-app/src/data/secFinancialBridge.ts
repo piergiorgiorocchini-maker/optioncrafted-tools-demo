@@ -1,3 +1,4 @@
+import {universalFinancialRecord,acceptedManualFcf} from "./universalFinancials";
 import type {FundamentalInputs} from "../core/fundamentalMetrics";
 import {verifiedAnnualHistory,verifiedFinancialProfile} from "./verifiedFinancials";
 import {getManualBalanceSheetSnapshot,getManualTtmFinancials} from "./googleSheetsManualFinancials";
@@ -15,6 +16,9 @@ export function getSecFinancialClassification(ticker:string):SecClassification{
 export type SecFinancialInputs=Partial<FundamentalInputs>&{periodEnd?:string;fiscalYear?:string;profile?:string;instrumentType?:string;currency?:string;source?:string;balanceSheetPeriodEnd?:string;balanceSheetNote?:string};
 export function getSecFinancialInputs(ticker:string,currency?:string):SecFinancialInputs{
  const classification=getSecFinancialClassification(ticker);
+ const universal=universalFinancialRecord(ticker,currency),accepted=universal?.manualTtm;
+ const fact=(key:string)=>accepted?.facts[key]?.value??null;
+ const useAccepted=Boolean(accepted&&(!verifiedAnnualHistory(ticker,currency).at(-1)?.periodEnd||accepted.periodEnd>verifiedAnnualHistory(ticker,currency).at(-1)!.periodEnd));
  const latest=verifiedAnnualHistory(ticker,currency).at(-1);
  const manualTtm=getManualTtmFinancials(ticker,currency);
  const manualBalance=getManualBalanceSheetSnapshot(ticker,currency);
@@ -28,9 +32,10 @@ export function getSecFinancialInputs(ticker:string,currency?:string):SecFinanci
   ...(manualBalance?{balanceSheetPeriodEnd:manualBalance.periodEnd,balanceSheetNote:manualBalance.currentLiabilitiesDerivedNote}:{})
  };
  if(classification.isFundOrIndex||classification.isFinancial)return metadata;
- if(!latest&&!manualTtm)return metadata;
+ if(!latest&&!manualTtm&&!useAccepted)return metadata;
  return {...metadata,
-  cash:manualBalance?.cashAndShortTermInvestments??latest?.cash??null,
+  ...(useAccepted&&!manualTtm?{periodEnd:accepted!.periodEnd,currency:accepted!.currency,source:"Accepted manual facts · not independently SEC reconciled"}:{}),
+  cash:manualBalance?.cashAndShortTermInvestments??(useAccepted?fact("cash"):null)??latest?.cash??null,
   shortTermInvestments:null,
   currentAssets:manualBalance?.currentAssets??latest?.currentAssets??null,
   currentLiabilities:manualBalance?.currentLiabilities??latest?.currentLiabilities??null,
@@ -38,10 +43,10 @@ export function getSecFinancialInputs(ticker:string,currency?:string):SecFinanci
   receivables:manualBalance?.receivables??null,
   totalDebt:manualBalance?.totalDebt??latest?.totalDebt??null,
   minorityInterest:null,preferredEquity:null,
-  ebitda:manualTtm?.calculatedEbitda??latest?.ebitda??null,
-  ebit:manualTtm?.operatingIncome??latest?.operatingIncome??null,
-  interestExpense:manualTtm?.interestExpense??latest?.interestExpense??null,
-  freeCashFlow:manualTtm?.freeCashFlow??latest?.fcf??null,
+  ebitda:manualTtm?.calculatedEbitda??(useAccepted&&fact("operatingIncome")!==null&&fact("depreciationAndAmortization")!==null?fact("operatingIncome")!+fact("depreciationAndAmortization")!:null)??latest?.ebitda??null,
+  ebit:manualTtm?.operatingIncome??(useAccepted?fact("operatingIncome"):null)??latest?.operatingIncome??null,
+  interestExpense:manualTtm?.interestExpense??(useAccepted?fact("interestExpense"):null)??latest?.interestExpense??null,
+  freeCashFlow:manualTtm?.freeCashFlow??(useAccepted?acceptedManualFcf(ticker,currency)?.ttmAmount:null)??latest?.fcf??null,
   equity:manualBalance?.equity??latest?.equity??null
  };
 }

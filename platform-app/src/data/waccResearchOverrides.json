@@ -1,0 +1,32 @@
+{
+  "records": [
+    {
+      "ticker": "ADBE",
+      "company": "Adobe Inc.",
+      "financialAsOf": "2026-08-28",
+      "marketAsOf": "2026-11-13",
+      "revenueTtm": 25970,
+      "revenuePriorTtm": 23181,
+      "fy26RevenueGrowth": 0.11914678783289157,
+      "ebitTtm": 9271,
+      "interestExpenseTtm": 260,
+      "priorYearDebt": 6210,
+      "totalDebt": 6363,
+      "cash": 4359,
+      "shortTermInvestments": 1280,
+      "depreciation": 766,
+      "capex": 214,
+      "historicalNwcCashRelease": 498,
+      "taxRate": 0.225,
+      "dilutedShares": 400,
+      "price": 243.08,
+      "marketCap": 94610,
+      "beta": 1.38,
+      "riskFreeRate": 0.0515,
+      "equityRiskPremium": 0.0441,
+      "terminalGrowth": 0.038,
+      "source": "Legacy documented research scenario",
+      "forecastBaseYear": 2026
+    }
+  ]
+}
