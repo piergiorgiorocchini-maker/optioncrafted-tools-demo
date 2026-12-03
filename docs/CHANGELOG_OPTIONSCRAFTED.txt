@@ -230,3 +230,9 @@ IN CORSO / PROSSIMI PUNTI
 4. Solo dopo approvazione visiva, riordinare o rimuovere i pannelli inferiori ridondanti di Required Return e Graham, senza eliminare spiegazioni metodologiche e provenance utili.
 5. Conservare lo stesso principio nelle prossime schede: il risultato prioritario in alto, moduli compatti e leggibili, chiara distinzione fra input automatici e manuali, valori di output non enfatizzati indiscriminatamente.
 
+
+
+2026-12-03 — UNIVERSAL FINANCIAL DATA ARCHITECTURE / ADR
+- Audit: STZ market record present but missing sector and classified as Unclassified; no STZ in SEC annual or manual snapshot. Manual adapter single NVDA dataset; WACC dataByTicker only ADBE; market snapshot embedded at build; seasonality and market export coupled per existing handover.
+- Added docs/UNIVERSAL_FINANCIAL_DATA_ARCHITECTURE_2026-12-03.txt (design revision 1, commit 5af5a1962e3a079ae1485ebadb76b5407e221b6b). Canonical identity/facts/market/assumptions/results contract, source resolution, model-level eligibility, phased migration P0–P5, 14 acceptance tests, rollback and operations rules.
+- No production code, spreadsheet or trigger changes in this documentation step. No acceptance tests executed. Next implementation starts with baseline and audit of actual deployed Apps Script, then universal exporter and compatibility resolver. STZ is a regression case, never a hardcoded model branch.
