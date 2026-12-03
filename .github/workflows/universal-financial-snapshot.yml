@@ -1,0 +1,58 @@
+name: Universal financial snapshot
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 5,15 * * 1-5'
+  push:
+    branches: [main]
+    paths:
+      - 'platform-app/scripts/export-universal-financials.mjs'
+      - 'platform-app/scripts/universal-data-contract.mjs'
+      - 'platform-app/scripts/universal-data-contract.test.mjs'
+      - '.github/workflows/universal-financial-snapshot.yml'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: universal-financial-snapshot
+  cancel-in-progress: false
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test data contract
+        run: node platform-app/scripts/universal-data-contract.test.mjs
+      - name: Export accepted Sheets data
+        env:
+          OPTIONSCRAFTED_SHEET_ID: 1Qw5cxoUEwGKExwWv3IRRSyiWvCykZFdfFfqKs3FVrgw
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: node platform-app/scripts/export-universal-financials.mjs
+      - name: Publish snapshot
+        id: publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add platform-app/src/data/universalFinancialSnapshot.json
+          echo "changed=false" >> "$GITHUB_OUTPUT"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "data: refresh universal financial snapshot"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main || { git rebase --abort; exit 1; }
+            if git push origin HEAD:main; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          done
+          exit 1
+      - name: Rebuild preview
+        if: steps.publish.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build-platform-preview.yml --ref main

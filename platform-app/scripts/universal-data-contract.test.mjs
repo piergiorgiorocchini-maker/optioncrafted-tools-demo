@@ -1,0 +1,8 @@
+import assert from "node:assert/strict";
+import {buildUniversalSnapshot} from "./universal-data-contract.mjs";
+const t={assets:[["Ticker Ordinato","Currency"],["ZNEW","USD"],["OTHER","USD"]],classifications:[["Ticker","Instrument Type","Internal Valuation Profile"],["ZNEW","COMMON_STOCK","NON_FINANCIAL_CORPORATION"]],fundamentals:[["Ticker","Currency","EPS TTM","Free Cash Flow TTM","Primary Source"],["ZNEW","USD",0,10,"Issuer"]],manual:[["Ticker","Metric ID","Period Type","Period End","Value","Scale","Currency","Review Status","Import Status","Period Start"],["ZNEW","cashFromOperations","TTM","2026-09-30",12,1000000,"USD","VERIFIED","READY","2025-10-01"],["ZNEW","capex","TTM","2026-09-30",2,1000000,"USD","VERIFIED","READY","2025-10-01"],["OTHER","netIncome","TTM","2026-09-30",1,1,"USD","PENDING","READY","2025-10-01"]]};
+const result=buildUniversalSnapshot(t);assert.equal(result.records.length,2);assert.equal(result.records[0].fundamental.epsTtm,0);assert.equal(result.records[0].manualTtm.facts.cashFromOperations.value,12000000);assert.equal(result.records[1].manualTtm,null);assert.equal(result.records[1].classification,null);
+const reordered=buildUniversalSnapshot({...t,assets:[t.assets[0],t.assets[2],t.assets[1]]});assert.deepEqual(reordered.records.find(r=>r.ticker==="ZNEW"),result.records[0]);
+assert.throws(()=>buildUniversalSnapshot({...t,assets:[...t.assets,t.assets[1]]}),/Duplicate/);
+assert.throws(()=>buildUniversalSnapshot({...t,manual:[...t.manual,["ZNEW","capex","TTM","2026-09-30",3,1000000,"USD","VERIFIED","READY","2025-10-01"]]}),/Conflicting/);
+console.log("Universal data contract: synthetic new ticker, scale, zero, pending, reorder, duplicates and conflicts passed");

@@ -4,6 +4,7 @@ import appleResearch from "./aaplResearch.json";
 import adminCoverage from "./adminCoverageSnapshot.json";
 import {googleSheetsSecAnnualHistory,type SecAnnualFinancialYear} from "./googleSheetsSecFinancials";
 import {getManualTtmFinancials} from "./googleSheetsManualFinancials";
+import {universalFinancialRecord,acceptedManualFcf} from "./universalFinancials";
 
 type Fact={status:string;value?:number;periodEnd?:string};
 type Year={metrics:Record<string,Fact>};
@@ -12,7 +13,7 @@ type CoverageTicker={ticker:string;instrumentType?:string;valuationProfile?:stri
 const companies=audit.companies as unknown as Company[];
 const classified=(adminCoverage as unknown as {tickers:CoverageTicker[]}).tickers;
 const financialProfiles=new Set(["BANK","CONSUMER_FINANCE","BROKERAGE","FINANCIAL_MARKET_INFRASTRUCTURE","INSURANCE"]);
-const tickerClassification=(ticker:string)=>classified.find(company=>company.ticker.toUpperCase()===ticker.trim().toUpperCase());
+const tickerClassification=(ticker:string)=>{const fresh=universalFinancialRecord(ticker)?.classification;return fresh&&fresh.status!=="REVIEW_REQUIRED"?fresh:classified.find(company=>company.ticker.toUpperCase()===ticker.trim().toUpperCase());};
 const isFundOrIndex=(ticker:string)=>{
  const entry=tickerClassification(ticker),type=String(entry?.instrumentType||"").toUpperCase(),profile=String(entry?.valuationProfile||"").toUpperCase();
  return ["ETF","INDEX"].includes(type)||/ETF|INDEX/.test(profile);
@@ -22,7 +23,7 @@ const isReitOrMlp=(ticker:string)=>/REIT|MLP/.test(String(tickerClassification(t
 
 export function verifiedFinancialProfile(ticker:string):string|null{
  const symbol=ticker.trim().toUpperCase();
- return classified.find(company=>company.ticker.toUpperCase()===symbol)?.valuationProfile??companies.find(company=>company.ticker===symbol)?.profile??null;
+ return tickerClassification(symbol)?.valuationProfile??companies.find(company=>company.ticker===symbol)?.profile??null;
 }
 const value=(m:Record<string,Fact>,key:string):number|null=>{
  const f=m[key];return f&&["AVAILABLE","DERIVED"].includes(f.status)&&typeof f.value==="number"&&Number.isFinite(f.value)?f.value:null;
@@ -123,7 +124,9 @@ export function verifiedFcf(ticker:string,currency?:string):VerifiedFcf{
   basis:"Manual TTM "+manualTtm.periodStart+" to "+manualTtm.periodEnd+" · CFO − CapEx · diluted shares",
   warning:"TTM FCF/share = (operating cash flow − CapEx) ÷ reported diluted weighted-average shares. The screenshot's $168.14B FCFF is retained separately and is not substituted for this standard FCF measure.",
   sourceUrl:manualTtm.sourceUrl};
+ const accepted=acceptedManualFcf(symbol,requested);
  const rows=verifiedAnnualHistory(symbol,requested),latest=rows.at(-1);
+ if(accepted?.perShare!==null&&accepted?.perShare!==undefined&&(!latest?.periodEnd||accepted.periodEnd>latest.periodEnd))return accepted;
  if(!latest||latest.fcf===null)return {perShare:null,annualAmount:null,currency:latest?.currency??null,periodEnd:latest?.periodEnd??null,basis:"SEC annual",warning:"Annual FCF unavailable.",sourceUrl:latest?.fcfSourceUrl??null};
  const annualAmount=latest.fcf,periodEnd=latest.periodEnd||null;
  const capexNote=latest.fcfNote?(" CapEx source: "+latest.fcfNote):"";

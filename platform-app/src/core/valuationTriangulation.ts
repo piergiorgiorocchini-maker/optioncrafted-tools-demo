@@ -2,6 +2,7 @@ import {grahamModel,modelDefaults} from "./valuationModels";
 import aaaYieldSnapshot from "../data/aaaYieldSnapshot.json";
 import {googleSheetsSecAnnualHistory,googleSheetsSecFinancialsMetadata,type SecAnnualFinancialYear} from "../data/googleSheetsSecFinancials";
 import {verifiedFinancialProfile} from "../data/verifiedFinancials";
+import {universalFinancialRecord} from "../data/universalFinancials";
 import {getManualTtmFinancials} from "../data/googleSheetsManualFinancials";
 import {buildVisibleDcfComposite} from "./visibleDcfComposite";
 import {grahamSectorGrowth} from "./grahamSectorGrowth";
@@ -123,7 +124,9 @@ function median(values:number[]):number|null{
 function profileGate(asset:AssetForValuation):{eligible:boolean;basis:string;quality:number;reason:string|null;profile:"operating"|"bank"|"fund"|"unknown"}{
   const known=verifiedFinancialProfile(asset.ticker)?.toLowerCase()??null;
   const identity=`${asset.ticker} ${asset.name} ${asset.category??""}`.toLowerCase();
-  const sector=asset.sector.trim().toLowerCase();
+  const classification=universalFinancialRecord(asset.ticker,asset.currency)?.classification;
+  const sector=(asset.sector||classification?.sector||"").trim().toLowerCase();
+  if(known&&(/^(etf_|.*_index$|broad_market_index$|volatility_index$|preferred_|reit$|mlp$|digital_asset_equity$|crypto_exchange$|fintech_stablecoin$|payments_fintech$|payments_network$|managed_care$|consumer_finance$|brokerage$|financial_market_infrastructure$|insurance$)/.test(known)))return {eligible:false,basis:"Issuer classification",quality:0,reason:"Issuer profile requires a dedicated valuation policy; generic operating models are not enabled.",profile:"unknown"};
   if(/\b(etf|exchange traded fund|index fund|mutual fund|commodity trust|gold trust|unit trust)\b/.test(identity)){
     return {eligible:false,basis:"Google Sheets instrument name/category",quality:0,reason:"ETF, fund or trust: issuer-level DCF and earnings valuation is not applicable to the security itself.",profile:"fund"};
   }
@@ -135,6 +138,9 @@ function profileGate(asset:AssetForValuation):{eligible:boolean;basis:string;qua
   }
   if(/financial services|financials|real estate|reit|insurance|bank/.test(sector)){
     return {eligible:false,basis:"Google Sheets sector classification",quality:0,reason:"Financial or real-estate sector: generic industrial methods are disabled until a profile-specific model is available.",profile:"unknown"};
+  }
+  if(known==="non_financial_corporation"){
+    return {eligible:true,basis:"Google Sheets corporate classification",quality:0.78,reason:null,profile:"operating"};
   }
   if(known==="industrial"){
     return {eligible:true,basis:"20-company SEC validation pilot",quality:1,reason:null,profile:"operating"};

@@ -1,0 +1,3986 @@
+{
+  "schemaVersion": 1,
+  "source": "Google Sheets master / operationally accepted manual facts",
+  "records": [
+    {
+      "ticker": "AAAU",
+      "currency": "USD",
+      "classification": {
+        "name": "Goldman Sachs Physical Gold ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_COMMODITY_PRECIOUS_METALS",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001708646",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "AAPL",
+      "currency": "USD",
+      "classification": {
+        "name": "Apple Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000320193",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": {
+        "source": "SEC 2025 10-K + 2026 Q3 10-Q; Sheets snapshot",
+        "updatedAt": "2026-10-28",
+        "fiscalPeriod": "Q3 FY2026 / TTM Jun 27",
+        "confidence": "Medium",
+        "revenueTtm": 466823000000,
+        "epsTtm": 8.72,
+        "normalizedEps5y": null,
+        "freeCashFlowTtm": 136683000000,
+        "fcfPerShare": 9.356105563413365,
+        "totalDebt": 84344000000,
+        "netDebt": -62173000000,
+        "bookValuePerShare": 7.359865310083953,
+        "expectedEpsGrowth": null
+      },
+      "manualTtm": null
+    },
+    {
+      "ticker": "ABNB",
+      "currency": "USD",
+      "classification": {
+        "name": "Airbnb Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001559720",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ACN",
+      "currency": "USD",
+      "classification": {
+        "name": "Accenture Plc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001467373",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ADBE",
+      "currency": "USD",
+      "classification": {
+        "name": "Adobe Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000796343",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": {
+        "ticker": "ADBE",
+        "currency": "USD",
+        "periodStart": "2025-08-30",
+        "periodEnd": "2026-08-28",
+        "fiscalYear": "2026",
+        "facts": {
+          "revenue": {
+            "value": 25970000000,
+            "source": "SEC FY2025 Form 10-K + Q3 FY2026 Form 10-Q (TTM reconstruction)",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "netIncome": {
+            "value": 7284000000,
+            "source": "SEC FY2025 Form 10-K + Q3 FY2026 Form 10-Q (TTM reconstruction)",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "operatingIncome": {
+            "value": 9271000000,
+            "source": "SEC FY2025 Form 10-K + Q3 FY2026 Form 10-Q (TTM reconstruction)",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "cashFromOperations": {
+            "value": 10806000000,
+            "source": "SEC FY2025 Form 10-K + Q3 FY2026 Form 10-Q (TTM reconstruction)",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "capex": {
+            "value": 214000000,
+            "source": "SEC FY2025 Form 10-K + Q3 FY2026 Form 10-Q (TTM reconstruction)",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "epsDiluted": {
+            "value": 17.91,
+            "source": "SEC FY2025 Form 10-K + Q3 FY2026 Form 10-Q (TTM reconstruction)",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
+            "unit": "USD/share",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "grossProfit": {
+            "value": 23179000000,
+            "source": "SEC FY2025 Form 10-K + Q3 FY2026 Form 10-Q (TTM reconstruction)",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "costOfRevenue": {
+            "value": 2791000000,
+            "source": "SEC FY2025 Form 10-K + Q3 FY2026 Form 10-Q (TTM reconstruction)",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "depreciationAndAmortization": {
+            "value": 766000000,
+            "source": "SEC FY2025 Form 10-K + Q3 FY2026 Form 10-Q (TTM reconstruction)",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "interestExpense": {
+            "value": 260000000,
+            "source": "SEC FY2025 Form 10-K + Q3 FY2026 Form 10-Q (TTM reconstruction)",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          }
+        }
+      }
+    },
+    {
+      "ticker": "ADI",
+      "currency": "USD",
+      "classification": {
+        "name": "Analog Devices Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000006281",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ADP",
+      "currency": "USD",
+      "classification": {
+        "name": "Automatic Data Processing Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000008670",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ADSK",
+      "currency": "USD",
+      "classification": {
+        "name": "Autodesk Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000769397",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "AEP",
+      "currency": "USD",
+      "classification": {
+        "name": "American Electric Power Company Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Utilities",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000004904",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ALAB",
+      "currency": "USD",
+      "classification": {
+        "name": "Astera Labs Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001736297",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ALNY",
+      "currency": "USD",
+      "classification": {
+        "name": "Alnylam Pharmaceuticals, Inc.",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Healthcare",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001178670",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "AMAT",
+      "currency": "USD",
+      "classification": {
+        "name": "Applied Materials Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000006951",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "AMD",
+      "currency": "USD",
+      "classification": {
+        "name": "Advanced Micro Devices Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000002488",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "AMGN",
+      "currency": "USD",
+      "classification": {
+        "name": "Amgen Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Healthcare",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000318154",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "AMLP",
+      "currency": "USD",
+      "classification": {
+        "name": "Alerian MLP ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_MLP",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "AMZN",
+      "currency": "USD",
+      "classification": {
+        "name": "Amazon.com Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001018724",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "APP",
+      "currency": "USD",
+      "classification": {
+        "name": "Applovin Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001751008",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ARM",
+      "currency": "USD",
+      "classification": {
+        "name": "Arm Holdings PLC - ADR",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001973239",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ASML",
+      "currency": "USD",
+      "classification": {
+        "name": "ASML Holding NV",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000937966",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ASST",
+      "currency": "USD",
+      "classification": {
+        "name": "Strive Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "DIGITAL_ASSET_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001920406",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "AVGO",
+      "currency": "USD",
+      "classification": {
+        "name": "Broadcom Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001730168",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "AXON",
+      "currency": "USD",
+      "classification": {
+        "name": "Axon Enterprise Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001069183",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "AXP",
+      "currency": "USD",
+      "classification": {
+        "name": "American Express Co",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "CONSUMER_FINANCE",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000004962",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "BA",
+      "currency": "USD",
+      "classification": {
+        "name": "Boeing Co",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000012927",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "BAC",
+      "currency": "USD",
+      "classification": {
+        "name": "Bank of America Corporation",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "BANK",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000070858",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "BHP",
+      "currency": "USD",
+      "classification": {
+        "name": "BHP Group Ltd",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Basic Materials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000811809",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "BIL",
+      "currency": "USD",
+      "classification": {
+        "name": "State Street SPDR Bloomberg 1-3 Month T-Bill ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_FIXED_INCOME",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "BKNG",
+      "currency": "USD",
+      "classification": {
+        "name": "Booking Holdings Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001075531",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "BKR",
+      "currency": "USD",
+      "classification": {
+        "name": "Baker Hughes Co",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Energy",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001701605",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "BTBT",
+      "currency": "USD",
+      "classification": {
+        "name": "Bit Digital, Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "DIGITAL_ASSET_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001710350",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "BTC",
+      "currency": "USD",
+      "classification": {
+        "name": "Grayscale Bitcoin Mini Trust ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_DIGITAL_ASSET",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0002015034",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "BTCS",
+      "currency": "USD",
+      "classification": {
+        "name": "BTCS Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "DIGITAL_ASSET_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001436229",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CAT",
+      "currency": "USD",
+      "classification": {
+        "name": "Caterpillar Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000018230",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CCCM",
+      "currency": "CAD",
+      "classification": {
+        "name": "C3 Metals Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CCEP",
+      "currency": "USD",
+      "classification": {
+        "name": "Coca-Cola Europacific Partners PLC",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Defensive",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001650107",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CDNS",
+      "currency": "USD",
+      "classification": {
+        "name": "Cadence Design Systems Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000813672",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CEG",
+      "currency": "USD",
+      "classification": {
+        "name": "Constellation Energy Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Utilities",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001868275",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CI",
+      "currency": "USD",
+      "classification": {
+        "name": "Cigna Group",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "MANAGED_CARE",
+        "sector": "Healthcare",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001739940",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CMCSA",
+      "currency": "USD",
+      "classification": {
+        "name": "Comcast Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Communication Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001166691",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "COIN",
+      "currency": "USD",
+      "classification": {
+        "name": "Coinbase Global Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "CRYPTO_EXCHANGE",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001679788",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CONL",
+      "currency": "USD",
+      "classification": {
+        "name": "GraniteShares 2x Long COIN Daily ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_LEVERAGED_SINGLE_STOCK",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "COST",
+      "currency": "USD",
+      "classification": {
+        "name": "Costco Wholesale Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Defensive",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000909832",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CPA",
+      "currency": "USD",
+      "classification": {
+        "name": "Copa Holdings, S.A.",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001345105",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CPRT",
+      "currency": "USD",
+      "classification": {
+        "name": "Copart Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000900075",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CRCL",
+      "currency": "USD",
+      "classification": {
+        "name": "Circle Internet Group Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "FINTECH_STABLECOIN",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001876042",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CRM",
+      "currency": "USD",
+      "classification": {
+        "name": "Salesforce Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001108524",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CRWD",
+      "currency": "USD",
+      "classification": {
+        "name": "Crowdstrike Holdings Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001535527",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CRWV",
+      "currency": "USD",
+      "classification": {
+        "name": "CoreWeave Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001769628",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CSCO",
+      "currency": "USD",
+      "classification": {
+        "name": "Cisco Systems Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000858877",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CSX",
+      "currency": "USD",
+      "classification": {
+        "name": "CSX Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000277948",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CTAS",
+      "currency": "USD",
+      "classification": {
+        "name": "Cintas Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000723254",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "CVX",
+      "currency": "USD",
+      "classification": {
+        "name": "Chevron Corporation",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Energy",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000093410",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "DASH",
+      "currency": "USD",
+      "classification": {
+        "name": "Doordash, Inc.",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Communication Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001792789",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "DDOG",
+      "currency": "USD",
+      "classification": {
+        "name": "Datadog Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001561550",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "DE",
+      "currency": "USD",
+      "classification": {
+        "name": "Deere & Co",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000315189",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "DFS",
+      "currency": "GBX",
+      "classification": {
+        "name": "DFS Furniture PLC",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "DURA",
+      "currency": "USD",
+      "classification": {
+        "name": "VanEck Durable High Dividend ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY_STRATEGY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "DXCM",
+      "currency": "USD",
+      "classification": {
+        "name": "DexCom Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Healthcare",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001093557",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "EA",
+      "currency": "USD",
+      "classification": {
+        "name": "",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "EEM",
+      "currency": "USD",
+      "classification": {
+        "name": "iShares MSCI Emerging Markets ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "EFA",
+      "currency": "USD",
+      "classification": {
+        "name": "iShares MSCI EAFE ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "EL",
+      "currency": "USD",
+      "classification": {
+        "name": "Estee Lauder Companies Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Defensive",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001001250",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ENVL",
+      "currency": "",
+      "classification": {
+        "name": "",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Energy",
+        "status": "REVIEW_REQUIRED",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "EPD",
+      "currency": "USD",
+      "classification": {
+        "name": "Enterprise Products Partners L.P",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "MLP",
+        "sector": "Energy",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001061219",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ETH",
+      "currency": "USD",
+      "classification": {
+        "name": "Grayscale Ethereum Staking Mini ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_DIGITAL_ASSET",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0002020455",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "EWZ",
+      "currency": "USD",
+      "classification": {
+        "name": "Ishares Msci Brazil ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "EXC",
+      "currency": "USD",
+      "classification": {
+        "name": "Exelon Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Utilities",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001109357",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "FANG",
+      "currency": "USD",
+      "classification": {
+        "name": "Diamondback Energy Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Energy",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001539838",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "FAST",
+      "currency": "USD",
+      "classification": {
+        "name": "Fastenal Co",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000815556",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "FCX",
+      "currency": "USD",
+      "classification": {
+        "name": "Freeport-McMoRan Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Basic Materials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000831259",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "FER",
+      "currency": "USD",
+      "classification": {
+        "name": "Ferrovial NV",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001468522",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "FTNT",
+      "currency": "USD",
+      "classification": {
+        "name": "Fortinet Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001262039",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "FXI",
+      "currency": "USD",
+      "classification": {
+        "name": "iShares China Large-Cap ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "GBTC",
+      "currency": "USD",
+      "classification": {
+        "name": "Grayscale Bitcoin Trust ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_DIGITAL_ASSET",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001588489",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "GDX",
+      "currency": "USD",
+      "classification": {
+        "name": "VanEck Gold Miners ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_COMMODITY_MINERS",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "GDXY",
+      "currency": "USD",
+      "classification": {
+        "name": "YieldMax Gold Miners Option Income Strategy ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY_STRATEGY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "GE",
+      "currency": "USD",
+      "classification": {
+        "name": "General Electric Company",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000040545",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "GEHC",
+      "currency": "USD",
+      "classification": {
+        "name": "GE HealthCare Technologies Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Healthcare",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001932393",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "GILD",
+      "currency": "USD",
+      "classification": {
+        "name": "Gilead Sciences, Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Healthcare",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000882095",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "GLD",
+      "currency": "USD",
+      "classification": {
+        "name": "SPDR Gold Trust",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_COMMODITY_PRECIOUS_METALS",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001222333",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "GLDM",
+      "currency": "USD",
+      "classification": {
+        "name": "SPDR Gold MiniShares Trust",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_COMMODITY_PRECIOUS_METALS",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001618181",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "GME",
+      "currency": "USD",
+      "classification": {
+        "name": "GameStop Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001326380",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "GOLD",
+      "currency": "USD",
+      "classification": {
+        "name": "Gold.com Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001591588",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "GOOG",
+      "currency": "USD",
+      "classification": {
+        "name": "Alphabet Inc Class C",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Communication Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001652044",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "GOOGL",
+      "currency": "USD",
+      "classification": {
+        "name": "Alphabet Inc Class A",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Communication Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001652044",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "GUNR",
+      "currency": "USD",
+      "classification": {
+        "name": "Northern Trust Morningstar Glbl Upstm Ntrl Res ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "HD",
+      "currency": "USD",
+      "classification": {
+        "name": "Home Depot Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000354950",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "HDB",
+      "currency": "USD",
+      "classification": {
+        "name": "HDFC Bank Ltd",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "BANK",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001144967",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "HON",
+      "currency": "USD",
+      "classification": {
+        "name": "Honeywell International Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000773840",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "HONA",
+      "currency": "USD",
+      "classification": {
+        "name": "Honeywell Aerospace Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0002089271",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "HOOD",
+      "currency": "USD",
+      "classification": {
+        "name": "Robinhood Markets Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "BROKERAGE",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001783879",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "IAU",
+      "currency": "USD",
+      "classification": {
+        "name": "iShares Gold Trust",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_COMMODITY_PRECIOUS_METALS",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001278680",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "IBB",
+      "currency": "USD",
+      "classification": {
+        "name": "iShares Biotechnology ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "IBIT",
+      "currency": "USD",
+      "classification": {
+        "name": "iShares Bitcoin Trust ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_DIGITAL_ASSET",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001980994",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ICE",
+      "currency": "USD",
+      "classification": {
+        "name": "Intercontinental Exchange Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "FINANCIAL_MARKET_INFRASTRUCTURE",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001571949",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "IDXX",
+      "currency": "USD",
+      "classification": {
+        "name": "IDEXX Laboratories Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Healthcare",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000874716",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "IEMG",
+      "currency": "USD",
+      "classification": {
+        "name": "iShares Core MSCI Emerging Markets ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "INDA",
+      "currency": "GBX",
+      "classification": {
+        "name": "UBS MSCI India SF ETF ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "INDEXNASDAQ:.IXIC",
+      "currency": "",
+      "classification": {
+        "name": "Nasdaq Composite",
+        "instrumentType": "INDEX",
+        "valuationProfile": "BROAD_MARKET_INDEX",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "INTC",
+      "currency": "USD",
+      "classification": {
+        "name": "Intel Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000050863",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "INTU",
+      "currency": "USD",
+      "classification": {
+        "name": "Intuit Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000896878",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ISRG",
+      "currency": "USD",
+      "classification": {
+        "name": "Intuitive Surgical Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Healthcare",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001035267",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ITUB",
+      "currency": "USD",
+      "classification": {
+        "name": "Itau Unibanco Holding SA ADR",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "BANK",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001132597",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ITW",
+      "currency": "USD",
+      "classification": {
+        "name": "Illinois Tool Works Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000049826",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "IWM",
+      "currency": "USD",
+      "classification": {
+        "name": "iShares Russell 2000 ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "IXC",
+      "currency": "USD",
+      "classification": {
+        "name": "iShares Global Energy ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "IYR",
+      "currency": "USD",
+      "classification": {
+        "name": "iShares US Real Estate ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "JD",
+      "currency": "USD",
+      "classification": {
+        "name": "JD.Com Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001549802",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "JNJ",
+      "currency": "USD",
+      "classification": {
+        "name": "Johnson & Johnson",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Healthcare",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000200406",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "JPM",
+      "currency": "USD",
+      "classification": {
+        "name": "JPMorgan Chase & Co.",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "BANK",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000019617",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "KDP",
+      "currency": "USD",
+      "classification": {
+        "name": "Keurig Dr Pepper Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Defensive",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001418135",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "KHC",
+      "currency": "USD",
+      "classification": {
+        "name": "Kraft Heinz Co",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Defensive",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001637459",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "KLAC",
+      "currency": "USD",
+      "classification": {
+        "name": "KLA Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000319201",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "KO",
+      "currency": "USD",
+      "classification": {
+        "name": "Coca-Cola Co",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Defensive",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000021344",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "KWEB",
+      "currency": "USD",
+      "classification": {
+        "name": "KraneShares CSI China Internet ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "LIN",
+      "currency": "USD",
+      "classification": {
+        "name": "Linde PLC",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Basic Materials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001707925",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "LITE",
+      "currency": "USD",
+      "classification": {
+        "name": "Lumentum Holdings Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001633978",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "LOW",
+      "currency": "USD",
+      "classification": {
+        "name": "Lowe's Companies Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000060667",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "LRCX",
+      "currency": "USD",
+      "classification": {
+        "name": "Lam Research Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000707549",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "LULU",
+      "currency": "USD",
+      "classification": {
+        "name": "Lululemon Athletica Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001397187",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "MAR",
+      "currency": "USD",
+      "classification": {
+        "name": "Marriott International Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001048286",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "MARA",
+      "currency": "USD",
+      "classification": {
+        "name": "MARA Holdings Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "DIGITAL_ASSET_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001507605",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "MCHP",
+      "currency": "USD",
+      "classification": {
+        "name": "Microchip Technology Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000827054",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "MDLZ",
+      "currency": "USD",
+      "classification": {
+        "name": "MONDELEZ INTERNATIONAL INC Common Stock",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Defensive",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001103982",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "MELI",
+      "currency": "USD",
+      "classification": {
+        "name": "MercadoLibre Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001099590",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "META",
+      "currency": "USD",
+      "classification": {
+        "name": "Meta Platforms Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Communication Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001326801",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "MMM",
+      "currency": "USD",
+      "classification": {
+        "name": "3M Co",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000066740",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "MNST",
+      "currency": "USD",
+      "classification": {
+        "name": "Monster Beverage Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Defensive",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000865752",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "MO",
+      "currency": "USD",
+      "classification": {
+        "name": "Altria Group Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Defensive",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000764180",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "MPWR",
+      "currency": "USD",
+      "classification": {
+        "name": "Monolithic Power Systems Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001280452",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "MRK",
+      "currency": "USD",
+      "classification": {
+        "name": "Merck & Co Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Healthcare",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000310158",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "MRNA",
+      "currency": "USD",
+      "classification": {
+        "name": "Moderna Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001682852",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "MRVL",
+      "currency": "USD",
+      "classification": {
+        "name": "Marvell Technology Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001835632",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "MSFT",
+      "currency": "USD",
+      "classification": {
+        "name": "Microsoft Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000789019",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "MSTR",
+      "currency": "USD",
+      "classification": {
+        "name": "Strategy Inc Class A",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "DIGITAL_ASSET_EQUITY",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001050446",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "MSTY",
+      "currency": "USD",
+      "classification": {
+        "name": "YieldMax MSTR Option Income Strategy ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY_STRATEGY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "MU",
+      "currency": "USD",
+      "classification": {
+        "name": "Micron Technology Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000723125",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "NBIS",
+      "currency": "USD",
+      "classification": {
+        "name": "Nebius Group NV",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001513845",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "NFLX",
+      "currency": "USD",
+      "classification": {
+        "name": "Netflix Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001065280",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "NKE",
+      "currency": "USD",
+      "classification": {
+        "name": "Nike Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000320187",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "NTR",
+      "currency": "USD",
+      "classification": {
+        "name": "Nutrien Ltd",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Basic Materials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001725964",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "NVDA",
+      "currency": "USD",
+      "classification": {
+        "name": "NVIDIA Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001045810",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": {
+        "ticker": "NVDA",
+        "currency": "USD",
+        "periodStart": "2025-07-28",
+        "periodEnd": "2026-07-26",
+        "fiscalYear": "2027",
+        "facts": {
+          "revenue": {
+            "value": 302970000000,
+            "source": "SEC Company Facts; cross-checked to user screenshot",
+            "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "netIncome": {
+            "value": 192880000000,
+            "source": "SEC Company Facts; cross-checked to user screenshot",
+            "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "operatingIncome": {
+            "value": 197579000000,
+            "source": "SEC Company Facts; cross-checked to user screenshot",
+            "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "cashFromOperations": {
+            "value": 134360000000,
+            "source": "SEC Company Facts; cross-checked to user screenshot",
+            "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "capex": {
+            "value": 7354000000,
+            "source": "SEC Company Facts; cross-checked to user screenshot",
+            "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "epsDiluted": {
+            "value": 7.91,
+            "source": "SEC Company Facts; cross-checked to user screenshot",
+            "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+            "unit": "USD/share",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "grossProfit": {
+            "value": 226241000000,
+            "source": "SEC Company Facts; cross-checked to user screenshot",
+            "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "costOfRevenue": {
+            "value": 76729000000,
+            "source": "SEC Company Facts; cross-checked to user screenshot",
+            "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "depreciationAndAmortization": {
+            "value": 3687000000,
+            "source": "SEC Company Facts; cross-checked to user screenshot",
+            "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "interestExpense": {
+            "value": 463000000,
+            "source": "User-provided screenshot; cross-checked to SEC Company Facts",
+            "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "dilutedShares": {
+            "value": 24480000000,
+            "source": "User-provided screenshot; cross-checked to SEC Company Facts",
+            "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+            "unit": "shares",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          }
+        }
+      }
+    },
+    {
+      "ticker": "NXPI",
+      "currency": "USD",
+      "classification": {
+        "name": "NXP Semiconductors NV",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001413447",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "O",
+      "currency": "USD",
+      "classification": {
+        "name": "Realty Income Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "REIT",
+        "sector": "Real Estate",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000726728",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ODFL",
+      "currency": "USD",
+      "classification": {
+        "name": "Old Dominion Freight Line Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000878927",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ORCL",
+      "currency": "USD",
+      "classification": {
+        "name": "Oracle Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001341439",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ORLY",
+      "currency": "USD",
+      "classification": {
+        "name": "O'Reilly Automotive Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000898173",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "OXY",
+      "currency": "USD",
+      "classification": {
+        "name": "Occidental Petroleum Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Energy",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000797468",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "PAAS",
+      "currency": "USD",
+      "classification": {
+        "name": "Pan American Silver Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Basic Materials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000771992",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "PANW",
+      "currency": "USD",
+      "classification": {
+        "name": "Palo Alto Networks Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001327567",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "PAYX",
+      "currency": "USD",
+      "classification": {
+        "name": "Paychex Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000723531",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "PCAR",
+      "currency": "USD",
+      "classification": {
+        "name": "PACCAR Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000075362",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "PDD",
+      "currency": "USD",
+      "classification": {
+        "name": "PDD Holdings Inc - ADR",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001737806",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "PEP",
+      "currency": "USD",
+      "classification": {
+        "name": "PepsiCo Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Defensive",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000077476",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "PFE",
+      "currency": "USD",
+      "classification": {
+        "name": "Pfizer Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Healthcare",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000078003",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "PG",
+      "currency": "USD",
+      "classification": {
+        "name": "Procter & Gamble Co",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Defensive",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000080424",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "PHYS",
+      "currency": "USD",
+      "classification": {
+        "name": "Sprott Physical Gold Trust",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_COMMODITY_PRECIOUS_METALS",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001477049",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "PLD",
+      "currency": "USD",
+      "classification": {
+        "name": "Prologis, Inc.",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "REIT",
+        "sector": "Real Estate",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001045609",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "PLTR",
+      "currency": "USD",
+      "classification": {
+        "name": "Palantir Technologies Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001321655",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "PM",
+      "currency": "USD",
+      "classification": {
+        "name": "Philip Morris International Inc.",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Defensive",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001413329",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "PPLT",
+      "currency": "USD",
+      "classification": {
+        "name": "abrdn Physical Platinum Shares ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_COMMODITY_PRECIOUS_METALS",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001460235",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "PYPL",
+      "currency": "USD",
+      "classification": {
+        "name": "PayPal Holdings Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "PAYMENTS_FINTECH",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001633917",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "QCOM",
+      "currency": "USD",
+      "classification": {
+        "name": "Qualcomm Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000804328",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "QQQ",
+      "currency": "USD",
+      "classification": {
+        "name": "Invesco QQQ Trust, Series 1",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "RBLX",
+      "currency": "USD",
+      "classification": {
+        "name": "Roblox Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001315098",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "REGN",
+      "currency": "USD",
+      "classification": {
+        "name": "Regeneron Pharmaceuticals Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Healthcare",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000872589",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "RIO",
+      "currency": "USD",
+      "classification": {
+        "name": "Rio Tinto plc ADR Common Stock",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Basic Materials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000863064",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "RIOT",
+      "currency": "USD",
+      "classification": {
+        "name": "Riot Platforms Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "DIGITAL_ASSET_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001167419",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "RKLB",
+      "currency": "USD",
+      "classification": {
+        "name": "Rocket Lab Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001819994",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ROP",
+      "currency": "USD",
+      "classification": {
+        "name": "Roper Technologies Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000882835",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "ROST",
+      "currency": "USD",
+      "classification": {
+        "name": "Ross Stores Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000745732",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "RSP",
+      "currency": "USD",
+      "classification": {
+        "name": "Invesco S&P 500 Equal Weight ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "SBET",
+      "currency": "USD",
+      "classification": {
+        "name": "Sharplink Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "DIGITAL_ASSET_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001981535",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "SBUX",
+      "currency": "USD",
+      "classification": {
+        "name": "Starbucks Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000829224",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "SHOP",
+      "currency": "USD",
+      "classification": {
+        "name": "Shopify Inc.",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001594805",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "SHY",
+      "currency": "USD",
+      "classification": {
+        "name": "iShares 1-3 Year Treasury Bond ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_FIXED_INCOME",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "SIVR",
+      "currency": "USD",
+      "classification": {
+        "name": "abrdn Physical Silver Shares ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_COMMODITY_PRECIOUS_METALS",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001450922",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "SLV",
+      "currency": "USD",
+      "classification": {
+        "name": "iShares Silver Trust",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_COMMODITY_PRECIOUS_METALS",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001330568",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "SLYV",
+      "currency": "USD",
+      "classification": {
+        "name": "State Street SPDR S&P 600 Small Cap Value ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "SMLR",
+      "currency": "MXN",
+      "classification": {
+        "name": "",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "DIGITAL_ASSET_EQUITY",
+        "sector": "Healthcare",
+        "status": "REVIEW_REQUIRED",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "SNDK",
+      "currency": "USD",
+      "classification": {
+        "name": "SanDisk Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0002023554",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "SNPS",
+      "currency": "USD",
+      "classification": {
+        "name": "Synopsys Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000883241",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "SPCX",
+      "currency": "USD",
+      "classification": {
+        "name": "Space Exploration Technologies Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001181412",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "SPY",
+      "currency": "USD",
+      "classification": {
+        "name": "State Street SPDR S&P 500 ETF Trust",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "STRC",
+      "currency": "USD",
+      "classification": {
+        "name": "Strategy Variable Rate Perpetual Stretch Prf Shs Series A",
+        "instrumentType": "PREFERRED_STOCK",
+        "valuationProfile": "PREFERRED_PERPETUAL",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001050446",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "STX",
+      "currency": "USD",
+      "classification": {
+        "name": "Seagate Technology Holdings PLC",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001137789",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "STZ",
+      "currency": "USD",
+      "classification": {
+        "name": "Constellation Brands, Inc.",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Defensive",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000016918",
+        "exchange": "NYSE"
+      },
+      "fundamental": {
+        "source": "Stock Analysis; SEC Q2 FY2027; company guidance",
+        "updatedAt": "2026-12-03",
+        "fiscalPeriod": "Q2 FY2027 / TTM Aug 31",
+        "confidence": "Medium",
+        "revenueTtm": 9209000000,
+        "epsTtm": 11.13,
+        "normalizedEps5y": 11.702,
+        "freeCashFlowTtm": 1839000000,
+        "fcfPerShare": 10.868794326241135,
+        "totalDebt": 10316000000,
+        "netDebt": 10217500000,
+        "bookValuePerShare": 50.57,
+        "expectedEpsGrowth": 0.03
+      },
+      "manualTtm": {
+        "ticker": "STZ",
+        "currency": "USD",
+        "periodStart": "2025-09-01",
+        "periodEnd": "2026-08-31",
+        "fiscalYear": "2027",
+        "facts": {
+          "revenue": {
+            "value": 9209000000,
+            "source": "Stock Analysis / prior analysis",
+            "sourceUrl": "https://stockanalysis.com/stocks/stz/financials/",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "netIncome": {
+            "value": 1924000000,
+            "source": "Stock Analysis / prior analysis",
+            "sourceUrl": "https://stockanalysis.com/stocks/stz/financials/",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "operatingIncome": {
+            "value": 3019000000,
+            "source": "Stock Analysis / prior analysis",
+            "sourceUrl": "https://stockanalysis.com/stocks/stz/financials/",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "cashFromOperations": {
+            "value": 2658000000,
+            "source": "Stock Analysis / prior analysis",
+            "sourceUrl": "https://stockanalysis.com/stocks/stz/financials/",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "capex": {
+            "value": 819000000,
+            "source": "Stock Analysis / prior analysis",
+            "sourceUrl": "https://stockanalysis.com/stocks/stz/financials/",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "epsDiluted": {
+            "value": 11.13,
+            "source": "Stock Analysis / prior analysis",
+            "sourceUrl": "https://stockanalysis.com/stocks/stz/financials/",
+            "unit": "USD/share",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "grossProfit": {
+            "value": 4860000000,
+            "source": "Stock Analysis / prior analysis",
+            "sourceUrl": "https://stockanalysis.com/stocks/stz/financials/",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "depreciationAndAmortization": {
+            "value": 406500000,
+            "source": "Stock Analysis / prior analysis",
+            "sourceUrl": "https://stockanalysis.com/stocks/stz/financials/",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "interestExpense": {
+            "value": 345000000,
+            "source": "Stock Analysis / prior analysis",
+            "sourceUrl": "https://stockanalysis.com/stocks/stz/financials/",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          },
+          "cash": {
+            "value": 98500000,
+            "source": "Stock Analysis / prior analysis",
+            "sourceUrl": "https://stockanalysis.com/stocks/stz/financials/",
+            "unit": "USD",
+            "reviewStatus": "OPERATIONALLY_ACCEPTED",
+            "confidence": "Medium"
+          }
+        }
+      }
+    },
+    {
+      "ticker": "SU",
+      "currency": "USD",
+      "classification": {
+        "name": "Suncor Energy Inc (Canada)",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Energy",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000311337",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "SYM",
+      "currency": "USD",
+      "classification": {
+        "name": "Symbotic Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001837240",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "TER",
+      "currency": "USD",
+      "classification": {
+        "name": "Teradyne Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000097210",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "TIP",
+      "currency": "USD",
+      "classification": {
+        "name": "iShares TIPS Bond ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_FIXED_INCOME",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "TMUS",
+      "currency": "USD",
+      "classification": {
+        "name": "T-Mobile Us Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Communication Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001283699",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "TQQQ",
+      "currency": "USD",
+      "classification": {
+        "name": "ProShares UltraPro QQQ",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_LEVERAGED_INDEX",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "TRI",
+      "currency": "USD",
+      "classification": {
+        "name": "Thomson Reuters Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001075124",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "TRV",
+      "currency": "USD",
+      "classification": {
+        "name": "Travelers Companies Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "INSURANCE",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000086312",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "TSLA",
+      "currency": "USD",
+      "classification": {
+        "name": "Tesla Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001318605",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "TSLT",
+      "currency": "USD",
+      "classification": {
+        "name": "T-Rex 2x Long Tesla Daily Target ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_LEVERAGED_SINGLE_STOCK",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "TTWO",
+      "currency": "USD",
+      "classification": {
+        "name": "TAKE-TWO INTERACTIVE SOFTWARE, INC Common Stock",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000946581",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "TXN",
+      "currency": "USD",
+      "classification": {
+        "name": "Texas Instruments Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000097476",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "UNH",
+      "currency": "USD",
+      "classification": {
+        "name": "UnitedHealth Group Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "MANAGED_CARE",
+        "sector": "Healthcare",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000731766",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "UNP",
+      "currency": "USD",
+      "classification": {
+        "name": "Union Pacific Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Industrials",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000100885",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "URA",
+      "currency": "USD",
+      "classification": {
+        "name": "Global X Uranium ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_COMMODITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "USB",
+      "currency": "USD",
+      "classification": {
+        "name": "US Bancorp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "BANK",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000036104",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "USO",
+      "currency": "USD",
+      "classification": {
+        "name": "United States Oil Fund LP",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_COMMODITY_ENERGY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001327068",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "V",
+      "currency": "USD",
+      "classification": {
+        "name": "Visa Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "PAYMENTS_NETWORK",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001403161",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "VEA",
+      "currency": "USD",
+      "classification": {
+        "name": "Vanguard FTSE Developed Markets ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "VIX",
+      "currency": "",
+      "classification": {
+        "name": "VIX",
+        "instrumentType": "INDEX",
+        "valuationProfile": "VOLATILITY_INDEX",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "VNQ",
+      "currency": "USD",
+      "classification": {
+        "name": "Vanguard Real Estate ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "VRTX",
+      "currency": "USD",
+      "classification": {
+        "name": "Vertex Pharmaceuticals Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Healthcare",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000875320",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "VTV",
+      "currency": "USD",
+      "classification": {
+        "name": "Vanguard Morningstar Value ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "VWO",
+      "currency": "USD",
+      "classification": {
+        "name": "Vanguard FTSE Emerging Markets ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "WBD",
+      "currency": "EUR",
+      "classification": {
+        "name": "Webuild SpA",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Communication Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "WDAY",
+      "currency": "USD",
+      "classification": {
+        "name": "Workday Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001327811",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "WDC",
+      "currency": "USD",
+      "classification": {
+        "name": "Western Digital Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000106040",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "WELL",
+      "currency": "USD",
+      "classification": {
+        "name": "Welltower Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "REIT",
+        "sector": "Real Estate",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000766704",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "WHR",
+      "currency": "USD",
+      "classification": {
+        "name": "Whirlpool Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Cyclical",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000106640",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "WMT",
+      "currency": "USD",
+      "classification": {
+        "name": "Walmart Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Consumer Defensive",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000104169",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "XEL",
+      "currency": "USD",
+      "classification": {
+        "name": "Xcel Energy Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Utilities",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0000072903",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "XLB",
+      "currency": "USD",
+      "classification": {
+        "name": "State Street Materials Select Sector SPDR ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "XLC",
+      "currency": "USD",
+      "classification": {
+        "name": "State Street Com Svc Sel Sec SPDR ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "XLE",
+      "currency": "USD",
+      "classification": {
+        "name": "State Street Energy Select Sector SPDR ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "XLF",
+      "currency": "USD",
+      "classification": {
+        "name": "State Street Financial Sel Sec SPDR ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "XLK",
+      "currency": "USD",
+      "classification": {
+        "name": "State Street Technology Select Sector SPDR ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "XLP",
+      "currency": "USD",
+      "classification": {
+        "name": "State Street Consumer Staples Sel Sect SPDR ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "XLU",
+      "currency": "USD",
+      "classification": {
+        "name": "State Street Utilities Select Sector SPDR ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "XLV",
+      "currency": "USD",
+      "classification": {
+        "name": "State Street Health Care Select Sector SPDR ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "XLY",
+      "currency": "USD",
+      "classification": {
+        "name": "State Street Consumer Disc Sel Sect SPDR ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_EQUITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "XOM",
+      "currency": "USD",
+      "classification": {
+        "name": "Exxonmobil Holdings Corp",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Energy",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0002115436",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "XOP",
+      "currency": "USD",
+      "classification": {
+        "name": "State Street SPDR S&P Oil & Gas Expl & Prod ETF",
+        "instrumentType": "ETF",
+        "valuationProfile": "ETF_COMMODITY",
+        "sector": "Financial Services",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "",
+        "identifier": "",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    },
+    {
+      "ticker": "XYZ",
+      "currency": "USD",
+      "classification": {
+        "name": "Block Inc",
+        "instrumentType": "COMMON_STOCK",
+        "valuationProfile": "NON_FINANCIAL_CORPORATION",
+        "sector": "Technology",
+        "status": "PROVISIONAL_INTERNAL_RULE",
+        "identifierType": "SEC_CIK",
+        "identifier": "0001512673",
+        "exchange": "NOT_MAPPED"
+      },
+      "fundamental": null,
+      "manualTtm": null
+    }
+  ]
+}
