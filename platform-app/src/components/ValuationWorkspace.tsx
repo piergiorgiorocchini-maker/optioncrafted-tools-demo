@@ -1,3 +1,4 @@
+import {universalFinancialRecord} from "../data/universalFinancials";
 import {useEffect,useMemo,useState} from "react";
 import {NavLink} from "react-router-dom";
 import {Bar,BarChart,CartesianGrid,LabelList,ResponsiveContainer,Tooltip,XAxis,YAxis} from "recharts";
@@ -75,7 +76,7 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
  const bull=rate===null?null:dcfModel(financials.fcf,a.growth+3,Math.max(1,rate-1),Math.min(a.terminal+0.5,Math.max(0,rate-1.5)),a.years);
  const currentDividendYield=financials.dividend!==null&&financials.price!==null&&financials.price>0?financials.dividend/financials.price*100:null;
  const grahamGrowthEvidence=automaticGrahamGrowth(googleSheetsSecAnnualHistory(asset.ticker,asset.currency));
- const grahamGrowthPolicy=grahamSectorGrowth(asset.sector);
+ const grahamGrowthPolicy=grahamSectorGrowth(asset.sector||universalFinancialRecord(asset.ticker,asset.currency)?.classification?.sector||"");
  const grahamGrowth=active==="graham"&&mode==="automatic"?grahamGrowthPolicy.rate:a.growth;
  const grahamYield=active==="graham"&&mode==="automatic"?aaaYieldSnapshot.value:a.aaaYield;
  const graham=grahamModel(financials.eps,grahamGrowth??Number.NaN,grahamYield,financials.price,currentDividendYield);

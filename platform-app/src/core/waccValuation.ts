@@ -1,4 +1,4 @@
-import marketSnapshot from "../data/assetsSnapshot.json";
+import {getMarketSnapshot} from "../data/marketDataStore";
 import researchOverrides from "../data/waccResearchOverrides.json";
 import {googleSheetsSecAnnualHistory} from "../data/googleSheetsSecFinancials";
 import {verifiedFinancialProfile} from "../data/verifiedFinancials";
@@ -39,7 +39,7 @@ export function getWaccInputs(ticker:string,currency="USD"):WaccInputs|null {
  const override=overrides.find(r=>r.ticker===symbol);
  if(override)return override;
  if(verifiedFinancialProfile(symbol)!=="NON_FINANCIAL_CORPORATION")return null;
- const market=marketSnapshot.records.find(r=>r.ticker===symbol&&r.currency===currency);
+ const market=getMarketSnapshot().records.find(r=>r.ticker===symbol&&r.currency===currency);
  const history=googleSheetsSecAnnualHistory(symbol,currency),latest=history.at(-1),prior=history.at(-2);
  if(!market||!latest||!prior)return null;
  const fields=[latest.revenue,prior.revenue,latest.operatingIncome,latest.interestExpense,prior.totalDebt,latest.totalDebt,latest.cash,latest.shortTermInvestments,latest.depreciationAndAmortization,latest.capex,latest.dilutedShares,market.price,market.marketCap,market.beta];

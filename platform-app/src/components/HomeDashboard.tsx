@@ -1,7 +1,7 @@
 import {useEffect,useRef,useState} from "react";
 import {NavLink} from "react-router-dom";
 import {Activity,ArrowRight,ArrowUpRight,BookOpen,BriefcaseBusiness,CalendarDays,ChartNoAxesCombined,ExternalLink,GraduationCap,Layers3,Newspaper,Plus,Search,Shield,Target,Trash2,Wallet} from "lucide-react";
-import snapshot from "../data/assetsSnapshot.json";
+import {getMarketSnapshot,useMarketSnapshot} from "../data/marketDataStore";
 import {money} from "../core/valuationModels";
 import {SecurityLogo} from "./SecurityLogo";
 import "./home-dashboard.css";
@@ -13,7 +13,7 @@ const demoWatchVersionKey="optionscrafted.demo.watchlist.version";
 const demoPortfolioKey="optionscrafted.demo.portfolio.v1";
 const starterWatchlist=["AAPL","MSFT","GOOGL","JPM","AVGO","SPY"];
 const starterPositions=[{ticker:"AAPL",shares:20,averageCost:290},{ticker:"MSFT",shares:8,averageCost:470},{ticker:"GOOGL",shares:12,averageCost:250},{ticker:"JPM",shares:15,averageCost:310},{ticker:"SPY",shares:25,averageCost:690}];
-const indexRecord=(ticker:string)=>snapshot.records.find(a=>a.ticker===ticker)??null;
+const indexRecord=(ticker:string)=>getMarketSnapshot().records.find(a=>a.ticker===ticker)??null;
 const numberFormat=new Intl.NumberFormat("en-US",{maximumFractionDigits:2});
 const today=new Date();
 const homeDateIso=[today.getFullYear(),String(today.getMonth()+1).padStart(2,"0"),String(today.getDate()).padStart(2,"0")].join("-");
@@ -76,7 +76,7 @@ function TradingViewEmbed({tag,source,attributes,link,label,className}:{tag:stri
  </div>;
 }
 
-export function MarketTape(){
+export function MarketTape(){useMarketSnapshot();
  const quote=(label:string,ticker:string,format:"money"|"index")=>{
   const asset=indexRecord(ticker);
   return <div className="home-market-quote" key={ticker}><span>{label}</span><small>{asset?.priceDate??"Date N/D"}</small><strong>{asset&&asset.price!==null?format==="money"?getMoney(asset.price,asset.currency):numberFormat.format(asset.price):"N/D"}</strong><b className={returnTone(asset?.change1d??null)}>{returnText(asset?.change1d??null)}</b></div>;
@@ -89,7 +89,7 @@ export function MarketTape(){
 }
 export {SecurityLogo} from "./SecurityLogo";
 
-export function HomeDashboard({ticker,name,onSelect}:{ticker:string;name:string;onSelect:(ticker:string)=>void}){
+export function HomeDashboard({ticker,name,onSelect}:{ticker:string;name:string;onSelect:(ticker:string)=>void}){useMarketSnapshot();
  const [watchlist,setWatchlist]=useState<string[]>([]);
  const [positionCount,setPositionCount]=useState(0);
  const [portfolioValue,setPortfolioValue]=useState<number|null>(null);

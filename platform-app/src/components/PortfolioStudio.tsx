@@ -1,5 +1,5 @@
 import {useEffect,useMemo,useState} from "react";
-import snapshot from "../data/assetsSnapshot.json";
+import {useMarketSnapshot} from "../data/marketDataStore";
 import {BriefcaseBusiness,Plus,Trash2} from "lucide-react";
 import {SecurityLogo} from "./SecurityLogo";
 import "./portfolio.css";
@@ -7,7 +7,7 @@ type Position={ticker:string;shares:number;averageCost:number};
 const storageKey="optionscrafted.portfolio.v1";
 const demoPortfolioKey="optionscrafted.demo.portfolio.v1";
 const usd=(n:number)=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:2}).format(n);
-export function PortfolioStudio(){
+export function PortfolioStudio(){const snapshot=useMarketSnapshot();
  const [positions,setPositions]=useState<Position[]>([]);
  const [ticker,setTicker]=useState(snapshot.records[0]?.ticker??"AAPL");
  const [shares,setShares]=useState("10");
@@ -15,7 +15,7 @@ export function PortfolioStudio(){
  const [demoSeeded,setDemoSeeded]=useState(false);
  useEffect(()=>{try{const raw=localStorage.getItem(storageKey);if(raw){const parsed=JSON.parse(raw);if(Array.isArray(parsed))setPositions(parsed)}setDemoSeeded(localStorage.getItem(demoPortfolioKey)==="true")}catch{}},[]);
  const save=(next:Position[])=>{setPositions(next);setDemoSeeded(false);try{localStorage.setItem(storageKey,JSON.stringify(next));localStorage.removeItem(demoPortfolioKey)}catch{}};
- const rows=useMemo(()=>positions.map(p=>{const asset=snapshot.records.find(a=>a.ticker===p.ticker);const value=asset?.price!=null?asset.price*p.shares:null;return {...p,name:asset?.name??p.ticker,price:asset?.price??null,value}}),[positions]);
+ const rows=useMemo(()=>positions.map(p=>{const asset=snapshot.records.find(a=>a.ticker===p.ticker);const value=asset?.price!=null?asset.price*p.shares:null;return {...p,name:asset?.name??p.ticker,price:asset?.price??null,value}}),[positions,snapshot]);
  const invested=rows.reduce((s,r)=>s+r.shares*r.averageCost,0),pricedInvested=rows.filter(r=>r.value!==null).reduce((s,r)=>s+r.shares*r.averageCost,0),marketValue=rows.reduce((s,r)=>s+(r.value??0),0),priced=rows.filter(r=>r.value!==null).length;
  const add=()=>{const n=Number(shares),c=Number(cost);if(!ticker||!Number.isFinite(n)||n<=0||!Number.isFinite(c)||c<0)return;const next=[...positions,{ticker,shares:n,averageCost:c}];save(next);setShares("10");setCost("")};
  return <div className="portfolio-studio">

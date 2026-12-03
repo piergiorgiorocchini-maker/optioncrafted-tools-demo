@@ -1,7 +1,7 @@
 import {useMemo,useState} from "react";
 import {TradingViewTrend} from "./TradingViewTrend";
 import {TradingViewMarketHeatmap} from "./TradingViewMarketHeatmap";
-import snapshot from "../data/assetsSnapshot.json";
+import {useMarketSnapshot} from "../data/marketDataStore";
 import {SecurityLogo} from "./SecurityLogo";
 const number=(x:number|null,digits=2)=>x===null?"N/D":new Intl.NumberFormat("en-US",{maximumFractionDigits:digits}).format(x);
 const price=(value:number|null,currency:string)=>value===null?"N/D":new Intl.NumberFormat("en-US",{style:"currency",currency:/^[A-Z]{3}$/.test(currency)?currency:"USD",maximumFractionDigits:2}).format(value);
@@ -14,7 +14,7 @@ export function LiveUniverseExplorer({onSelect,selectedTicker}:{onSelect:(ticker
  const [descending,setDescending]=useState(false);
  const [page,setPage]=useState(0);
  const [logoMarkets,setLogoMarkets]=useState<Record<string,"NASDAQ"|"NYSE">>({});
- const records=snapshot.records;
+ const records=useMarketSnapshot().records;
  const sectors=useMemo(()=>Array.from(new Set(records.map(r=>r.sector).filter(Boolean))).sort(),[records]);
  const filtered=useMemo(()=>records.filter(r=>(sector==="all"||r.sector===sector)&&[r.ticker,r.name,r.sector].join(" ").toLowerCase().includes(query.toLowerCase().trim())).sort((a,b)=>{const av=a[sortKey],bv=b[sortKey];if(av===null)return bv===null?a.ticker.localeCompare(b.ticker):1;if(bv===null)return -1;const cmp=typeof av==="string"?av.localeCompare(String(bv)):Number(av)-Number(bv);return (descending?-cmp:cmp)||a.ticker.localeCompare(b.ticker)}),[query,records,sector,sortKey,descending]);
  const shown=filtered.slice(page*30,page*30+30);

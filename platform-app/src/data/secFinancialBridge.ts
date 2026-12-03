@@ -8,7 +8,7 @@ const classifications=(adminCoverage as unknown as {tickers:CoverageTicker[]}).t
 const financialProfiles=new Set(["BANK","CONSUMER_FINANCE","BROKERAGE","FINANCIAL_MARKET_INFRASTRUCTURE","INSURANCE"]);
 export type SecClassification={instrumentType:string;profile:string;isFundOrIndex:boolean;isFinancial:boolean;isReitOrMlp:boolean};
 export function getSecFinancialClassification(ticker:string):SecClassification{
- const symbol=ticker.trim().toUpperCase(),entry=classifications.find(x=>x.ticker.toUpperCase()===symbol);
+ const symbol=ticker.trim().toUpperCase(),fresh=universalFinancialRecord(symbol)?.classification,entry=fresh&&fresh.status!=="REVIEW_REQUIRED"?fresh:classifications.find(x=>x.ticker.toUpperCase()===symbol);
  const instrumentType=String(entry?.instrumentType||"UNKNOWN").toUpperCase();
  const profile=String(entry?.valuationProfile||verifiedFinancialProfile(symbol)||"UNKNOWN").toUpperCase();
  return {instrumentType,profile,isFundOrIndex:["ETF","INDEX"].includes(instrumentType)||profile.startsWith("ETF_")||profile.endsWith("_INDEX")||profile==="BROAD_MARKET_INDEX"||profile==="VOLATILITY_INDEX",isFinancial:financialProfiles.has(profile),isReitOrMlp:/REIT|MLP/.test(profile)};

@@ -245,3 +245,8 @@ IN CORSO / PROSSIMI PUNTI
 2026-12-03 — P2/P3 WACC generalization increment
 - Moved legacy research scenario into data JSON; generic USD annual SEC WACC builder uses current snapshot market fields and explicit default scenario rates (21% tax, 4% Rf, 5.5% ERP, 2.5% terminal growth). Strict missing-data gates; no fabricated STZ WACC. WACC panel uses same input builder and generic labels; invalid sensitivity cells N/A. Legacy research scenario preserved. Partial manual FCF/EBIT/EBITDA/interest/cash exposed via shared financial bridge. Graham sector fallback uses classification.
 - Remaining: fiscal history export, generic detailed statements, market runtime loader and full numerical regression. Annual model is not TTM; further source/period alignment required. Build and deployment not yet verified.
+
+2026-12-03 — P4 runtime market adapter / build repair
+- Previous build 47123575568 failed on outdated Graham source assertion after TypeScript passed; updated assertion to verify sector fallback and retained 5%/7% policy.
+- Introduced shared MarketDataStore with runtime legacy public feed conversion, validation of ticker uniqueness, currency, dates and numeric values, rejection of incomplete/older exports, bundled last-good fallback. App refreshes on mount, focus and every 5 minutes. Dashboard, Explorer, Portfolio, Research and WACC consume shared market snapshot. User scenario state retained; derived valuation cache invalidated on snapshot changes.
+- Existing legacy feed is reused; no change to Google triggers. Feed lastUpdated is export timestamp, not independently verified quote timestamp. Build and runtime validation pending. Complete historical and detailed manual statement integration still pending.

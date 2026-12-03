@@ -1,10 +1,10 @@
 import {useEffect,useState} from "react";
 import {NavLink} from "react-router-dom";
-import snapshot from "../data/assetsSnapshot.json";import {verifiedFcf} from "../data/verifiedFinancials";import {ValuationDecisionTools} from "./ValuationDecisionTools";import {ValuationFootballField} from "./ValuationFootballField";
-export type RealAsset=(typeof snapshot.records)[number];
+import {useMarketSnapshot,type MarketSnapshot} from "../data/marketDataStore";import {verifiedFcf} from "../data/verifiedFinancials";import {ValuationDecisionTools} from "./ValuationDecisionTools";import {ValuationFootballField} from "./ValuationFootballField";
+export type RealAsset=MarketSnapshot["records"][number];
 const fmt=(n:number|null,digits=2)=>n===null?"N/D":new Intl.NumberFormat("en-US",{maximumFractionDigits:digits}).format(n);
 const money=(n:number|null,currency:string)=>n===null?"N/D":new Intl.NumberFormat("en-US",{style:"currency",currency:/^[A-Z]{3}$/.test(currency)?currency:"USD",maximumFractionDigits:2}).format(n);
-export function RealCompany({asset}:{asset:RealAsset}){
+export function RealCompany({asset}:{asset:RealAsset}){const snapshot=useMarketSnapshot();
  const fcfEvidence=verifiedFcf(asset.ticker,asset.currency);
  return <section className="panel wide"><span className="overline">COMPANY INTELLIGENCE / SHEETS MARKET DATA · {asset.priceDate??"DATE N/D"}</span><h2>{asset.name} · {asset.ticker}</h2>
  <p>{asset.sector||"Sector unavailable"} · {asset.currency||"Currency unavailable"} · Snapshot exported {snapshot.exportedAt}. Price, EPS, P/E, beta, volume, market cap and 52-week figures are dated {asset.priceDate??"N/D"}; sector and dividend yield may come from an older cached export.</p>

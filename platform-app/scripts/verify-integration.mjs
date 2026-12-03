@@ -71,7 +71,7 @@ if(grahamPanel.includes("bridgeGraham")||grahamPanel.includes('className="nr-gra
 if(!grahamBridge.includes("grahamManual?:")||!grahamBridge.includes("grahamManual?")&& !grahamBridge.includes("manualGraham?"))throw new Error("Graham Manual mode must be available in valuation bridge");
 if(!grahamWorkspace.includes('mode==="automatic"?grahamGrowthPolicy.rate')||!grahamWorkspace.includes("onGrahamManualChange"))throw new Error("Graham Automatic must use sector policy and Manual must stay synchronized");
 const sectorPolicy=read("platform-app/src/core/grahamSectorGrowth.ts");
-if(!grahamBridge.includes("grahamSectorGrowth(asset.sector)")||!sectorPolicy.includes("technology?7:5"))throw new Error("Graham Automatic must use conservative 5% industrial / 7% tech assumptions");
+if(!grahamBridge.includes("grahamSectorGrowth(asset.sector||universalFinancialRecord")||!sectorPolicy.includes("technology?7:5"))throw new Error("Graham Automatic must use conservative 5% industrial / 7% tech assumptions");
 if(!grahamWorkspace.includes("grahamGrowthEvidence.rawPercent"))throw new Error("Historical EPS CAGR must remain visible as diagnostic only");
 checks+=2;
 if(grahamPanel.includes('className="nr-graham-published"'))throw new Error("Remove redundant second published Graham panel");
