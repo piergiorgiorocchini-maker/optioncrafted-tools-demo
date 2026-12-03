@@ -1,7 +1,7 @@
 {
   "source": "OptionsCrafted Google Sheets / Assets",
   "sourceSheet": "Tabella Stagionalità",
-  "exportedAt": "2026-12-02",
+  "exportedAt": "2026-12-03",
   "dataIsLive": false,
   "records": [
     {
@@ -10,7 +10,7 @@
       "name": "Goldman Sachs Physical Gold ETF",
       "currency": "USD",
       "marketCap": null,
-      "avgVolume": 1872852,
+      "avgVolume": 142576,
       "beta": null,
       "pe": null,
       "eps": null,
@@ -23,7 +23,7 @@
       "category": "Stock",
       "change1d": 0.0141,
       "changeYtd": -0.1523,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "AAPL",
@@ -31,7 +31,7 @@
       "name": "Apple Inc",
       "currency": "USD",
       "marketCap": 5100068748394,
-      "avgVolume": 45316776,
+      "avgVolume": 47686875,
       "beta": 1.07,
       "pe": 39.09,
       "eps": 8.98,
@@ -44,7 +44,7 @@
       "category": "Stock",
       "change1d": -0.0007000000000000001,
       "changeYtd": 0.2909,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ABNB",
@@ -52,12 +52,12 @@
       "name": "Airbnb Inc",
       "currency": "USD",
       "marketCap": 109991489810,
-      "avgVolume": 4484369,
+      "avgVolume": 4762950,
       "beta": 1.22,
       "pe": 34.44,
       "eps": 5.35,
       "high52": 197.87,
-      "low52": 111.84,
+      "low52": 115.53,
       "drawdown52": -0.06849999999999999,
       "dividendYield": 0,
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
@@ -65,7 +65,7 @@
       "category": "Stock",
       "change1d": -0.0012,
       "changeYtd": 0.35810000000000003,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ACN",
@@ -84,9 +84,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Technology",
       "category": "Stock",
-      "change1d": 0.0339,
+      "change1d": 0.0341,
       "changeYtd": -0.1225,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ADBE",
@@ -107,7 +107,7 @@
       "category": "Stock",
       "change1d": -0.0015,
       "changeYtd": -0.36340000000000006,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ADI",
@@ -128,7 +128,7 @@
       "category": "Stock",
       "change1d": -0.0472,
       "changeYtd": 0.29710000000000003,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ADP",
@@ -149,7 +149,7 @@
       "category": "Stock",
       "change1d": 0.0152,
       "changeYtd": 0.233,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ADSK",
@@ -170,7 +170,7 @@
       "category": "Stock",
       "change1d": -0.0032,
       "changeYtd": -0.166,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "AEP",
@@ -178,7 +178,7 @@
       "name": "American Electric Power Company Inc",
       "currency": "USD",
       "marketCap": 70929663880,
-      "avgVolume": 3828500,
+      "avgVolume": 3804302,
       "beta": 0.46,
       "pe": 21.27,
       "eps": 6.13,
@@ -191,7 +191,7 @@
       "category": "Stock",
       "change1d": 0.0181,
       "changeYtd": 0.12990000000000002,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ALAB",
@@ -212,7 +212,7 @@
       "category": "Stock",
       "change1d": -0.083,
       "changeYtd": 0.2475,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ALNY",
@@ -220,7 +220,7 @@
       "name": "Alnylam Pharmaceuticals, Inc.",
       "currency": "USD",
       "marketCap": 22054149240,
-      "avgVolume": 2711854,
+      "avgVolume": 3004981,
       "beta": 0.45,
       "pe": 8.34,
       "eps": 19.75,
@@ -233,7 +233,7 @@
       "category": "Stock",
       "change1d": 0.0008,
       "changeYtd": -0.5859000000000001,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "AMAT",
@@ -254,7 +254,7 @@
       "category": "Stock",
       "change1d": -0.0415,
       "changeYtd": 0.2889,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "AMD",
@@ -275,7 +275,7 @@
       "category": "Stock",
       "change1d": -0.0128,
       "changeYtd": 1.1374,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "AMGN",
@@ -296,7 +296,7 @@
       "category": "Stock",
       "change1d": 0.0338,
       "changeYtd": 0.4738,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "AMLP",
@@ -317,7 +317,7 @@
       "category": "Stock",
       "change1d": 0.0102,
       "changeYtd": 0.0793,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "AMZN",
@@ -338,7 +338,7 @@
       "category": "Stock",
       "change1d": 0,
       "changeYtd": 0.1371,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "APP",
@@ -359,7 +359,7 @@
       "category": "Stock",
       "change1d": -0.0127,
       "changeYtd": -0.3732,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ARM",
@@ -380,15 +380,15 @@
       "category": "Stock",
       "change1d": -0.0315,
       "changeYtd": 0.5902000000000001,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ASML",
       "price": 1311.45,
       "name": "ASML Holding NV",
       "currency": "USD",
-      "marketCap": 503268131892,
-      "avgVolume": 1713570,
+      "marketCap": 477033523300,
+      "avgVolume": 1785789,
       "beta": 1.84,
       "pe": 34.27,
       "eps": 38.27,
@@ -401,7 +401,7 @@
       "category": "Stock",
       "change1d": -0.0158,
       "changeYtd": 0.22579999999999997,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ASST",
@@ -422,7 +422,7 @@
       "category": "Stock",
       "change1d": -0.0555,
       "changeYtd": -0.008100000000000001,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "AVGO",
@@ -443,7 +443,7 @@
       "category": "Stock",
       "change1d": -0.0044,
       "changeYtd": -0.0166,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "AXON",
@@ -451,12 +451,12 @@
       "name": "Axon Enterprise Inc",
       "currency": "USD",
       "marketCap": 29599160000,
-      "avgVolume": 1441080,
+      "avgVolume": 1600563,
       "beta": 1.51,
       "pe": null,
       "eps": null,
       "high52": 665.07,
-      "low52": 291.11,
+      "low52": 289.69,
       "drawdown52": -0.46630000000000005,
       "dividendYield": 0,
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
@@ -464,7 +464,7 @@
       "category": "Stock",
       "change1d": 0.01,
       "changeYtd": -0.375,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "AXP",
@@ -485,7 +485,7 @@
       "category": "Stock",
       "change1d": 0.018799999999999997,
       "changeYtd": -0.13390000000000002,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "BA",
@@ -506,7 +506,7 @@
       "category": "Stock",
       "change1d": -0.0039000000000000003,
       "changeYtd": -0.20370000000000002,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "BAC",
@@ -525,16 +525,16 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Financial Services",
       "category": "Stock",
-      "change1d": -0.0045000000000000005,
+      "change1d": -0.0040999999999999995,
       "changeYtd": -0.1182,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "BHP",
       "price": 74.55,
       "name": "BHP Group Ltd",
       "currency": "USD",
-      "marketCap": 144683515980,
+      "marketCap": 147463946930,
       "avgVolume": 3663339,
       "beta": 0.8,
       "pe": 19.29,
@@ -546,9 +546,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Basic Materials",
       "category": "Stock",
-      "change1d": 0.0083,
+      "change1d": 0.008199999999999999,
       "changeYtd": 0.2349,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "BIL",
@@ -569,7 +569,7 @@
       "category": "Stock",
       "change1d": 0,
       "changeYtd": 0.0001,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "BKNG",
@@ -590,7 +590,7 @@
       "category": "Stock",
       "change1d": 0.0040999999999999995,
       "changeYtd": -0.2932,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "BKR",
@@ -611,7 +611,7 @@
       "category": "Stock",
       "change1d": -0.006500000000000001,
       "changeYtd": 0.08039999999999999,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "BTBT",
@@ -632,7 +632,7 @@
       "category": "Stock",
       "change1d": 0.0907,
       "changeYtd": -0.6402,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "BTC",
@@ -653,7 +653,7 @@
       "category": "ETF",
       "change1d": -0.0146,
       "changeYtd": -0.32020000000000004,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "BTCS",
@@ -666,7 +666,7 @@
       "pe": null,
       "eps": -2.88,
       "high52": 3.63,
-      "low52": 0.67,
+      "low52": 0.5,
       "drawdown52": -0.7989,
       "dividendYield": 0,
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
@@ -674,7 +674,7 @@
       "category": "Stock",
       "change1d": 0.0669,
       "changeYtd": -0.7234999999999999,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CAT",
@@ -695,7 +695,7 @@
       "category": "Stock",
       "change1d": -0.006500000000000001,
       "changeYtd": 0.0232,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CCCM",
@@ -716,7 +716,7 @@
       "category": "Stock",
       "change1d": -0.05,
       "changeYtd": -0.5861999999999999,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CCEP",
@@ -737,7 +737,7 @@
       "category": "Stock",
       "change1d": 0.0216,
       "changeYtd": 0.306,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CDNS",
@@ -758,7 +758,7 @@
       "category": "Stock",
       "change1d": -0.0161,
       "changeYtd": -0.0175,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CEG",
@@ -779,7 +779,7 @@
       "category": "Stock",
       "change1d": 0.0304,
       "changeYtd": -0.2608,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CI",
@@ -800,7 +800,7 @@
       "category": "Stock",
       "change1d": 0.0079,
       "changeYtd": -0.020499999999999997,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CMCSA",
@@ -821,7 +821,7 @@
       "category": "Stock",
       "change1d": -0.0024,
       "changeYtd": -0.0968,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "COIN",
@@ -842,7 +842,7 @@
       "category": "Stock",
       "change1d": -0.013600000000000001,
       "changeYtd": -0.522,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CONL",
@@ -850,7 +850,7 @@
       "name": "GraniteShares 2x Long COIN Daily ETF",
       "currency": "USD",
       "marketCap": null,
-      "avgVolume": 17914757,
+      "avgVolume": 19094844,
       "beta": 6.31,
       "pe": null,
       "eps": null,
@@ -863,7 +863,7 @@
       "category": "ETF",
       "change1d": -0.0282,
       "changeYtd": -0.8826,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "COST",
@@ -884,7 +884,7 @@
       "category": "Stock",
       "change1d": 0.0123,
       "changeYtd": 0.2643,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CPA",
@@ -905,7 +905,7 @@
       "category": "Stock",
       "change1d": -0.0134,
       "changeYtd": 0.2254,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CPRT",
@@ -913,7 +913,7 @@
       "name": "Copart Inc",
       "currency": "USD",
       "marketCap": 27468096198,
-      "avgVolume": 11295810,
+      "avgVolume": 11401965,
       "beta": 0.97,
       "pe": 19.12,
       "eps": 1.55,
@@ -926,7 +926,7 @@
       "category": "Stock",
       "change1d": -0.0189,
       "changeYtd": -0.24239999999999998,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CRCL",
@@ -947,7 +947,7 @@
       "category": "Stock",
       "change1d": 0.0176,
       "changeYtd": -0.36460000000000004,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CRM",
@@ -968,7 +968,7 @@
       "category": "Stock",
       "change1d": -0.0109,
       "changeYtd": -0.2738,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CRWD",
@@ -989,7 +989,7 @@
       "category": "Stock",
       "change1d": 0.027000000000000003,
       "changeYtd": 1.0415999999999999,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CRWV",
@@ -997,7 +997,7 @@
       "name": "CoreWeave Inc",
       "currency": "USD",
       "marketCap": 28979710566,
-      "avgVolume": 71083643,
+      "avgVolume": 69871263,
       "beta": null,
       "pe": null,
       "eps": -4.85,
@@ -1010,7 +1010,7 @@
       "category": "Stock",
       "change1d": 0.0212,
       "changeYtd": -0.2723,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CSCO",
@@ -1031,7 +1031,7 @@
       "category": "Stock",
       "change1d": -0.0024,
       "changeYtd": 0.3169,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CSX",
@@ -1052,7 +1052,7 @@
       "category": "Stock",
       "change1d": 0.0104,
       "changeYtd": 0.45049999999999996,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CTAS",
@@ -1073,7 +1073,7 @@
       "category": "Stock",
       "change1d": -0.0022,
       "changeYtd": 0.1892,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "CVX",
@@ -1094,7 +1094,7 @@
       "category": "Stock",
       "change1d": 0.0096,
       "changeYtd": 0.41509999999999997,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "DASH",
@@ -1115,7 +1115,7 @@
       "category": "Stock",
       "change1d": 0.038599999999999995,
       "changeYtd": -0.2243,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "DDOG",
@@ -1136,7 +1136,7 @@
       "category": "Stock",
       "change1d": 0.0169,
       "changeYtd": 0.3825,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "DE",
@@ -1157,15 +1157,15 @@
       "category": "Stock",
       "change1d": -0.011699999999999999,
       "changeYtd": 0.3865,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "DFS",
       "price": 111,
       "name": "DFS Furniture PLC",
       "currency": "GBX",
-      "marketCap": 261960000,
-      "avgVolume": 316976,
+      "marketCap": 261653206,
+      "avgVolume": 318328,
       "beta": null,
       "pe": 7.49,
       "eps": 0.15,
@@ -1176,9 +1176,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Financial Services",
       "category": "Stock",
-      "change1d": -0.0045000000000000005,
+      "change1d": 0.0183,
       "changeYtd": -0.36210000000000003,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "DURA",
@@ -1199,7 +1199,7 @@
       "category": "Stock",
       "change1d": 0.0092,
       "changeYtd": 0.19649999999999998,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "DXCM",
@@ -1220,7 +1220,7 @@
       "category": "Stock",
       "change1d": 0.0032,
       "changeYtd": 0.2821,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "EA",
@@ -1241,7 +1241,7 @@
       "category": "Stock",
       "change1d": null,
       "changeYtd": null,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "EEM",
@@ -1262,7 +1262,7 @@
       "category": "ETF",
       "change1d": -0.0076,
       "changeYtd": 0.096,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "EFA",
@@ -1283,7 +1283,7 @@
       "category": "Stock",
       "change1d": 0.0085,
       "changeYtd": 0.060700000000000004,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "EL",
@@ -1304,7 +1304,7 @@
       "category": "Stock",
       "change1d": 0.0108,
       "changeYtd": 0.1241,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ENVL",
@@ -1325,7 +1325,7 @@
       "category": "Stock",
       "change1d": null,
       "changeYtd": null,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "EPD",
@@ -1346,11 +1346,11 @@
       "category": "Stock",
       "change1d": 0.0126,
       "changeYtd": 0.179,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ETH",
-      "price": 15.98,
+      "price": 15.95,
       "name": "Grayscale Ethereum Staking Mini ETF",
       "currency": "USD",
       "marketCap": null,
@@ -1360,14 +1360,14 @@
       "eps": null,
       "high52": 32.56,
       "low52": 14.53,
-      "drawdown52": -0.5092,
+      "drawdown52": -0.5101,
       "dividendYield": 0.0070999999999999995,
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Financial Services",
       "category": "ETF",
-      "change1d": -0.0062,
-      "changeYtd": -0.4305,
-      "priceDate": "2026-12-02"
+      "change1d": -0.008,
+      "changeYtd": -0.4316,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "EWZ",
@@ -1388,7 +1388,7 @@
       "category": "Stock",
       "change1d": -0.0123,
       "changeYtd": 0.0138,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "EXC",
@@ -1409,7 +1409,7 @@
       "category": "Stock",
       "change1d": 0.0076,
       "changeYtd": 0.057999999999999996,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "FANG",
@@ -1430,7 +1430,7 @@
       "category": "Stock",
       "change1d": 0.0054,
       "changeYtd": 0.2491,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "FAST",
@@ -1451,7 +1451,7 @@
       "category": "Stock",
       "change1d": -0.0043,
       "changeYtd": 0.3272,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "FCX",
@@ -1472,14 +1472,14 @@
       "category": "Stock",
       "change1d": 0.0128,
       "changeYtd": 0.0453,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "FER",
       "price": 62.72,
       "name": "Ferrovial NV",
       "currency": "USD",
-      "marketCap": 41874061272,
+      "marketCap": 41891063990,
       "avgVolume": 3055909,
       "beta": 0.88,
       "pe": null,
@@ -1493,7 +1493,7 @@
       "category": "Stock",
       "change1d": 0.0182,
       "changeYtd": -0.029300000000000003,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "FTNT",
@@ -1514,7 +1514,7 @@
       "category": "Stock",
       "change1d": 0.0161,
       "changeYtd": 0.8617,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "FXI",
@@ -1535,7 +1535,7 @@
       "category": "Stock",
       "change1d": 0.0003,
       "changeYtd": -0.1705,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "GBTC",
@@ -1556,7 +1556,7 @@
       "category": "Stock",
       "change1d": -0.014199999999999999,
       "changeYtd": -0.3284,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "GDX",
@@ -1577,11 +1577,11 @@
       "category": "Stock",
       "change1d": 0.0184,
       "changeYtd": -0.0722,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "GDXY",
-      "price": 8.43,
+      "price": 8.36,
       "name": "YieldMax Gold Miners Option Income Strategy ETF",
       "currency": "USD",
       "marketCap": null,
@@ -1591,14 +1591,14 @@
       "eps": null,
       "high52": 18.88,
       "low52": 7.41,
-      "drawdown52": -0.5535,
+      "drawdown52": -0.5572,
       "dividendYield": 0.8279000000000001,
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Financial Services",
       "category": "Stock",
-      "change1d": 0.0169,
-      "changeYtd": -0.4738,
-      "priceDate": "2026-12-02"
+      "change1d": 0.008100000000000001,
+      "changeYtd": -0.4782,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "GE",
@@ -1619,7 +1619,7 @@
       "category": "Stock",
       "change1d": 0.0031,
       "changeYtd": 0.0978,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "GEHC",
@@ -1640,7 +1640,7 @@
       "category": "Stock",
       "change1d": -0.0053,
       "changeYtd": 0.0158,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "GILD",
@@ -1661,7 +1661,7 @@
       "category": "Stock",
       "change1d": -0.0009,
       "changeYtd": 0.4193,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "GLD",
@@ -1682,7 +1682,7 @@
       "category": "ETF",
       "change1d": 0.014499999999999999,
       "changeYtd": -0.1537,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "GLDM",
@@ -1703,7 +1703,7 @@
       "category": "Stock",
       "change1d": 0.0146,
       "changeYtd": -0.1516,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "GME",
@@ -1722,9 +1722,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Consumer Cyclical",
       "category": "Stock",
-      "change1d": 0.0031,
+      "change1d": 0.0027,
       "changeYtd": 0.27940000000000004,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "GOLD",
@@ -1743,9 +1743,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Financial Services",
       "category": "Stock",
-      "change1d": -0.0073,
+      "change1d": -0.0083,
       "changeYtd": 0.11720000000000001,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "GOOG",
@@ -1766,7 +1766,7 @@
       "category": "Stock",
       "change1d": -0.0273,
       "changeYtd": -0.08070000000000001,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "GOOGL",
@@ -1787,7 +1787,7 @@
       "category": "Stock",
       "change1d": -0.0278,
       "changeYtd": -0.0683,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "GUNR",
@@ -1808,7 +1808,7 @@
       "category": "Stock",
       "change1d": 0.0113,
       "changeYtd": 0.11449999999999999,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "HD",
@@ -1827,16 +1827,16 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Consumer Cyclical",
       "category": "Stock",
-      "change1d": 0.003,
+      "change1d": 0.0027,
       "changeYtd": 0.0355,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "HDB",
       "price": 28.48,
       "name": "HDFC Bank Ltd",
       "currency": "USD",
-      "marketCap": 142867155143,
+      "marketCap": 6600832814500,
       "avgVolume": 9904107,
       "beta": 0.56,
       "pe": 19.3,
@@ -1848,9 +1848,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Financial Services",
       "category": "Stock",
-      "change1d": 0.008100000000000001,
+      "change1d": 0.0078000000000000005,
       "changeYtd": -0.2206,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "HON",
@@ -1871,7 +1871,7 @@
       "category": "Stock",
       "change1d": 0.0103,
       "changeYtd": 0.15539999999999998,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "HONA",
@@ -1892,7 +1892,7 @@
       "category": "Stock",
       "change1d": -0.0226,
       "changeYtd": null,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "HOOD",
@@ -1913,7 +1913,7 @@
       "category": "Stock",
       "change1d": 0.0215,
       "changeYtd": -0.3332,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "IAU",
@@ -1934,7 +1934,7 @@
       "category": "Stock",
       "change1d": 0.0147,
       "changeYtd": -0.1524,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "IBB",
@@ -1955,7 +1955,7 @@
       "category": "Stock",
       "change1d": 0.0311,
       "changeYtd": 0.3411,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "IBIT",
@@ -1976,7 +1976,7 @@
       "category": "ETF",
       "change1d": -0.0137,
       "changeYtd": -0.3208,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ICE",
@@ -1995,9 +1995,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Financial Services",
       "category": "Stock",
-      "change1d": 0.0062,
+      "change1d": 0.0064,
       "changeYtd": 0.1105,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "IDXX",
@@ -2018,7 +2018,7 @@
       "category": "Stock",
       "change1d": 0.015600000000000001,
       "changeYtd": 0.06559999999999999,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "IEMG",
@@ -2039,28 +2039,28 @@
       "category": "Stock",
       "change1d": -0.0070999999999999995,
       "changeYtd": 0.087,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "INDA",
-      "price": 737.4,
+      "price": 741.5,
       "name": "UBS MSCI India SF ETF ETF",
       "currency": "GBX",
       "marketCap": null,
-      "avgVolume": 1509,
+      "avgVolume": 1431,
       "beta": null,
       "pe": null,
       "eps": null,
       "high52": 749.3,
       "low52": 615.85,
-      "drawdown52": -0.0159,
+      "drawdown52": -0.0104,
       "dividendYield": 0,
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Financial Services",
       "category": "Stock",
-      "change1d": -0.0108,
+      "change1d": -0.0013,
       "changeYtd": null,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "INDEXNASDAQ:.IXIC",
@@ -2081,7 +2081,7 @@
       "category": "Index",
       "change1d": -0.0045000000000000005,
       "changeYtd": 0.0623,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "INTC",
@@ -2102,7 +2102,7 @@
       "category": "Stock",
       "change1d": -0.0326,
       "changeYtd": 0.6396000000000001,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "INTU",
@@ -2123,7 +2123,7 @@
       "category": "Stock",
       "change1d": 0.0103,
       "changeYtd": -0.5825,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ISRG",
@@ -2144,7 +2144,7 @@
       "category": "Stock",
       "change1d": 0.0096,
       "changeYtd": -0.2576,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ITUB",
@@ -2163,9 +2163,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Financial Services",
       "category": "Stock",
-      "change1d": -0.0248,
+      "change1d": -0.0254,
       "changeYtd": 0.0265,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ITW",
@@ -2184,9 +2184,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Industrials",
       "category": "Stock",
-      "change1d": -0.0042,
+      "change1d": -0.004,
       "changeYtd": 0.1552,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "IWM",
@@ -2207,7 +2207,7 @@
       "category": "ETF",
       "change1d": 0.0053,
       "changeYtd": 0.1252,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "IXC",
@@ -2228,7 +2228,7 @@
       "category": "Stock",
       "change1d": 0.0102,
       "changeYtd": 0.3892,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "IYR",
@@ -2249,14 +2249,14 @@
       "category": "Stock",
       "change1d": 0.0048,
       "changeYtd": 0.0771,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "JD",
       "price": 25.57,
       "name": "JD.Com Inc",
       "currency": "USD",
-      "marketCap": 35738728313,
+      "marketCap": 278870182699,
       "avgVolume": 10153463,
       "beta": 0.29,
       "pe": 15.04,
@@ -2270,7 +2270,7 @@
       "category": "Stock",
       "change1d": -0.019,
       "changeYtd": -0.1091,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "JNJ",
@@ -2289,9 +2289,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Healthcare",
       "category": "Stock",
-      "change1d": 0.0059,
+      "change1d": 0.006500000000000001,
       "changeYtd": 0.2927,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "JPM",
@@ -2312,7 +2312,7 @@
       "category": "Stock",
       "change1d": 0.0031,
       "changeYtd": 0.0089,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "KDP",
@@ -2333,7 +2333,7 @@
       "category": "Stock",
       "change1d": 0.0209,
       "changeYtd": 0.25379999999999997,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "KHC",
@@ -2352,9 +2352,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Consumer Defensive",
       "category": "Stock",
-      "change1d": 0.028999999999999998,
+      "change1d": 0.0298,
       "changeYtd": 0.0536,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "KLAC",
@@ -2375,7 +2375,7 @@
       "category": "Stock",
       "change1d": -0.0373,
       "changeYtd": 0.2094,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "KO",
@@ -2396,7 +2396,7 @@
       "category": "Stock",
       "change1d": 0.0064,
       "changeYtd": 0.3529,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "KWEB",
@@ -2417,14 +2417,14 @@
       "category": "Stock",
       "change1d": 0.0018,
       "changeYtd": -0.36119999999999997,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "LIN",
       "price": 523.16,
       "name": "Linde PLC",
       "currency": "USD",
-      "marketCap": 240093074051,
+      "marketCap": 88925856000,
       "avgVolume": 2214700,
       "beta": 0.66,
       "pe": 34.74,
@@ -2438,7 +2438,7 @@
       "category": "Stock",
       "change1d": -0.0011,
       "changeYtd": 0.22699999999999998,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "LITE",
@@ -2459,7 +2459,7 @@
       "category": "Stock",
       "change1d": 0.012,
       "changeYtd": 0.5934,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "LOW",
@@ -2478,9 +2478,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Consumer Cyclical",
       "category": "Stock",
-      "change1d": -0.0012,
+      "change1d": -0.001,
       "changeYtd": -0.0194,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "LRCX",
@@ -2501,7 +2501,7 @@
       "category": "Stock",
       "change1d": -0.037200000000000004,
       "changeYtd": 0.1632,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "LULU",
@@ -2522,7 +2522,7 @@
       "category": "Stock",
       "change1d": 0.0002,
       "changeYtd": -0.5,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "MAR",
@@ -2543,7 +2543,7 @@
       "category": "Stock",
       "change1d": -0.0011,
       "changeYtd": 0.37689999999999996,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "MARA",
@@ -2564,7 +2564,7 @@
       "category": "Stock",
       "change1d": 0.035699999999999996,
       "changeYtd": -0.2884,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "MCHP",
@@ -2585,7 +2585,7 @@
       "category": "Stock",
       "change1d": -0.04019999999999999,
       "changeYtd": -0.0297,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "MDLZ",
@@ -2606,7 +2606,7 @@
       "category": "Stock",
       "change1d": 0.0068000000000000005,
       "changeYtd": 0.2439,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "MELI",
@@ -2627,7 +2627,7 @@
       "category": "Stock",
       "change1d": -0.0174,
       "changeYtd": -0.2434,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "META",
@@ -2648,7 +2648,7 @@
       "category": "Stock",
       "change1d": -0.0026,
       "changeYtd": -0.0209,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "MMM",
@@ -2669,7 +2669,7 @@
       "category": "Stock",
       "change1d": 0.0058,
       "changeYtd": 0.19879999999999998,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "MNST",
@@ -2690,7 +2690,7 @@
       "category": "Stock",
       "change1d": 0.0285,
       "changeYtd": 0.139,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "MO",
@@ -2709,9 +2709,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Consumer Defensive",
       "category": "Stock",
-      "change1d": 0.022400000000000003,
+      "change1d": 0.0225,
       "changeYtd": 0.34130000000000005,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "MPWR",
@@ -2732,7 +2732,7 @@
       "category": "Stock",
       "change1d": -0.038,
       "changeYtd": 0.5133,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "MRK",
@@ -2751,9 +2751,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Healthcare",
       "category": "Stock",
-      "change1d": 0.0108,
+      "change1d": 0.0115,
       "changeYtd": 0.35590000000000005,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "MRNA",
@@ -2774,7 +2774,7 @@
       "category": "Stock",
       "change1d": 0.0593,
       "changeYtd": 7.568,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "MRVL",
@@ -2795,7 +2795,7 @@
       "category": "Stock",
       "change1d": 0.0016,
       "changeYtd": 0.8112,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "MSFT",
@@ -2816,7 +2816,7 @@
       "category": "Stock",
       "change1d": 0.0023,
       "changeYtd": -0.0146,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "MSTR",
@@ -2837,11 +2837,11 @@
       "category": "Stock",
       "change1d": -0.0166,
       "changeYtd": -0.4474,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "MSTY",
-      "price": 8.2,
+      "price": 8.09,
       "name": "YieldMax MSTR Option Income Strategy ETF",
       "currency": "USD",
       "marketCap": null,
@@ -2851,14 +2851,14 @@
       "eps": null,
       "high52": 37.76,
       "low52": 6.97,
-      "drawdown52": -0.7828,
+      "drawdown52": -0.7857999999999999,
       "dividendYield": 2.0581,
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Financial Services",
       "category": "ETF",
-      "change1d": -0.0132,
-      "changeYtd": -0.723,
-      "priceDate": "2026-12-02"
+      "change1d": -0.0264,
+      "changeYtd": -0.7267,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "MU",
@@ -2879,7 +2879,7 @@
       "category": "Stock",
       "change1d": -0.0165,
       "changeYtd": 1.521,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "NBIS",
@@ -2900,7 +2900,7 @@
       "category": "Stock",
       "change1d": -0.0127,
       "changeYtd": 0.2223,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "NFLX",
@@ -2921,7 +2921,7 @@
       "category": "Stock",
       "change1d": -0.0134,
       "changeYtd": -0.3579,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "NKE",
@@ -2942,7 +2942,7 @@
       "category": "Stock",
       "change1d": 0.0028000000000000004,
       "changeYtd": -0.4434,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "NTR",
@@ -2963,7 +2963,7 @@
       "category": "Stock",
       "change1d": 0.0259,
       "changeYtd": 0.1311,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "NVDA",
@@ -2984,7 +2984,7 @@
       "category": "Stock",
       "change1d": -0.03,
       "changeYtd": -0.1865,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "NXPI",
@@ -3005,7 +3005,7 @@
       "category": "Stock",
       "change1d": -0.025,
       "changeYtd": 0.214,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "O",
@@ -3024,9 +3024,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Real Estate",
       "category": "Stock",
-      "change1d": 0.009399999999999999,
+      "change1d": 0.0095,
       "changeYtd": 0.0527,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ODFL",
@@ -3047,7 +3047,7 @@
       "category": "Stock",
       "change1d": 0.0074,
       "changeYtd": 0.1739,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ORCL",
@@ -3066,9 +3066,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Technology",
       "category": "Stock",
-      "change1d": -0.0183,
+      "change1d": -0.0187,
       "changeYtd": -0.4501,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ORLY",
@@ -3089,7 +3089,7 @@
       "category": "Stock",
       "change1d": 0.0046,
       "changeYtd": 0.020499999999999997,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "OXY",
@@ -3110,7 +3110,7 @@
       "category": "Stock",
       "change1d": 0.0039000000000000003,
       "changeYtd": 0.3638,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "PAAS",
@@ -3129,9 +3129,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Basic Materials",
       "category": "Stock",
-      "change1d": 0.0049,
+      "change1d": 0.0046,
       "changeYtd": -0.321,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "PANW",
@@ -3152,7 +3152,7 @@
       "category": "Stock",
       "change1d": 0.0176,
       "changeYtd": 1.1964,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "PAYX",
@@ -3173,7 +3173,7 @@
       "category": "Stock",
       "change1d": 0.015,
       "changeYtd": 0.0342,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "PCAR",
@@ -3194,7 +3194,7 @@
       "category": "Stock",
       "change1d": -0.0134,
       "changeYtd": -0.003,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "PDD",
@@ -3215,7 +3215,7 @@
       "category": "Stock",
       "change1d": -0.020499999999999997,
       "changeYtd": -0.23379999999999998,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "PEP",
@@ -3236,14 +3236,14 @@
       "category": "Stock",
       "change1d": 0.0006,
       "changeYtd": -0.015,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "PFE",
       "price": 28.61,
       "name": "Pfizer Inc",
       "currency": "USD",
-      "marketCap": 163072769198,
+      "marketCap": 4059716518,
       "avgVolume": 34731910,
       "beta": 0.35,
       "pe": 40.92,
@@ -3257,7 +3257,7 @@
       "category": "Stock",
       "change1d": 0.012,
       "changeYtd": 0.149,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "PG",
@@ -3278,7 +3278,7 @@
       "category": "Stock",
       "change1d": 0.0134,
       "changeYtd": 0.2164,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "PHYS",
@@ -3299,7 +3299,7 @@
       "category": "Stock",
       "change1d": 0.016200000000000003,
       "changeYtd": -0.16510000000000002,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "PLD",
@@ -3320,7 +3320,7 @@
       "category": "Stock",
       "change1d": -0.0009,
       "changeYtd": 0.0026,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "PLTR",
@@ -3341,7 +3341,7 @@
       "category": "Stock",
       "change1d": 0.0182,
       "changeYtd": 0.034300000000000004,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "PM",
@@ -3362,7 +3362,7 @@
       "category": "Stock",
       "change1d": 0.0323,
       "changeYtd": 0.1568,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "PPLT",
@@ -3383,7 +3383,7 @@
       "category": "Stock",
       "change1d": 0.0219,
       "changeYtd": -0.34979999999999994,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "PYPL",
@@ -3404,28 +3404,28 @@
       "category": "Stock",
       "change1d": -0.0109,
       "changeYtd": 0.0104,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "QCOM",
-      "price": 166.6,
+      "price": 165.68,
       "name": "Qualcomm Inc",
       "currency": "USD",
-      "marketCap": 178093074124,
+      "marketCap": 177109592650,
       "avgVolume": 14091904,
       "beta": 1.72,
-      "pe": 13.12,
+      "pe": 13.04,
       "eps": 12.7,
       "high52": 259.92,
       "low52": 121.99,
-      "drawdown52": -0.359,
+      "drawdown52": -0.3626,
       "dividendYield": 0.0212,
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Technology",
       "category": "Stock",
-      "change1d": -0.023799999999999998,
-      "changeYtd": -0.026000000000000002,
-      "priceDate": "2026-12-02"
+      "change1d": -0.0292,
+      "changeYtd": -0.031400000000000004,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "QQQ",
@@ -3444,9 +3444,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Financial Services",
       "category": "ETF",
-      "change1d": -0.0058,
+      "change1d": -0.005600000000000001,
       "changeYtd": 0.08460000000000001,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "RBLX",
@@ -3467,7 +3467,7 @@
       "category": "Stock",
       "change1d": -0.001,
       "changeYtd": -0.2846,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "REGN",
@@ -3488,14 +3488,14 @@
       "category": "Stock",
       "change1d": 0.0213,
       "changeYtd": 0.2938,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "RIO",
       "price": 78.62,
       "name": "Rio Tinto plc ADR Common Stock",
       "currency": "USD",
-      "marketCap": 134080439564,
+      "marketCap": 105637150980,
       "avgVolume": 3130674,
       "beta": 0.66,
       "pe": 10.65,
@@ -3509,7 +3509,7 @@
       "category": "Stock",
       "change1d": 0.0108,
       "changeYtd": -0.0176,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "RIOT",
@@ -3530,7 +3530,7 @@
       "category": "Stock",
       "change1d": 0.0412,
       "changeYtd": 0.6346,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "RKLB",
@@ -3551,7 +3551,7 @@
       "category": "Stock",
       "change1d": 0.0064,
       "changeYtd": -0.1606,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ROP",
@@ -3572,7 +3572,7 @@
       "category": "Stock",
       "change1d": 0.0118,
       "changeYtd": 0.0974,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "ROST",
@@ -3593,7 +3593,7 @@
       "category": "Stock",
       "change1d": -0.024300000000000002,
       "changeYtd": 0.1525,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "RSP",
@@ -3614,7 +3614,7 @@
       "category": "ETF",
       "change1d": 0.004699999999999999,
       "changeYtd": 0.1465,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "SBET",
@@ -3635,7 +3635,7 @@
       "category": "Stock",
       "change1d": -0.0060999999999999995,
       "changeYtd": -0.4497,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "SBUX",
@@ -3656,7 +3656,7 @@
       "category": "Stock",
       "change1d": 0.0049,
       "changeYtd": 0.3064,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "SHOP",
@@ -3677,7 +3677,7 @@
       "category": "Stock",
       "change1d": 0.011899999999999999,
       "changeYtd": -0.1144,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "SHY",
@@ -3698,7 +3698,7 @@
       "category": "Stock",
       "change1d": -0.0003,
       "changeYtd": -0.0206,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "SIVR",
@@ -3719,7 +3719,7 @@
       "category": "Stock",
       "change1d": 0.0317,
       "changeYtd": -0.37450000000000006,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "SLV",
@@ -3740,7 +3740,7 @@
       "category": "ETF",
       "change1d": 0.0315,
       "changeYtd": -0.37520000000000003,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "SLYV",
@@ -3761,7 +3761,7 @@
       "category": "Stock",
       "change1d": -0.0016,
       "changeYtd": 0.1386,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "SMLR",
@@ -3782,7 +3782,7 @@
       "category": "Stock",
       "change1d": null,
       "changeYtd": null,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "SNDK",
@@ -3803,7 +3803,7 @@
       "category": "Stock",
       "change1d": -0.0405,
       "changeYtd": 2.0357,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "SNPS",
@@ -3824,7 +3824,7 @@
       "category": "Stock",
       "change1d": -0.0197,
       "changeYtd": -0.0902,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "SPCX",
@@ -3845,7 +3845,7 @@
       "category": "Stock",
       "change1d": 0.0172,
       "changeYtd": null,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "SPY",
@@ -3866,11 +3866,11 @@
       "category": "ETF",
       "change1d": -0.0003,
       "changeYtd": 0.08349999999999999,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "STRC",
-      "price": 98.82,
+      "price": 98.78,
       "name": "Strategy Variable Rate Perpetual Stretch Prf Shs Series A",
       "currency": "USD",
       "marketCap": 36155903889,
@@ -3880,14 +3880,14 @@
       "eps": null,
       "high52": 100.42,
       "low52": 71.25,
-      "drawdown52": -0.0159,
+      "drawdown52": -0.0163,
       "dividendYield": 0.11810000000000001,
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Technology",
       "category": "Stock",
-      "change1d": 0.0014000000000000002,
-      "changeYtd": 0.0002,
-      "priceDate": "2026-12-02"
+      "change1d": 0.001,
+      "changeYtd": -0.0002,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "STX",
@@ -3908,11 +3908,32 @@
       "category": "Stock",
       "change1d": -0.0274,
       "changeYtd": 1.0966,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
+    },
+    {
+      "ticker": "STZ",
+      "price": 143.89,
+      "name": "STZ",
+      "currency": "USD",
+      "marketCap": 24349670034,
+      "avgVolume": 2197061,
+      "beta": 0.39,
+      "pe": 12.91,
+      "eps": 11.15,
+      "high52": 168.6,
+      "low52": 110.6,
+      "drawdown52": -0.1466,
+      "dividendYield": 0.028633000000000002,
+      "dividendYieldBasis": "FORWARD_CALCULATED",
+      "sector": "",
+      "category": "Unclassified",
+      "change1d": 0.002,
+      "changeYtd": 0.043,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "SU",
-      "price": 68.08,
+      "price": 67.61,
       "name": "Suncor Energy Inc (Canada)",
       "currency": "USD",
       "marketCap": 79376720774,
@@ -3922,14 +3943,14 @@
       "eps": 6.62,
       "high52": 80.25,
       "low52": 42.09,
-      "drawdown52": -0.1517,
+      "drawdown52": -0.1575,
       "dividendYield": 0.0264,
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Energy",
       "category": "Stock",
-      "change1d": 0.018600000000000002,
-      "changeYtd": 0.5347,
-      "priceDate": "2026-12-02"
+      "change1d": 0.0115,
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "SYM",
@@ -3949,8 +3970,8 @@
       "sector": "Industrials",
       "category": "Stock",
       "change1d": 0.026000000000000002,
-      "changeYtd": -0.285,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "TER",
@@ -3970,8 +3991,8 @@
       "sector": "Technology",
       "category": "Stock",
       "change1d": -0.0308,
-      "changeYtd": 0.2451,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "TIP",
@@ -3991,8 +4012,8 @@
       "sector": "Financial Services",
       "category": "Stock",
       "change1d": -0.0025,
-      "changeYtd": -0.053200000000000004,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "TMUS",
@@ -4012,8 +4033,8 @@
       "sector": "Communication Services",
       "category": "Stock",
       "change1d": 0.0194,
-      "changeYtd": -0.1449,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "TQQQ",
@@ -4033,8 +4054,8 @@
       "sector": "Financial Services",
       "category": "ETF",
       "change1d": -0.016200000000000003,
-      "changeYtd": -0.0085,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "TRI",
@@ -4054,8 +4075,8 @@
       "sector": "Industrials",
       "category": "Stock",
       "change1d": 0.0404,
-      "changeYtd": -0.1793,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "TRV",
@@ -4074,9 +4095,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Financial Services",
       "category": "Stock",
-      "change1d": 0.0199,
-      "changeYtd": 0.4067,
-      "priceDate": "2026-12-02"
+      "change1d": 0.019799999999999998,
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "TSLA",
@@ -4096,8 +4117,8 @@
       "sector": "Consumer Cyclical",
       "category": "Stock",
       "change1d": 0.0003,
-      "changeYtd": -0.0559,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "TSLT",
@@ -4105,20 +4126,20 @@
       "name": "T-Rex 2x Long Tesla Daily Target ETF",
       "currency": "USD",
       "marketCap": null,
-      "avgVolume": 138635,
+      "avgVolume": 1704633,
       "beta": null,
       "pe": null,
       "eps": null,
-      "high52": 33.03,
+      "high52": 33,
       "low52": 9.36,
-      "drawdown52": -0.4962,
+      "drawdown52": -0.49579999999999996,
       "dividendYield": 0,
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Financial Services",
       "category": "ETF",
       "change1d": -0.0024,
-      "changeYtd": -0.377,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "TTWO",
@@ -4138,8 +4159,8 @@
       "sector": "Technology",
       "category": "Stock",
       "change1d": -0.002,
-      "changeYtd": -0.061500000000000006,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "TXN",
@@ -4159,8 +4180,8 @@
       "sector": "Technology",
       "category": "Stock",
       "change1d": -0.0344,
-      "changeYtd": 0.6419,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "UNH",
@@ -4180,8 +4201,8 @@
       "sector": "Healthcare",
       "category": "Stock",
       "change1d": 0.024399999999999998,
-      "changeYtd": 0.0883,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "UNP",
@@ -4200,9 +4221,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Industrials",
       "category": "Stock",
-      "change1d": 0.0029,
-      "changeYtd": 0.3122,
-      "priceDate": "2026-12-02"
+      "change1d": 0.0028000000000000004,
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "URA",
@@ -4222,8 +4243,8 @@
       "sector": "Financial Services",
       "category": "Stock",
       "change1d": 0.005600000000000001,
-      "changeYtd": -0.2825,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "USB",
@@ -4242,9 +4263,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Financial Services",
       "category": "Stock",
-      "change1d": 0.0053,
-      "changeYtd": 0.09609999999999999,
-      "priceDate": "2026-12-02"
+      "change1d": 0.0051,
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "USO",
@@ -4264,8 +4285,8 @@
       "sector": "Financial Services",
       "category": "Stock",
       "change1d": 0.013300000000000001,
-      "changeYtd": 1.1032,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "V",
@@ -4286,7 +4307,7 @@
       "category": "Stock",
       "change1d": 0.0184,
       "changeYtd": 0.235,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "VEA",
@@ -4306,12 +4327,12 @@
       "sector": "Financial Services",
       "category": "Stock",
       "change1d": 0.0086,
-      "changeYtd": 0.0916,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "VIX",
-      "price": 18.38,
+      "price": 20.18,
       "name": "VIX",
       "currency": "USD",
       "marketCap": null,
@@ -4321,14 +4342,14 @@
       "eps": null,
       "high52": 40.03,
       "low52": 13.38,
-      "drawdown52": -0.5408,
+      "drawdown52": -0.4959,
       "dividendYield": 0.1105,
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Consumer Cyclical",
       "category": "Index",
-      "change1d": -0.045700000000000005,
-      "changeYtd": 0.22940000000000002,
-      "priceDate": "2026-12-02"
+      "change1d": 0.0504,
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "VNQ",
@@ -4348,8 +4369,8 @@
       "sector": "Financial Services",
       "category": "ETF",
       "change1d": 0.0046,
-      "changeYtd": 0.0783,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "VRTX",
@@ -4369,8 +4390,8 @@
       "sector": "Healthcare",
       "category": "Stock",
       "change1d": 0.0388,
-      "changeYtd": 0.19079999999999997,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "VTV",
@@ -4390,8 +4411,8 @@
       "sector": "Financial Services",
       "category": "Stock",
       "change1d": 0.0058,
-      "changeYtd": 0.1788,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "VWO",
@@ -4411,29 +4432,29 @@
       "sector": "Financial Services",
       "category": "Stock",
       "change1d": -0.0074,
-      "changeYtd": 0.023799999999999998,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "WBD",
-      "price": 2.26,
+      "price": 2.28,
       "name": "Webuild SpA",
       "currency": "EUR",
-      "marketCap": 2329038549,
-      "avgVolume": 2994172,
+      "marketCap": 2334592473,
+      "avgVolume": 3004059,
       "beta": null,
-      "pe": 9.2,
+      "pe": 9.27,
       "eps": 0.25,
       "high52": 3.68,
       "low52": 1.81,
-      "drawdown52": -0.3859,
+      "drawdown52": -0.3804,
       "dividendYield": 0,
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Communication Services",
       "category": "Stock",
-      "change1d": 0.018000000000000002,
-      "changeYtd": -0.3392,
-      "priceDate": "2026-12-02"
+      "change1d": 0.008,
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "WDAY",
@@ -4453,8 +4474,8 @@
       "sector": "Technology",
       "category": "Stock",
       "change1d": 0.017,
-      "changeYtd": -0.17989999999999998,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "WDC",
@@ -4474,8 +4495,8 @@
       "sector": "Technology",
       "category": "Stock",
       "change1d": -0.0416,
-      "changeYtd": 0.8761,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "WELL",
@@ -4494,9 +4515,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Real Estate",
       "category": "Stock",
-      "change1d": 0.0134,
-      "changeYtd": 0.32130000000000003,
-      "priceDate": "2026-12-02"
+      "change1d": 0.013500000000000002,
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "WHR",
@@ -4515,9 +4536,9 @@
       "dividendYieldBasis": "PROVIDER_UNVERIFIED",
       "sector": "Consumer Cyclical",
       "category": "Stock",
-      "change1d": -0.0074,
-      "changeYtd": -0.6282,
-      "priceDate": "2026-12-02"
+      "change1d": -0.0069,
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "WMT",
@@ -4537,8 +4558,8 @@
       "sector": "Consumer Defensive",
       "category": "Stock",
       "change1d": -0.005600000000000001,
-      "changeYtd": 0.1367,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "XEL",
@@ -4558,15 +4579,15 @@
       "sector": "Utilities",
       "category": "Stock",
       "change1d": 0.0111,
-      "changeYtd": 0.1105,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "XLB",
       "price": 51.56,
       "name": "State Street Materials Select Sector SPDR ETF",
       "currency": "USD",
-      "marketCap": null,
+      "marketCap": 14357276424,
       "avgVolume": 1050485,
       "beta": null,
       "pe": null,
@@ -4579,8 +4600,8 @@
       "sector": "Financial Services",
       "category": "ETF",
       "change1d": -0.0027,
-      "changeYtd": 0.1369,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "XLC",
@@ -4600,8 +4621,8 @@
       "sector": "Financial Services",
       "category": "ETF",
       "change1d": -0.0029,
-      "changeYtd": -0.060700000000000004,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "XLE",
@@ -4621,8 +4642,8 @@
       "sector": "Financial Services",
       "category": "ETF",
       "change1d": 0.0087,
-      "changeYtd": 0.42340000000000005,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "XLF",
@@ -4642,15 +4663,15 @@
       "sector": "Financial Services",
       "category": "ETF",
       "change1d": 0.006500000000000001,
-      "changeYtd": 0.044500000000000005,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "XLK",
       "price": 164.07,
       "name": "State Street Technology Select Sector SPDR ETF",
       "currency": "USD",
-      "marketCap": 46271601911,
+      "marketCap": 60320437093,
       "avgVolume": 14593370,
       "beta": null,
       "pe": null,
@@ -4663,8 +4684,8 @@
       "sector": "Financial Services",
       "category": "ETF",
       "change1d": -0.0089,
-      "changeYtd": 0.1396,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "XLP",
@@ -4684,8 +4705,8 @@
       "sector": "Financial Services",
       "category": "ETF",
       "change1d": 0.0127,
-      "changeYtd": 0.1801,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "XLU",
@@ -4705,8 +4726,8 @@
       "sector": "Financial Services",
       "category": "ETF",
       "change1d": 0.0139,
-      "changeYtd": 0.0424,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "XLV",
@@ -4726,8 +4747,8 @@
       "sector": "Financial Services",
       "category": "ETF",
       "change1d": 0.0169,
-      "changeYtd": 0.18760000000000002,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "XLY",
@@ -4747,8 +4768,8 @@
       "sector": "Financial Services",
       "category": "ETF",
       "change1d": -0.0004,
-      "changeYtd": 0.0163,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "XOM",
@@ -4768,8 +4789,8 @@
       "sector": "Energy",
       "category": "Stock",
       "change1d": 0.0054,
-      "changeYtd": 0.355,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "XOP",
@@ -4789,8 +4810,8 @@
       "sector": "Financial Services",
       "category": "Stock",
       "change1d": 0.0034999999999999996,
-      "changeYtd": 0.3924,
-      "priceDate": "2026-12-02"
+      "changeYtd": null,
+      "priceDate": "2026-12-03"
     },
     {
       "ticker": "XYZ",
@@ -4811,7 +4832,7 @@
       "category": "Stock",
       "change1d": 0.0036,
       "changeYtd": 0.2261,
-      "priceDate": "2026-12-02"
+      "priceDate": "2026-12-03"
     }
   ]
 }
