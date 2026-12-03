@@ -21,11 +21,12 @@ export function normalizeMarketFeed(raw:unknown,previous:MarketSnapshot):MarketS
   const prior=old.get(ticker);
   if(prior?.currency&&prior.currency!==currency)return null;
   const price=numeric(r.defaultSpot);
+  if(numeric(r.dividendYield)===null)return null;
   if(price!==null&&price<=0)return null;
   if(prior?.priceDate&&stamp.slice(0,10)<prior.priceDate)return null;
   if(stamp>latest)latest=stamp;
   const pct=(v:unknown)=>{const n=numeric(v);return n===null?null:n/100};
-  records.push({ticker,name:str(r.name)===ticker?(prior?.name??ticker):str(r.name)||prior?.name||ticker,currency,price,priceDate:stamp.slice(0,10),marketCap:numeric(r.marketCap),avgVolume:numeric(r.averageVolume),beta:numeric(r.beta),pe:numeric(r.pe),eps:numeric(r.eps),high52:numeric(r.high52),low52:numeric(r.low52),drawdown52:pct(r.drawdown52W),dividendYield:pct(r.dividendYield),dividendYieldBasis:str(r.dividendYieldBasis)||"PROVIDER_UNVERIFIED",sector:str(r.sector)||prior?.sector||"",category:str(r.category)||prior?.category||"Unclassified",change1d:pct(r.dailyChange),changeYtd:pct(r.ytdChange)});
+  records.push({ticker,name:str(r.name)===ticker?(prior?.name??ticker):str(r.name)||prior?.name||ticker,currency,price,priceDate:stamp.slice(0,10),marketCap:numeric(r.marketCap),avgVolume:numeric(r.averageVolume),beta:numeric(r.beta),pe:numeric(r.pe),eps:numeric(r.eps),high52:numeric(r.high52),low52:numeric(r.low52),drawdown52:pct(r.drawdown52W),dividendYield:pct(r.dividendYield)!,dividendYieldBasis:str(r.dividendYieldBasis)||"PROVIDER_UNVERIFIED",sector:str(r.sector)||prior?.sector||"",category:str(r.category)||prior?.category||"Unclassified",change1d:pct(r.dailyChange),changeYtd:pct(r.ytdChange)});
  }
  if(previous.records.some(r=>!seen.has(r.ticker)))return null;
  if(Date.parse(latest)<Date.parse(previous.exportedAt))return null;
@@ -35,7 +36,7 @@ let pending:Promise<void>|null=null;
 export function refreshMarketSnapshot(){
  if(pending)return pending;
  pending=(async()=>{try{
- const url=new URL("../tools/probability-station/data/assets.json",new URL(import.meta.env.BASE_URL,window.location.origin));
+ const url=new URL("../tools/probability-station/data/assets.json",new URL(".",window.location.href));
  const response=await fetch(url,{cache:"no-cache"});if(!response.ok)return;
  const next=normalizeMarketFeed(await response.json(),current);
  if(next&&JSON.stringify(next)!==JSON.stringify(current)){current=next;listeners.forEach(fn=>fn());}
