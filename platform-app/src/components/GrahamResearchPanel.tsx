@@ -23,7 +23,7 @@ const multiple=(n:number|null)=>n!==null&&Number.isFinite(n)?n.toFixed(2)+"×":"
 const signedPct=(n:number|null)=>n!==null&&Number.isFinite(n)?(n>=0?"+":"")+(n*100).toFixed(2)+"%":"N/D";
 const cleanTicker=(ticker:string)=>ticker.trim().toUpperCase().replace(/[^A-Z0-9.\-]/g,"");
 
-export function GrahamInterpretationPanel({ticker,price,aaaYield,currency,result}:{ticker:string;price:number|null;aaaYield:number|null;currency:string;result:GrahamResult}){
+export function GrahamInterpretationPanel({ticker,price,aaaYield,currency,result,manualOnly=false}:{manualOnly?:boolean;ticker:string;price:number|null;aaaYield:number|null;currency:string;result:GrahamResult}){
  const symbol=cleanTicker(ticker);
  const adjusted=result?.adjusted??null;
  const peg=result?.peg??null;
@@ -33,7 +33,7 @@ export function GrahamInterpretationPanel({ticker,price,aaaYield,currency,result
  return <section className="nr-graham-interpretation nr-graham-interpretation--top">
   <h3>MODEL INTERPRETATION</h3>
   {result?<p>For <strong>{symbol}</strong>, the classic Graham estimate is <strong>{money(result.classic,currency)}</strong>. Applying the <strong>{pct(aaaYield)}</strong> Aaa corporate yield produces <strong>{money(adjusted,currency)}</strong>. Against the reference price of <strong>{money(price,currency)}</strong>, that implies <strong>{signedPct(upside)}</strong>. The PEG is <strong>{multiple(peg)}</strong> and the dividend-adjusted PEG is <strong>{multiple(pegDividend)}</strong>. The legacy screening rules classify this combination as <strong>{reading}</strong>. This is a deliberately conservative earnings heuristic and does not, by itself, establish intrinsic value.</p>:<p>Enter valid diluted EPS and expected growth to calculate the Graham value and PEG ratios. A positive Aaa yield is required for the interest-adjusted estimate.</p>}
-     <small>Financial inputs come from the selected OptionsCrafted snapshot or user entries. Growth is a user assumption. The bond observation is dated; source links may contain more recent data than the application snapshot.</small>
+     <small>{manualOnly?"All inputs are fictional or user-entered. Growth and bond yield are manual assumptions.":"Financial inputs come from the selected OptionsCrafted snapshot or user entries. Growth is a user assumption. The bond observation is dated; source links may contain more recent data than the application snapshot."}</small>
  </section>;
 }
 

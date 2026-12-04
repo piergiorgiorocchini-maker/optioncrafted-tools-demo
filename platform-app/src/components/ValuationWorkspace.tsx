@@ -46,12 +46,12 @@ const assumptionsByTab:Record<ValuationMethod,{key:keyof ModelInputs;label:strin
  dividend:[{key:"dividendGrowth",label:"Dividend growth Y1–10 %",step:0.5},{key:"dividendTerminal",label:"Perpetual growth Y11+ %",step:0.25},{key:"dividendDiscount",label:"Target rate of return %",step:0.5}],
  peers:[]
 };
-export function ValuationWorkspace({asset,tab="required-return",onUpdate,premiumDcf=false,grahamManualOverride=null,onGrahamManualChange,lynchManualOverride=null,onLynchManualChange}:{asset:RealAsset;tab?:string;onUpdate?:(ticker:string,bridge:ValuationBridge)=>void;premiumDcf?:boolean;grahamManualOverride?:{eps:number|null;growth:number;aaaYield:number|null}|null;onGrahamManualChange?:(ticker:string,inputs:{eps:number|null;growth:number;aaaYield:number|null}|null)=>void;lynchManualOverride?:LynchScenario|null;onLynchManualChange?:(ticker:string,inputs:LynchScenario|null)=>void}){
+export function ValuationWorkspace({asset,tab="required-return",onUpdate,premiumDcf=false,manualOnly=false,grahamManualOverride=null,onGrahamManualChange,lynchManualOverride=null,onLynchManualChange}:{asset:RealAsset;tab?:string;onUpdate?:(ticker:string,bridge:ValuationBridge)=>void;premiumDcf?:boolean;manualOnly?:boolean;grahamManualOverride?:{eps:number|null;growth:number;aaaYield:number|null}|null;onGrahamManualChange?:(ticker:string,inputs:{eps:number|null;growth:number;aaaYield:number|null}|null)=>void;lynchManualOverride?:LynchScenario|null;onLynchManualChange?:(ticker:string,inputs:LynchScenario|null)=>void}){
  const active=(premiumDcf?"dcf":(tabs.find(x=>x.id===tab&&x.id!=="dcf"&&x.id!=="peers")?.id||"required-return")) as ValuationMethod;
- const [mode,setMode]=useState<ValuationMode>(grahamManualOverride&&tab==="graham"?"manual":"automatic");
- const [manual,setManual]=useState<Record<Field,string>>({price:"",eps:grahamManualOverride?.eps===null||grahamManualOverride?.eps===undefined?"":String(grahamManualOverride.eps),fcf:"",dividend:"",beta:""});
+ const [mode,setMode]=useState<ValuationMode>(manualOnly||grahamManualOverride&&tab==="graham"?"manual":"automatic");
+ const [manual,setManual]=useState<Record<Field,string>>(()=>manualOnly?{price:valueString(asset.price),eps:valueString(asset.eps),fcf:"",dividend:valueString(asset.price===null?null:Math.round(asset.price*asset.dividendYield*100)/100),beta:""}:{price:"",eps:grahamManualOverride?.eps===null||grahamManualOverride?.eps===undefined?"":String(grahamManualOverride.eps),fcf:"",dividend:"",beta:""});
  const [overrides,setOverrides]=useState<Partial<Record<Field,string>>>({});
- const [a,setA]=useState<ModelInputs>({...modelDefaults,aaaYield:grahamManualOverride?.aaaYield??aaaYieldSnapshot.value,growth:grahamManualOverride?.growth??modelDefaults.growth});
+ const [a,setA]=useState<ModelInputs>({...modelDefaults,aaaYield:manualOnly?5:grahamManualOverride?.aaaYield??aaaYieldSnapshot.value,growth:grahamManualOverride?.growth??modelDefaults.growth});
  const [aaaManual,setAaaManual]=useState(false);
  const [rateMode,setRateMode]=useState<DiscountTab>(()=>{try{const saved=localStorage.getItem("optionscrafted.valuation.dcf-rate-tab.v1");return saved==="capm"||saved==="wacc"?saved:"manual"}catch{return"manual"}});
  const [requiredBasis,setRequiredBasis]=useState<"eps"|"fcf">("eps");
@@ -60,11 +60,11 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
  const [erp,setErp]=useState(5.5);
  // assetsSnapshot dividendYield is a decimal fraction (KO 0.0216 = 2.16%), not a percent.
  const snapshotDividend=asset.price!==null&&asset.dividendYield!==null?asset.price*asset.dividendYield:null;
- const fcfEvidence=verifiedFcf(asset.ticker,asset.currency);
- const manualTtm=getManualTtmFinancials(asset.ticker,asset.currency);
- const secAnnual=verifiedAnnualHistory(asset.ticker,asset.currency).at(-1);
+ const fcfEvidence=manualOnly?null:verifiedFcf(asset.ticker,asset.currency);
+ const manualTtm=manualOnly?null:getManualTtmFinancials(asset.ticker,asset.currency);
+ const secAnnual=manualOnly?undefined:verifiedAnnualHistory(asset.ticker,asset.currency).at(-1);
  const epsValue=manualTtm?.dilutedEps??asset.eps??secAnnual?.eps??null;
-  const source:Financials={price:asset.price,eps:epsValue,fcf:fcfEvidence.perShare,dividend:snapshotDividend,beta:asset.beta,currency:asset.currency||"USD"};
+  const source:Financials={price:asset.price,eps:epsValue,fcf:fcfEvidence?.perShare??null,dividend:snapshotDividend,beta:asset.beta,currency:asset.currency||"USD"};
  const financials:Financials={...source};
  for(const {key} of inputFields){
   if(mode==="manual")financials[key]=num(manual[key]);
@@ -75,7 +75,7 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
  const bear=rate===null?null:dcfModel(financials.fcf,a.growth-3,rate+2,Math.max(0,a.terminal-1),a.years);
  const bull=rate===null?null:dcfModel(financials.fcf,a.growth+3,Math.max(1,rate-1),Math.min(a.terminal+0.5,Math.max(0,rate-1.5)),a.years);
  const currentDividendYield=financials.dividend!==null&&financials.price!==null&&financials.price>0?financials.dividend/financials.price*100:null;
- const grahamGrowthEvidence=automaticGrahamGrowth(googleSheetsSecAnnualHistory(asset.ticker,asset.currency));
+ const grahamGrowthEvidence=automaticGrahamGrowth(manualOnly?[]:googleSheetsSecAnnualHistory(asset.ticker,asset.currency));
  const grahamGrowthPolicy=grahamSectorGrowth(asset.sector||universalFinancialRecord(asset.ticker,asset.currency)?.classification?.sector||"");
  const grahamGrowth=active==="graham"&&mode==="automatic"?grahamGrowthPolicy.rate:a.growth;
  const grahamYield=active==="graham"&&mode==="automatic"?aaaYieldSnapshot.value:a.aaaYield;
@@ -86,8 +86,8 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
  const currency=financials.currency;
  const hybridScenario=mode==="hybrid"&&Object.keys(overrides).length>0?base?.value??null:null;
  const grahamManual=active==="graham"&&mode==="manual"?{eps:financials.eps,growth:a.growth,aaaYield:a.aaaYield}:grahamManualOverride??undefined;
- const publishedValuation=useMemo(()=>{const result=buildValuationTriangulation(asset,{dcfScenarioValue:hybridScenario,dcfScenarioLabel:"Valuation Lab DCF scenario with user overrides",marginOfSafety:a.mos,grahamManual,lynchManual:lynchManualOverride??undefined});return hybridScenario!==null?{...result,source:"Google Sheets SEC_Raw + Valuation Lab DCF scenario + family-balanced model"}:result;},[asset,hybridScenario,a.mos,grahamManual?.eps,grahamManual?.growth,grahamManual?.aaaYield,lynchManualOverride?.eps,lynchManualOverride?.growth,lynchManualOverride?.dividendYield,lynchManualOverride?.price]);
- useEffect(()=>{onUpdate?.(asset.ticker,publishedValuation);},[asset.ticker,publishedValuation,onUpdate]);
+ const publishedValuation=useMemo(()=>{if(manualOnly)return null;const result=buildValuationTriangulation(asset,{dcfScenarioValue:hybridScenario,dcfScenarioLabel:"Valuation Lab DCF scenario with user overrides",marginOfSafety:a.mos,grahamManual,lynchManual:lynchManualOverride??undefined});return hybridScenario!==null?{...result,source:"Google Sheets SEC_Raw + Valuation Lab DCF scenario + family-balanced model"}:result;},[manualOnly,asset,hybridScenario,a.mos,grahamManual?.eps,grahamManual?.growth,grahamManual?.aaaYield,lynchManualOverride?.eps,lynchManualOverride?.growth,lynchManualOverride?.dividendYield,lynchManualOverride?.price]);
+ useEffect(()=>{if(publishedValuation&&!manualOnly)onUpdate?.(asset.ticker,publishedValuation);},[asset.ticker,publishedValuation,onUpdate,manualOnly]);
  useEffect(()=>{
   if(active!=="graham"||mode!=="manual"||!onGrahamManualChange)return;
   onGrahamManualChange(asset.ticker,{eps:financials.eps,growth:a.growth,aaaYield:a.aaaYield});
@@ -104,10 +104,10 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
  const noValue=active==="dcf"&&!base||active==="graham"&&!graham||active==="dividend"&&!ddm||active==="required-return"&&!required;
  const chooseRateTab=(next:DiscountTab)=>{setRateMode(next);try{localStorage.setItem("optionscrafted.valuation.dcf-rate-tab.v1",next)}catch{}};
  const isWaccTab=active==="dcf"&&rateMode==="wacc";
- const showOtherValuationControls=active!=="graham"&&active!=="lynch";
+ const showOtherValuationControls=!manualOnly&&active!=="graham"&&active!=="lynch";
  const sensitivityPanel=active==="dcf"?<section className="nr-panel nr-sensitivity"><div className="nr-section-title"><div><span className="nr-eyebrow">SENSITIVITY ANALYSIS</span></div></div>{base?<div className="nr-sensitivity-wrap"><table><thead><tr><th>FCF growth ↓ · Return →</th>{[-2,-1,0,1,2].map(d=><th key={d}>{(rate!+d).toFixed(1)}%</th>)}</tr></thead><tbody>{[-2,-1,0,1,2].map(gap=>{const growth=a.growth+gap;return <tr key={gap}><th>{growth.toFixed(1)}%</th>{[-2,-1,0,1,2].map(d=>{const r=rate!+d,result=dcfModel(financials.fcf,growth,r,a.terminal,a.years),isBase=gap===0&&d===0;return <td key={d} className={isBase?"is-base":""}>{result&&r>a.terminal?money(result.value,currency):"—"}</td>})}</tr>})}</tbody></table></div>:<p className="nr-chart-empty">Enter a positive FCF/share and valid discount assumptions to see the sensitivity table.</p>}</section>:null;
  return <div className={"nr-workspace"+(active==="required-return"||active==="dividend"?" nr-workspace--required":"")+(active==="graham"||active==="lynch"?" nr-workspace--graham":"")}>
-  <header className="nr-hero"><div><span className="nr-eyebrow">{premiumDcf?"PREMIUM ANALYSIS / CASH FLOW":"OPTIONSCRAFTED / VALUATION INTELLIGENCE"}</span><h2>{premiumDcf?"DCF Engine":<>Valuation Lab <span>2.0</span></>}</h2><p>{premiumDcf?"Manual DCF, CAPM and WACC methods with explicit assumptions and sensitivity analysis.":"Standalone valuation calculators. Results depend on the data and assumptions entered for each method."}</p></div><div className="nr-hero-meta"><SecurityLogo ticker={asset.ticker}/><strong>{asset.ticker}</strong></div></header>
+  <header className="nr-hero"><div><span className="nr-eyebrow">{premiumDcf?"PREMIUM ANALYSIS / CASH FLOW":"OPTIONSCRAFTED / VALUATION INTELLIGENCE"}</span><h2>{premiumDcf?"DCF Engine":<>Valuation Lab <span>2.0</span></>}</h2><p>{premiumDcf?"Manual DCF, CAPM and WACC methods with explicit assumptions and sensitivity analysis.":"Standalone valuation calculators. Results depend on the data and assumptions entered for each method."}</p></div><div className="nr-hero-meta">{!manualOnly&&<SecurityLogo ticker={asset.ticker}/>}<strong>{manualOnly?"MANUAL EXAMPLE":asset.ticker}</strong></div></header>
   {!premiumDcf&&<nav className="nr-tabbar" aria-label="Standalone valuation methods">{tabs.filter(t=>t.id!=="dcf"&&t.id!=="peers").map(t=><NavLink key={t.id} to={"/valuation/"+t.id} className={active===t.id?"active":""}><b>{t.label}</b><small>{t.sub}</small></NavLink>)}</nav>}
   {active==="required-return"&&<section className="nr-required-lead" aria-label="Required return primary result">
     <div><span className="nr-eyebrow">REQUIRED RETURN · ENTRY DISCIPLINE</span><h3>Buy Now Below</h3><strong>{money(required?.entry??null,currency)}</strong><small>Target return {requiredReturnText} per year · entry threshold, not Fair Value</small></div>
@@ -133,7 +133,7 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
     <h3>INPUTS</h3>
     <div className="nr-required-io-rows nr-required-input-groups">
      <div className="nr-required-input-group">
-      <label><span>Current Annual {requiredBasis==="eps"?"EPS":"FCF / Share"}</span><input type="number" value={valueString(financials[requiredBasis])} readOnly aria-label={requiredBasis==="eps"?"Current Annual EPS":"Current Annual FCF per share"} title="From selected financial snapshot; edit in valuation inputs below"/></label>
+      <label><span>Current Annual {requiredBasis==="eps"?"EPS":"FCF / Share"}</span><input type="number" value={valueString(financials[requiredBasis])} readOnly={!manualOnly} onChange={e=>{if(manualOnly)setField(requiredBasis,e.target.value)}} aria-label={requiredBasis==="eps"?"Current Annual EPS":"Current Annual FCF per share"} title={manualOnly?"Enter your own value":"From selected financial snapshot; edit in valuation inputs below"}/></label>
       {assumptionsByTab["required-return"].filter(f=>f.key==="growth"||f.key==="growth2").map(f=><label key={f.key}><span>{requiredBasis==="fcf"?f.label.replace("EPS growth","FCF growth"):f.label}</span><input type="number" step={f.step} value={a[f.key]??""} onChange={e=>setA(prev=>({...prev,[f.key]:e.target.value===""?Number.NaN:Number(e.target.value)}))}/></label>)}
      </div>
      <div className="nr-required-input-group">
@@ -163,9 +163,9 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
     </div>
    </section>
   </div>}
-  {active==="lynch"&&<LynchValuationPanel key={asset.ticker} asset={asset} scenario={lynchManualOverride} onScenarioChange={onLynchManualChange}/>}
-  {active==="graham"&&<section className="nr-graham-top-summary" aria-label="Graham valuation result">
-   <div><span className="nr-eyebrow">GRAHAM VALUATION · {mode==="manual"?"MANUAL":"AUTOMATIC"}</span><h3>Graham Composite</h3><strong>{money(publishedValuation.methods.find(method=>method.family==="earnings"&&method.status==="AVAILABLE")?.value??null,currency)}</strong><p>Classic {money(publishedValuation.grahamComponents.find(part=>part.id==="classic")?.value??null,currency)} + Aaa-adjusted {money(publishedValuation.grahamComponents.find(part=>part.id==="aaa")?.value??null,currency)} · equal-weight mean</p></div>
+  {active==="lynch"&&<LynchValuationPanel key={asset.ticker} asset={asset} scenario={lynchManualOverride} onScenarioChange={onLynchManualChange} manualOnly={manualOnly}/>}
+  {active==="graham"&&!manualOnly&&<section className="nr-graham-top-summary" aria-label="Graham valuation result">
+   <div><span className="nr-eyebrow">GRAHAM VALUATION · {mode==="manual"?"MANUAL":"AUTOMATIC"}</span><h3>Graham Composite</h3><strong>{money(publishedValuation?.methods.find(method=>method.family==="earnings"&&method.status==="AVAILABLE")?.value??null,currency)}</strong><p>Classic {money(publishedValuation?.grahamComponents.find(part=>part.id==="classic")?.value??null,currency)} + Aaa-adjusted {money(publishedValuation?.grahamComponents.find(part=>part.id==="aaa")?.value??null,currency)} · equal-weight mean</p></div>
   </section>}
   {active==="dcf"&&<nav className="nr-rate-tabs" role="tablist" aria-label="DCF discount method"><button type="button" role="tab" aria-selected={rateMode==="manual"} className={rateMode==="manual"?"active":""} onClick={()=>chooseRateTab("manual")}>Manual DCF</button><button type="button" role="tab" aria-selected={rateMode==="capm"} className={rateMode==="capm"?"active":""} onClick={()=>chooseRateTab("capm")}>CAPM</button><button type="button" role="tab" aria-selected={rateMode==="wacc"} className={rateMode==="wacc"?"active":""} onClick={()=>chooseRateTab("wacc")}>WACC</button></nav>}
   {isWaccTab?<WaccResearchPanel ticker={asset.ticker}/>:<>
@@ -176,7 +176,7 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
   {active==="graham"&&<div className="nr-graham-io">
    <section className="nr-graham-io-panel" aria-label="Graham inputs">
     <h3>INPUTS</h3>
-    <div className="nr-graham-io-mode" role="group" aria-label="Graham data mode">
+    {!manualOnly&&<div className="nr-graham-io-mode" role="group" aria-label="Graham data mode">
      <button type="button" className={mode==="automatic"?"active":""} aria-pressed={mode==="automatic"} onClick={()=>{setMode("automatic");onGrahamManualChange?.(asset.ticker,null)}}>Automatic</button>
      <button type="button" className={mode==="manual"?"active":""} aria-pressed={mode==="manual"} onClick={()=>{
       if(mode!=="manual"){
@@ -186,7 +186,7 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
       }
       setMode("manual");
      }}>Manual</button>
-    </div>
+    </div>}
     <div className="nr-graham-io-rows">
      <label><span>Current Annual EPS</span><input type="number" step="any" value={mode==="manual"?manual.eps:valueString(source.eps)} disabled={mode!=="manual"} onChange={e=>setField("eps",e.target.value)} placeholder="N/D"/></label>
      <label><span>Current Dividend Yield</span><div className="nr-graham-input-unit"><input type="number" step="any" min="0" value={currentDividendYield===null?"":Number(currentDividendYield.toFixed(5))} disabled={mode!=="manual"} onChange={e=>{const rate=e.target.value===""?null:Number(e.target.value);setManual(prev=>({...prev,dividend:rate===null||!Number.isFinite(rate)||financials.price===null?"":String(financials.price*rate/100)}))}} placeholder="N/D"/><span>%</span></div></label>
@@ -194,7 +194,7 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
      <label><span>Expected Long-Term Growth</span><div className="nr-graham-input-unit"><input type="number" step="0.5" value={mode==="automatic"?grahamGrowthPolicy.rate:a.growth??""} disabled={mode!=="manual"} onChange={e=>setA(prev=>({...prev,growth:e.target.value===""?Number.NaN:Number(e.target.value)}))}/><span>%</span></div></label>
      <label><span>Corporate Aaa Bond Yield</span><div className="nr-graham-input-unit"><input type="number" step="0.1" value={mode==="automatic"?aaaYieldSnapshot.value:a.aaaYield??""} disabled={mode!=="manual"} onChange={e=>{setA(prev=>({...prev,aaaYield:e.target.value===""?null:Number(e.target.value)}));setAaaManual(true)}}/><span>%</span></div></label>
     </div>
-    <small>{mode==="automatic"?"Sector assumption "+grahamGrowthPolicy.rate+"% · FRED Aaa "+aaaYieldSnapshot.observationDate:"Manual inputs · Graham Composite updates automatically"}</small>
+    <small>{mode==="automatic"?"Sector assumption "+grahamGrowthPolicy.rate+"% · FRED Aaa "+aaaYieldSnapshot.observationDate:manualOnly?"Manual inputs · educational scenario":"Manual inputs · Graham Composite updates automatically"}</small>
    </section>
    <section className="nr-graham-io-panel nr-graham-io-output" aria-label="Graham outputs">
     <h3>OUTPUTS</h3>
@@ -204,7 +204,7 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
      <div className="nr-graham-io-result"><span>Dividend-Adjusted P/E/G Ratio</span><strong>{graham?.pegDividend===null||graham?.pegDividend===undefined?"N/D":graham.pegDividend.toFixed(2)+"×"}</strong></div>
     </div>
    </section>
-   <GrahamInterpretationPanel ticker={asset.ticker} price={financials.price} aaaYield={grahamYield} currency={currency} result={graham}/>
+   <GrahamInterpretationPanel manualOnly={manualOnly} ticker={asset.ticker} price={financials.price} aaaYield={grahamYield} currency={currency} result={graham}/>
   </div>}
   {showOtherValuationControls&&<>
   <section className="nr-control-card">
@@ -227,7 +227,8 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
     {noValue&&<div className="nr-empty" role="status">Model awaiting valid financial inputs and assumptions. No value is published until the required fields are available.</div>}
    </section>
   </>}
-  {active==="required-return"?<section className="nr-required-summary" aria-label="Required return valuation outputs">
+  {manualOnly&&active==="dividend"&&<section className="nr-control-card"><div className="nr-section-title"><h3>INPUTS</h3></div><div className="nr-field-grid"><label><span>Current Annual Dividend</span><input type="number" step="any" value={manual.dividend} onChange={e=>setField("dividend",e.target.value)}/></label>{assumptionsByTab.dividend.map(f=><label key={f.key}><span>{f.label}</span><input type="number" step={f.step} value={a[f.key]??""} onChange={e=>setA(prev=>({...prev,[f.key]:e.target.value===""?NaN:Number(e.target.value)}))}/></label>)}</div></section>}
+  {active==="required-return"?(manualOnly?null:<section className="nr-required-summary" aria-label="Required return valuation outputs">
     <div className="nr-section-title"><div><span className="nr-eyebrow">TEN-YEAR RETURN MODEL / OUTPUTS</span><h3>Projected exit & entry price</h3></div><span className="nr-status">SCENARIO · NOT A QUOTE</span></div>
     <div className="nr-required-metrics">
      <div className="nr-metric"><span>Sale price in year 10</span><strong>{money(required?.exitValue??null,currency)}</strong><small>Projected {requiredMetricName} × exit {requiredMultipleName}</small></div>
@@ -236,10 +237,10 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
      <div className="nr-metric"><span>Total terminal value</span><strong>{money(requiredTotal,currency)}</strong><small>Sale + future-value dividends</small></div>
      <div className="nr-metric nr-required-primary"><span>Primary output · Buy now below</span><strong>{money(required?.entry??null,currency)}</strong><small>Target return {requiredReturnText} / year</small></div>
     </div>
-   </section>:active==="dividend"?<DividendResearchPanel result={ddm} currentDividend={financials.dividend} currency={currency} growth={a.dividendGrowth} terminalGrowth={a.dividendTerminal} discount={a.dividendDiscount}/>:active==="lynch"?null:active==="graham"?<GrahamResearchPanel valuationMode={mode==="manual"?"manual":"automatic"} ticker={asset.ticker} price={financials.price} eps={financials.eps} dividendYield={currentDividendYield} growth={grahamGrowth??Number.NaN} aaaYield={grahamYield} currency={currency} result={graham} aaaObservationDate={aaaYieldSnapshot.observationDate} aaaSourceUrl={aaaYieldSnapshot.sourceUrl} aaaIsManual={aaaManual}/>:active==="dcf"?null:<div className="nr-metric-grid">
+   </section>):active==="dividend"?<DividendResearchPanel result={ddm} currentDividend={financials.dividend} currency={currency} growth={a.dividendGrowth} terminalGrowth={a.dividendTerminal} discount={a.dividendDiscount}/>:active==="lynch"?null:active==="graham"?(manualOnly?null:<GrahamResearchPanel valuationMode={mode==="manual"?"manual":"automatic"} ticker={asset.ticker} price={financials.price} eps={financials.eps} dividendYield={currentDividendYield} growth={grahamGrowth??Number.NaN} aaaYield={grahamYield} currency={currency} result={graham} aaaObservationDate={aaaYieldSnapshot.observationDate} aaaSourceUrl={aaaYieldSnapshot.sourceUrl} aaaIsManual={aaaManual}/>):active==="dcf"?null:<div className="nr-metric-grid">
    {[["DCF intrinsic",base?.value??null,"CASH FLOW"],["Graham anchor",graham?.adjusted??graham?.classic??null,graham?.adjusted!==null&&graham?.adjusted!==undefined?"BOND-ADJUSTED":"CLASSIC"],["Dividend DDM",ddm?.value??null,"INTRINSIC"],["Required-return entry",required?.entry??null,"ENTRY PRICE · NOT FAIR VALUE"]].map(([label,v,tag])=><div className="nr-metric" key={label as string}><span>{label as string}</span><strong>{money(v as number|null,currency)}</strong><small>{tag as string}</small></div>)}
   </div>}
-  {active==="required-return"&&<section className="nr-required-details" aria-label="Ten-year projection and interpretation">
+  {active==="required-return"&&!manualOnly&&<section className="nr-required-details" aria-label="Ten-year projection and interpretation">
    <div className="nr-control-card nr-required-schedule">
     <div className="nr-section-title"><div><span className="nr-eyebrow">FORECAST TRANSPARENCY</span><h3>10-Year {requiredMetricName} / Dividend Schedule</h3></div><span className="nr-status">YEAR BY YEAR</span></div>
     <p className="nr-source-note">Two growth stages project {requiredMetricName} and dividends independently. Each dividend is compounded to year 10 using the selected target return. These are model assumptions, not historical observations.</p>
@@ -295,7 +296,7 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
    </div>
   </section>}
 
-  <div className="nr-footnote"><strong>Research boundary.</strong> Snapshot financial inputs are not live quotes. Growth, discount, multiples and exit prices are user-editable scenarios, not verified forecasts. Required-return entry price is not averaged into intrinsic fair value. <NavLink to="/options/csp">Continue to Options Execution <ArrowRight size={13}/></NavLink></div>
+  {manualOnly?<div className="nr-footnote">Fictional starting inputs, editable by you. Outputs are standalone educational scenarios, not OptionsCrafted research or market quotes.</div>:<div className="nr-footnote"><strong>Research boundary.</strong> Snapshot financial inputs are not live quotes. Growth, discount, multiples and exit prices are user-editable scenarios, not verified forecasts. Required-return entry price is not averaged into intrinsic fair value. <NavLink to="/options/csp">Continue to Options Execution <ArrowRight size={13}/></NavLink></div>}
   </>}
  </div>;
 }
