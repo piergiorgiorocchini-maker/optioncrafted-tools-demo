@@ -5,7 +5,7 @@
   "company": "Apple Inc.",
   "source": "SEC EDGAR companyfacts",
   "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
-  "generatedAt": "2026-12-03T09:20:51.044Z",
+  "generatedAt": "2026-12-04T16:19:24.141Z",
   "units": "USD (raw, not millions)",
   "metrics": {
     "revenue": {
