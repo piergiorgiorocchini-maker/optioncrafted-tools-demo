@@ -1,7 +1,8 @@
 import {useSyncExternalStore} from "react";
 import bundled from "./assetsSnapshot.json";
-export type MarketSnapshot=typeof bundled;
-type RecordRow=MarketSnapshot["records"][number];
+export interface MarketRecord {ticker:string;name:string;currency:string;price:number|null;priceDate:string;marketCap:number|null;avgVolume:number|null;beta:number|null;pe:number|null;eps:number|null;high52:number|null;low52:number|null;drawdown52:number|null;dividendYield:number;dividendYieldBasis:string;sector:string;category:string;change1d:number|null;changeYtd:number|null;}
+export interface MarketSnapshot {source:string;sourceSheet:string;exportedAt:string;dataIsLive:boolean;records:MarketRecord[];}
+type RecordRow=MarketRecord;
 let current:MarketSnapshot=bundled;
 const listeners=new Set<()=>void>();
 const subscribe=(fn:()=>void)=>{listeners.add(fn);return ()=>{listeners.delete(fn);};};
