@@ -10,7 +10,7 @@
         "values": {
           "revenue": 41525000000,
           "netIncome": 7457000000,
-          "operatingIncome": 8917000000
+          "operatingIncome": 8331000000
         }
       },
       {
@@ -186,5 +186,5 @@
       }
     ]
   },
-  "updatedAt": "2026-11-06T15:55:04.657Z"
+  "updatedAt": "2026-12-04T16:58:18.827Z"
 }
