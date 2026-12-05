@@ -1002,3 +1002,5 @@
 .nr-required-mode{display:flex;flex-wrap:wrap;justify-content:center;gap:3px;margin:6px 6px 4px}.nr-required-mode button{font-size:11px;padding:4px 6px;min-width:0}.nr-required-io-inputs .nr-text-button{display:block;margin:4px auto;font-size:11px}
 
 .nr-ddm-io .nr-required-io-chart{align-self:start}.nr-ddm-io .nr-ddm-terminal{font-weight:750}.nr-ddm-io .nr-required-annual-table td:first-child{white-space:normal}
+
+.nr-sell-io .nr-required-io-inputs,.nr-sell-io .nr-required-io-chart{align-self:start}.nr-sell-io .nr-required-io-rows h4{margin:8px 0 2px;text-align:center;color:#173d60;font-size:12px}
