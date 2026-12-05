@@ -134,3 +134,7 @@ if(!grahamWorkspace.includes('if(manualOnly)return null;const result=')||!graham
 if(!mainSource.includes('asset={manualExample}')||!mainSource.includes('manualOnly/>'))throw new Error("Basic must use synthetic inputs with native manual-only calculators");
 const manualOptionsSource=read("platform-app/src/components/OptionsWorkspace.tsx");
 if(!manualOptionsSource.includes('!manualOnly&&<section className="nr-research-bridge">'))throw new Error("Manual options must not expose the research bridge");
+
+// Both sell worksheets must initialize valid illustrative premiums and strikes for every role.
+const sellWorksheet=read("platform-app/src/components/SellOptionWorksheet.tsx");
+for(const marker of ["useState(preload.strike)","useState(preload.premium)","useState(preload.dividend)","manualOnly||reference===null?round(initial):null","Simulated strike, premium & dividends"])if(!sellWorksheet.includes(marker))throw new Error("Missing role-independent sell worksheet preload: "+marker);
