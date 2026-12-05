@@ -66,7 +66,7 @@ const grahamBridge=read("platform-app/src/core/valuationTriangulation.ts");
 const grahamPanel=read("platform-app/src/components/GrahamResearchPanel.tsx");
 const grahamWorkspace=read("platform-app/src/components/ValuationWorkspace.tsx");
 if(!grahamBridge.includes("grahamComponents.reduce")||!grahamBridge.includes("aaaYieldSnapshot.value"))throw new Error("Published Graham Composite must average classic and Aaa adjusted values");
-if(!grahamWorkspace.includes('className="nr-graham-top-summary"')||!grahamWorkspace.includes('publishedValuation.grahamComponents.find'))throw new Error("Graham Composite must appear above input controls from the published shared valuation");
+if(!grahamWorkspace.includes('className="nr-graham-top-summary"')||!grahamWorkspace.includes('publishedValuation?.grahamComponents.find'))throw new Error("Graham Composite must appear above input controls from the published shared valuation");
 if(grahamPanel.includes("bridgeGraham")||grahamPanel.includes('className="nr-graham-primary"'))throw new Error("Do not duplicate the Graham Composite in secondary metrics");
 if(!grahamBridge.includes("grahamManual?:")||!grahamBridge.includes("grahamManual?")&& !grahamBridge.includes("manualGraham?"))throw new Error("Graham Manual mode must be available in valuation bridge");
 if(!grahamWorkspace.includes('mode==="automatic"?grahamGrowthPolicy.rate')||!grahamWorkspace.includes("onGrahamManualChange"))throw new Error("Graham Automatic must use sector policy and Manual must stay synchronized");
@@ -128,3 +128,9 @@ if(!lynchBridge.includes('id:"lynch"')||!footballSource.includes('id:"lynch"')||
 if(!lynchUi.includes("onScenarioChange(asset.ticker")||!mainSource.includes("lynchManual:lynchByTicker[ticker]")||!mainSource.includes("onLynchManualChange={updateLynchMode}"))throw new Error("Lynch editable inputs must update global fair value and Premium synthesis");
 checks+=13;
 console.log("OptionsCrafted integration checks passed: "+checks+" assertions (native valuation and options modules plus preserved standalone legacy engines).");
+
+// Basic must reuse the native calculators without publishing research valuations.
+if(!grahamWorkspace.includes('if(manualOnly)return null;const result=')||!grahamWorkspace.includes('active==="graham"&&!manualOnly')||!grahamWorkspace.includes('readOnly={!manualOnly}'))throw new Error("Manual-only valuation must isolate research and keep native editable inputs");
+if(!mainSource.includes('asset={manualExample}')||!mainSource.includes('manualOnly/>'))throw new Error("Basic must use synthetic inputs with native manual-only calculators");
+const manualOptionsSource=read("platform-app/src/components/OptionsWorkspace.tsx");
+if(!manualOptionsSource.includes('!manualOnly&&<section className="nr-research-bridge">'))throw new Error("Manual options must not expose the research bridge");
