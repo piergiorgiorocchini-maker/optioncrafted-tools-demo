@@ -130,7 +130,7 @@ checks+=13;
 console.log("OptionsCrafted integration checks passed: "+checks+" assertions (native valuation and options modules plus preserved standalone legacy engines).");
 
 // Basic must reuse the native calculators without publishing research valuations.
-if(!grahamWorkspace.includes('if(manualOnly)return null;const result=')||!grahamWorkspace.includes('active==="graham"&&!manualOnly')||!grahamWorkspace.includes('readOnly={!manualOnly}'))throw new Error("Manual-only valuation must isolate research and keep native editable inputs");
+if(!grahamWorkspace.includes('if(manualOnly)return null;const result=')||!grahamWorkspace.includes('active==="graham"&&!manualOnly')||!grahamWorkspace.includes('onChange={e=>setField(requiredBasis,e.target.value)}'))throw new Error("Manual-only valuation must isolate research and keep native editable inputs");
 if(!mainSource.includes('asset={manualExample}')||!mainSource.includes('manualOnly/>'))throw new Error("Basic must use synthetic inputs with native manual-only calculators");
 const manualOptionsSource=read("platform-app/src/components/OptionsWorkspace.tsx");
 if(!manualOptionsSource.includes('!manualOnly&&<section className="nr-research-bridge">'))throw new Error("Manual options must not expose the research bridge");

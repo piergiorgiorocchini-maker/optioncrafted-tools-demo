@@ -998,3 +998,5 @@
  .nr-workspace--required .nr-required-input-groups{gap:19px}
  .nr-workspace--required .nr-required-input-group label{grid-template-columns:minmax(0,1fr) 98px}
 }
+
+.nr-required-mode{display:flex;flex-wrap:wrap;justify-content:center;gap:3px;margin:6px 6px 4px}.nr-required-mode button{font-size:11px;padding:4px 6px;min-width:0}.nr-required-io-inputs .nr-text-button{display:block;margin:4px auto;font-size:11px}

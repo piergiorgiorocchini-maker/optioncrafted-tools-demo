@@ -48,7 +48,7 @@ const assumptionsByTab:Record<ValuationMethod,{key:keyof ModelInputs;label:strin
 };
 export function ValuationWorkspace({asset,tab="required-return",onUpdate,premiumDcf=false,manualOnly=false,grahamManualOverride=null,onGrahamManualChange,lynchManualOverride=null,onLynchManualChange}:{asset:RealAsset;tab?:string;onUpdate?:(ticker:string,bridge:ValuationBridge)=>void;premiumDcf?:boolean;manualOnly?:boolean;grahamManualOverride?:{eps:number|null;growth:number;aaaYield:number|null}|null;onGrahamManualChange?:(ticker:string,inputs:{eps:number|null;growth:number;aaaYield:number|null}|null)=>void;lynchManualOverride?:LynchScenario|null;onLynchManualChange?:(ticker:string,inputs:LynchScenario|null)=>void}){
  const active=(premiumDcf?"dcf":(tabs.find(x=>x.id===tab&&x.id!=="dcf"&&x.id!=="peers")?.id||"required-return")) as ValuationMethod;
- const [mode,setMode]=useState<ValuationMode>(manualOnly||grahamManualOverride&&tab==="graham"?"manual":"automatic");
+ const [mode,setMode]=useState<ValuationMode>(manualOnly||grahamManualOverride&&tab==="graham"?"manual":tab==="required-return"&&!premiumDcf?"hybrid":"automatic");
  const [manual,setManual]=useState<Record<Field,string>>(()=>manualOnly?{price:valueString(asset.price),eps:valueString(asset.eps),fcf:"",dividend:valueString(asset.price===null?null:Math.round(asset.price*asset.dividendYield*100)/100),beta:""}:{price:"",eps:grahamManualOverride?.eps===null||grahamManualOverride?.eps===undefined?"":String(grahamManualOverride.eps),fcf:"",dividend:"",beta:""});
  const [overrides,setOverrides]=useState<Partial<Record<Field,string>>>({});
  const [a,setA]=useState<ModelInputs>({...modelDefaults,aaaYield:manualOnly?5:grahamManualOverride?.aaaYield??aaaYieldSnapshot.value,growth:grahamManualOverride?.growth??modelDefaults.growth});
@@ -68,7 +68,7 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
  const financials:Financials={...source};
  for(const {key} of inputFields){
   if(mode==="manual")financials[key]=num(manual[key]);
-  if(mode==="hybrid"&&overrides[key]!==undefined)financials[key]=num(overrides[key]||"");
+  if((mode==="hybrid"||active==="required-return"&&mode!=="manual")&&overrides[key]!==undefined)financials[key]=num(overrides[key]||"");
  }
  const rate=rateMode==="capm"?(financials.beta===null?null:riskFree+financials.beta*erp):a.discount;
  const base=rate===null?null:dcfModel(financials.fcf,a.growth,rate,a.terminal,a.years);
@@ -84,7 +84,7 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
  const requiredDividend=requiredDividendOverride?.ticker===asset.ticker?num(requiredDividendOverride.value):financials.dividend;
  const required=requiredReturnModel(financials[requiredBasis],requiredDividend,a);
  const currency=financials.currency;
- const hybridScenario=mode==="hybrid"&&Object.keys(overrides).length>0?base?.value??null:null;
+ const hybridScenario=active==="dcf"&&mode==="hybrid"&&Object.keys(overrides).length>0?base?.value??null:null;
  const grahamManual=active==="graham"&&mode==="manual"?{eps:financials.eps,growth:a.growth,aaaYield:a.aaaYield}:grahamManualOverride??undefined;
  const publishedValuation=useMemo(()=>{if(manualOnly)return null;const result=buildValuationTriangulation(asset,{dcfScenarioValue:hybridScenario,dcfScenarioLabel:"Valuation Lab DCF scenario with user overrides",marginOfSafety:a.mos,grahamManual,lynchManual:lynchManualOverride??undefined});return hybridScenario!==null?{...result,source:"Google Sheets SEC_Raw + Valuation Lab DCF scenario + family-balanced model"}:result;},[manualOnly,asset,hybridScenario,a.mos,grahamManual?.eps,grahamManual?.growth,grahamManual?.aaaYield,lynchManualOverride?.eps,lynchManualOverride?.growth,lynchManualOverride?.dividendYield,lynchManualOverride?.price]);
  useEffect(()=>{if(publishedValuation&&!manualOnly)onUpdate?.(asset.ticker,publishedValuation);},[asset.ticker,publishedValuation,onUpdate,manualOnly]);
@@ -104,7 +104,7 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
  const noValue=active==="dcf"&&!base||active==="graham"&&!graham||active==="dividend"&&!ddm||active==="required-return"&&!required;
  const chooseRateTab=(next:DiscountTab)=>{setRateMode(next);try{localStorage.setItem("optionscrafted.valuation.dcf-rate-tab.v1",next)}catch{}};
  const isWaccTab=active==="dcf"&&rateMode==="wacc";
- const showOtherValuationControls=!manualOnly&&active!=="graham"&&active!=="lynch";
+ const showOtherValuationControls=!manualOnly&&active!=="graham"&&active!=="lynch"&&active!=="required-return";
  const sensitivityPanel=active==="dcf"?<section className="nr-panel nr-sensitivity"><div className="nr-section-title"><div><span className="nr-eyebrow">SENSITIVITY ANALYSIS</span></div></div>{base?<div className="nr-sensitivity-wrap"><table><thead><tr><th>FCF growth ↓ · Return →</th>{[-2,-1,0,1,2].map(d=><th key={d}>{(rate!+d).toFixed(1)}%</th>)}</tr></thead><tbody>{[-2,-1,0,1,2].map(gap=>{const growth=a.growth+gap;return <tr key={gap}><th>{growth.toFixed(1)}%</th>{[-2,-1,0,1,2].map(d=>{const r=rate!+d,result=dcfModel(financials.fcf,growth,r,a.terminal,a.years),isBase=gap===0&&d===0;return <td key={d} className={isBase?"is-base":""}>{result&&r>a.terminal?money(result.value,currency):"—"}</td>})}</tr>})}</tbody></table></div>:<p className="nr-chart-empty">Enter a positive FCF/share and valid discount assumptions to see the sensitivity table.</p>}</section>:null;
  return <div className={"nr-workspace"+(active==="required-return"||active==="dividend"?" nr-workspace--required":"")+(active==="graham"||active==="lynch"?" nr-workspace--graham":"")}>
   <header className="nr-hero"><div><span className="nr-eyebrow">{premiumDcf?"PREMIUM ANALYSIS / CASH FLOW":"OPTIONSCRAFTED / VALUATION INTELLIGENCE"}</span><h2>{premiumDcf?"DCF Engine":<>Valuation Lab <span>2.0</span></>}</h2><p>{premiumDcf?"Manual DCF, CAPM and WACC methods with explicit assumptions and sensitivity analysis.":"Standalone valuation calculators. Results depend on the data and assumptions entered for each method."}</p></div><div className="nr-hero-meta">{!manualOnly&&<SecurityLogo ticker={asset.ticker}/>}<strong>{manualOnly?"MANUAL EXAMPLE":asset.ticker}</strong></div></header>
@@ -131,13 +131,18 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
    </section>
    <section className="nr-required-io-panel nr-required-io-inputs" aria-label="Two-stage required return inputs">
     <h3>INPUTS</h3>
+    {!manualOnly&&<div className="nr-mode nr-required-mode" role="group" aria-label="Required Return data mode">
+     <button type="button" className={mode!=="manual"?"active":""} onClick={()=>{setMode("hybrid");setRequiredDividendOverride(null)}}>Hybrid · override</button>
+     <button type="button" className={mode==="manual"?"active":""} onClick={()=>{setManual(prev=>({...prev,eps:valueString(financials.eps),fcf:valueString(financials.fcf),dividend:valueString(requiredDividend)}));setRequiredDividendOverride(null);setMode("manual")}}>Full manual</button>
+    </div>}
+    {!manualOnly&&<div className="nr-mode nr-required-mode" role="group" aria-label="Projection basis"><button type="button" className={requiredBasis==="eps"?"active":""} onClick={()=>setRequiredBasis("eps")}>EPS / P/E</button><button type="button" className={requiredBasis==="fcf"?"active":""} onClick={()=>setRequiredBasis("fcf")}>FCF / P/FCF</button></div>}
     <div className="nr-required-io-rows nr-required-input-groups">
      <div className="nr-required-input-group">
-      <label><span>Current Annual {requiredBasis==="eps"?"EPS":"FCF / Share"}</span><input type="number" value={valueString(financials[requiredBasis])} readOnly={!manualOnly} onChange={e=>{if(manualOnly)setField(requiredBasis,e.target.value)}} aria-label={requiredBasis==="eps"?"Current Annual EPS":"Current Annual FCF per share"} title={manualOnly?"Enter your own value":"From selected financial snapshot; edit in valuation inputs below"}/></label>
+      <label><span>Current Annual {requiredBasis==="eps"?"EPS":"FCF / Share"}</span><input type="number" value={valueString(financials[requiredBasis])} onChange={e=>setField(requiredBasis,e.target.value)} aria-label={requiredBasis==="eps"?"Current Annual EPS":"Current Annual FCF per share"} title={manualOnly||mode==="manual"?"Enter your own value":"Starts from financial snapshot; edit to override"}/></label>
       {assumptionsByTab["required-return"].filter(f=>f.key==="growth"||f.key==="growth2").map(f=><label key={f.key}><span>{requiredBasis==="fcf"?f.label.replace("EPS growth","FCF growth"):f.label}</span><input type="number" step={f.step} value={a[f.key]??""} onChange={e=>setA(prev=>({...prev,[f.key]:e.target.value===""?Number.NaN:Number(e.target.value)}))}/></label>)}
      </div>
      <div className="nr-required-input-group">
-      <label className="nr-required-input-dividend"><span>Current Annual Dividend</span><input type="number" min="0" step="0.01" aria-label="Current Annual Dividend per share" value={requiredDividendOverride?.ticker===asset.ticker?requiredDividendOverride.value:valueString(financials.dividend)} onChange={e=>setRequiredDividendOverride({ticker:asset.ticker,value:e.target.value})} placeholder="N/D"/></label>
+      <label className="nr-required-input-dividend"><span>Current Annual Dividend</span><input type="number" min="0" step="0.01" aria-label="Current Annual Dividend per share" value={requiredDividendOverride?.ticker===asset.ticker?requiredDividendOverride.value:valueString(financials.dividend)} onChange={e=>{setRequiredDividendOverride(null);setField("dividend",e.target.value)}} placeholder="N/D"/></label>
       {assumptionsByTab["required-return"].filter(f=>f.key==="divGrowth"||f.key==="divGrowth2").map(f=><label key={f.key}><span>{f.label}</span><input type="number" step={f.step} value={a[f.key]??""} onChange={e=>setA(prev=>({...prev,[f.key]:e.target.value===""?Number.NaN:Number(e.target.value)}))}/></label>)}
      </div>
      <div className="nr-required-input-group">
@@ -145,6 +150,7 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
      </div>
     </div>
     <small>Projection basis: {requiredBasis==="eps"?"EPS / P/E":"FCF / P/FCF"} · 10 years{requiredDividendOverride?.ticker===asset.ticker?" · Annual dividend override":""}{requiredDividendOverride?.ticker===asset.ticker&&<button className="nr-required-dividend-reset" type="button" onClick={()=>setRequiredDividendOverride(null)}>Reset dividend</button>}</small>
+    {!manualOnly&&mode!=="manual"&&<button type="button" className="nr-text-button" onClick={()=>{setOverrides({});setRequiredDividendOverride(null)}}>Reset snapshot overrides</button>}
    </section>
    <section className="nr-required-io-panel nr-required-io-outputs" aria-label="Two-stage required return outputs">
     <h3>OUTPUTS</h3>
@@ -228,7 +234,7 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
    </section>
   </>}
   {manualOnly&&active==="dividend"&&<section className="nr-control-card"><div className="nr-section-title"><h3>INPUTS</h3></div><div className="nr-field-grid"><label><span>Current Annual Dividend</span><input type="number" step="any" value={manual.dividend} onChange={e=>setField("dividend",e.target.value)}/></label>{assumptionsByTab.dividend.map(f=><label key={f.key}><span>{f.label}</span><input type="number" step={f.step} value={a[f.key]??""} onChange={e=>setA(prev=>({...prev,[f.key]:e.target.value===""?NaN:Number(e.target.value)}))}/></label>)}</div></section>}
-  {active==="required-return"?(manualOnly?null:<section className="nr-required-summary" aria-label="Required return valuation outputs">
+  {active==="required-return"?(<section className="nr-required-summary" aria-label="Required return valuation outputs">
     <div className="nr-section-title"><div><span className="nr-eyebrow">TEN-YEAR RETURN MODEL / OUTPUTS</span><h3>Projected exit & entry price</h3></div><span className="nr-status">SCENARIO · NOT A QUOTE</span></div>
     <div className="nr-required-metrics">
      <div className="nr-metric"><span>Sale price in year 10</span><strong>{money(required?.exitValue??null,currency)}</strong><small>Projected {requiredMetricName} × exit {requiredMultipleName}</small></div>
@@ -240,32 +246,11 @@ export function ValuationWorkspace({asset,tab="required-return",onUpdate,premium
    </section>):active==="dividend"?<DividendResearchPanel result={ddm} currentDividend={financials.dividend} currency={currency} growth={a.dividendGrowth} terminalGrowth={a.dividendTerminal} discount={a.dividendDiscount}/>:active==="lynch"?null:active==="graham"?(manualOnly?null:<GrahamResearchPanel valuationMode={mode==="manual"?"manual":"automatic"} ticker={asset.ticker} price={financials.price} eps={financials.eps} dividendYield={currentDividendYield} growth={grahamGrowth??Number.NaN} aaaYield={grahamYield} currency={currency} result={graham} aaaObservationDate={aaaYieldSnapshot.observationDate} aaaSourceUrl={aaaYieldSnapshot.sourceUrl} aaaIsManual={aaaManual}/>):active==="dcf"?null:<div className="nr-metric-grid">
    {[["DCF intrinsic",base?.value??null,"CASH FLOW"],["Graham anchor",graham?.adjusted??graham?.classic??null,graham?.adjusted!==null&&graham?.adjusted!==undefined?"BOND-ADJUSTED":"CLASSIC"],["Dividend DDM",ddm?.value??null,"INTRINSIC"],["Required-return entry",required?.entry??null,"ENTRY PRICE · NOT FAIR VALUE"]].map(([label,v,tag])=><div className="nr-metric" key={label as string}><span>{label as string}</span><strong>{money(v as number|null,currency)}</strong><small>{tag as string}</small></div>)}
   </div>}
-  {active==="required-return"&&!manualOnly&&<section className="nr-required-details" aria-label="Ten-year projection and interpretation">
-   <div className="nr-control-card nr-required-schedule">
-    <div className="nr-section-title"><div><span className="nr-eyebrow">FORECAST TRANSPARENCY</span><h3>10-Year {requiredMetricName} / Dividend Schedule</h3></div><span className="nr-status">YEAR BY YEAR</span></div>
-    <p className="nr-source-note">Two growth stages project {requiredMetricName} and dividends independently. Each dividend is compounded to year 10 using the selected target return. These are model assumptions, not historical observations.</p>
-    {required?<div className="nr-schedule-scroll"><table className="nr-schedule-table"><thead><tr><th>Year</th><th>{requiredMetricName}</th><th>Dividend / share</th><th>Future value of dividend</th></tr></thead><tbody>{required.projection.map(row=><tr key={row.year}><td>{row.year}</td><td>{money(row.eps,currency)}</td><td>{requiredDividend===null?"N/D":money(row.dividend,currency)}</td><td>{requiredDividend===null?"N/D":money(row.futureDividend,currency)}</td></tr>)}</tbody></table></div>:<div className="nr-empty">Enter a positive {requiredMetricName} and valid model assumptions to see the complete ten-year schedule.</div>}
-   </div>
-   <div className="nr-required-visual-column">
-   <div className="nr-chart-card nr-required-chart">
-    <div className="nr-section-title"><div><span className="nr-eyebrow">EXPECTED FINANCIAL GROWTH</span><h3>Expected {requiredMetricName} & Dividend Growth</h3></div><span className="nr-status">10-YEAR SCENARIO</span></div>
-    <p className="nr-chart-description">Navy bars: projected {requiredMetricName}. Gold bars: annual dividends per share. All values are scenario projections.</p>
-    {required?<><ResponsiveContainer width="100%" height={278}>
-     <BarChart data={required.projection} margin={{top:14,right:8,left:0,bottom:0}} barGap={3} barCategoryGap="15%">
-      <CartesianGrid stroke="#e3eaf2" strokeDasharray="3 4" vertical={false}/>
-      <XAxis dataKey="year" tickFormatter={v=>"Y"+v} stroke="#8193a7" tickLine={false} axisLine={false} tick={{fontSize:10}} dy={6}/>
-      <YAxis stroke="#8193a7" tickLine={false} axisLine={false} width={64} tick={{fontSize:10}} tickFormatter={v=>money(Number(v),currency)}/>
-      <Tooltip contentStyle={{background:"#fff",border:"1px solid #d1ddea",borderRadius:9,color:"#16334e",boxShadow:"0 6px 18px #1939591a"}} itemStyle={{color:"#16334e"}} formatter={v=>money(Number(v),currency)} labelFormatter={v=>"Year "+v}/>
-      <Bar dataKey="eps" name={requiredMetricName} fill="#142744" radius={[3,3,0,0]} maxBarSize={32}/>
-      <Bar dataKey="dividend" name="Dividend / share" fill="#d2a126" radius={[3,3,0,0]} maxBarSize={32}/>
-     </BarChart>
-    </ResponsiveContainer><div className="nr-chart-legend"><span><i className="nr-legend-blue"/> {requiredMetricName}</span><span><i className="nr-legend-gold"/> Annual dividend</span></div></>:<div className="nr-chart-empty"><Database size={27}/><strong>Projection awaits financial inputs</strong><span>Enter a valid per-share starting value to display the chart.</span></div>}
-   </div>
+  {active==="required-return"&&<section aria-label="Required return model interpretation">
    <div className="nr-required-interpretation">
     <span className="nr-eyebrow">MODEL INTERPRETATION</span>
     {required&&lastRequiredYear?<p>Under these assumptions, year-10 {requiredMetricName} reaches <strong>{money(lastRequiredYear.eps,currency)}</strong>. Applying an exit {requiredMultipleName} of <strong>{a.exitPe.toFixed(1)}×</strong> gives a projected sale price of <strong>{money(required.exitValue,currency)}</strong>. {requiredDividend!==null?<>The final-year dividend is <strong>{money(lastRequiredYear.dividend,currency)}</strong> (a <strong>{requiredSaleYield?.toFixed(2)??"N/D"}%</strong> yield on the modeled exit price). Assuming reinvestment at the target return, dividends contribute <strong>{money(required.futureDividends,currency)}</strong> at year 10. </>:"Dividend/share is unavailable; the model assumes zero dividends. Supply a dividend input to include them. "}The combined terminal value is <strong>{money(requiredTotal,currency)}</strong>. To target <strong>{requiredReturnText} annually</strong> over ten years, the maximum buy-now price is <strong>{money(required.entry,currency)}</strong>.</p>:<p>Once financial inputs are valid, this section will explain the exit multiple, dividend contribution, total terminal value and discounted buy-now threshold.</p>}
     <small>This is a required-return purchase threshold, not an intrinsic fair value estimate. Growth, terminal multiple and reinvestment returns are assumptions.</small>
-   </div>
    </div>
   </section>}
   {active!=="required-return"&&active!=="dividend"&&active!=="graham"&&active!=="lynch"&&<section className="nr-model-output">
