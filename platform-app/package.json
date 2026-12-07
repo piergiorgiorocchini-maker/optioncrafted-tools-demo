@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "tsc -b && npm run verify:integration && vite build",
     "preview": "vite preview",
-    "verify:integration": "node scripts/verify-integration.mjs"
+    "verify:integration": "node scripts/verify-integration.mjs",
+    "build:basic": "tsc -b && vite build --config vite.basic.config.ts"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^4.7.0",

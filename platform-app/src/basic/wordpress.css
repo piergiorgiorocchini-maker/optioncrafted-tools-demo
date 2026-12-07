@@ -1,0 +1,8 @@
+.oc-basic-app{min-width:0;color:#17365b}
+.oc-basic-app .oc-basic-tool-nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin:20px 0}
+.oc-basic-app .oc-basic-tool-nav>div>div{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.oc-basic-app .oc-basic-tool-nav button{background:#fff;color:#17365b;border:1px solid #ccd8e5;border-radius:6px;padding:8px 11px;cursor:pointer}
+.oc-basic-app .oc-basic-tool-nav button[aria-pressed=true]{background:#17365b;border-color:#17365b;color:white}
+.oc-basic-app .basic-workspace{border:1px solid #dce5ef;border-radius:8px;padding:clamp(12px,3vw,24px);background:#fff;min-width:0}
+.oc-basic-app .basic-workspace .overline{font-size:.75em;font-weight:650;letter-spacing:.08em}
+@media(max-width:400px){.oc-basic-app .basic-input-grid{grid-template-columns:1fr}}

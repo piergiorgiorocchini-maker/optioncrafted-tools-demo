@@ -1,0 +1,13 @@
+# OptionsCrafted Basic pilot on WordPress
+
+A first-party WordPress account, not the role picker in the public GitHub Pages demo. The WordPress entry point is a separate build containing only the six manual calculators. It does not import the product shell, market data, Pro workspaces or FMP; the current GitHub Pages demo is **not** a protected members area and should not be linked from the funnel.
+
+## Stage before launch
+
+1. From `platform-app`, run `npm install --no-audit --no-fund` and `npm run build:basic`. Zip the `optionscrafted-basic` directory from this directory after the build so the zip contains the PHP and generated `assets/basic.js` and `assets/basic.css`. Do not commit generated assets.
+2. Install and activate the plugin on the existing WordPress **staging** site. Create a page with slug `basic` and put `[optionscrafted_basic]` in a Shortcode block. The staging site should be access restricted during testing.
+3. Exclude the Basic URL (including query variants), WordPress login and form posts from Hostinger/CDN full-page caching; authenticated and guest views must not be cached. Confirm HTTPS, a valid site Privacy Policy page, working transactional mail and host-level registration throttling. Configure mail with the site's existing provider, not a new marketing list.
+4. Sign up as a fresh test user from `/basic/?from=book` and `/basic/?from=newsletter`. Confirm the account-setup email arrives, set a password, log in with the email, run a calculator, sign out, and verify an anonymous browser no longer mounts the workspace. Check recovery and duplicate signup (same generic response, no second account). Inspect the account in WordPress: Subscriber, not Admin or Pro. Check phone width and verify no premium data or FMP requests are loaded. Confirm repeated attempts are throttled with the actual hosting/proxy configuration.
+5. Once staging is accepted, publish the same first-party URL on the live site. Use `https://optioncrafted.com/basic/?from=book` as the book's deployable link, and `https://optioncrafted.com/basic/?from=newsletter` as a CTA after newsletter signup. Do not edit the Amazon listing or live email funnel during staging.
+
+A book purchase is an acquisition channel, not a purchase-verification requirement; anyone can register for Basic. Newsletter consent stays separate: signup neither subscribes nor modifies mailing-list membership. No Pro subscriptions, premium files, promoted roles, or checkout are part of this phase. The calculators are educational client-side code; the plugin gates the member workspace, not the confidentiality of the static calculator JavaScript.
