@@ -1,6 +1,7 @@
 import {useState} from "react";
 import {createRoot} from "react-dom/client";
 import {BasicWorkspace} from "../components/BasicWorkspace";
+import {ARTICLE_CASE,articlePut,pilotRecalculation} from "./pilot";
 import "./wordpress.css";
 
 const groups = [
@@ -9,7 +10,7 @@ const groups = [
 ] as const;
 type Feature = (typeof groups)[number]["feature"];
 
-function BasicTools() {
+function BasicTools({pilot,onRecalculation}:{pilot:boolean;onRecalculation?:()=>void}) {
   const [selected,setSelected] = useState<{feature:Feature; tool:string}>({feature:"options",tool:"csp"});
   return <div className="oc-basic-app">
     <p>Start with a prefilled example or enter your own numbers. No live market data or paid subscription is required.</p>
@@ -20,10 +21,11 @@ function BasicTools() {
           aria-pressed={selected.tool===id} onClick={()=>setSelected({feature:group.feature,tool:id})}>{label}</button>)}</div>
       </div>)}
     </nav>
-    <BasicWorkspace key={selected.tool} feature={selected.feature} tab={selected.tool} />
+    <BasicWorkspace key={selected.tool} feature={selected.feature} tab={selected.tool} preset={pilot&&selected.tool==="csp"?articlePut:undefined} onRecalculation={onRecalculation} />
   </div>;
 }
 
-for (const element of document.querySelectorAll("[data-oc-basic-tools]")) {
-  createRoot(element).render(<BasicTools/>);
+for (const element of document.querySelectorAll<HTMLElement>("[data-oc-basic-tools]")) {
+  const pilot=element.dataset.ocCase===ARTICLE_CASE;
+  createRoot(element).render(<BasicTools pilot={pilot} onRecalculation={pilot?pilotRecalculation(element):undefined}/>);
 }
