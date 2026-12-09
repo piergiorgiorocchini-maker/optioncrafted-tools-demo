@@ -70,6 +70,7 @@ add_shortcode( SHORTCODE, function () {
     $case = article_case( request_value( $_GET, 'case' ) );
     $source = source( request_value( $_GET, 'from' ) );
     $entry = $case ? entry_url( $page_url, $source, $case ) : $page_url;
+    $newsletter = home_url( '/free-newsletter/' );
     if ( is_user_logged_in() ) {
         $instrument = $case && metrics_enabled() && 'activated' === get_user_meta( get_current_user_id(), PILOT_STATE, true );
         $data = $case ? ' data-oc-case="' . esc_attr( $case ) . '"' : '';
@@ -77,22 +78,22 @@ add_shortcode( SHORTCODE, function () {
             $data .= ' data-oc-metrics="' . esc_url( admin_url( 'admin-ajax.php' ) ) . '" data-oc-nonce="' . esc_attr( wp_create_nonce( PILOT_ACTION ) ) . '"';
         }
         return '<section aria-label="OptionsCrafted Basic"><h2>Your Basic tools</h2>'
-            . '<div data-oc-basic-tools' . $data . '></div><noscript>Enable JavaScript to use the calculators.</noscript>'
+            . '<div data-oc-basic-tools data-oc-newsletter="' . esc_url( $newsletter ) . '"' . $data . '></div><noscript>Enable JavaScript to use the calculators.</noscript>'
             . '<p><a href="' . esc_url( wp_logout_url( $page_url ) ) . '">Sign out</a></p></section>';
     }
 
     $status = request_value( $_GET, 'basic-status' );
     $notices = array(
-        'check-email' => 'If this address can be registered, check your inbox for the link to set your password. Already registered or didn’t get an email? Use Reset password below.',
+        'check-email' => 'Request received. If this is a new address, check your inbox for the link to set your password. Already registered? Sign in or use Reset password below.',
         'recovery-sent' => 'If an account exists for that address, check your inbox for the password reset link.',
         'invalid'     => 'Enter a valid email address and try again.',
         'retry'       => 'The form expired. Reload this page and try again.',
     );
     $intro = array(
-        'book'       => 'Put the book into practice with free manual calculators.',
-        'newsletter' => 'Put the newsletter into practice with free manual calculators.',
-        'article'    => 'Practice valuation and options strategies with free manual calculators.',
-        'direct'     => 'Practice valuation and options strategies with free manual calculators.',
+        'book'       => 'Put the book into practice with the Cash-Secured Put and Covered Call calculators.',
+        'newsletter' => 'Try the Cash-Secured Put and Covered Call calculators from the newsletter.',
+        'article'    => 'Practice Cash-Secured Puts and Covered Calls with two free manual calculators.',
+        'direct'     => 'Practice Cash-Secured Puts and Covered Calls with two free manual calculators.',
     );
     ob_start();
     ?>
@@ -149,7 +150,7 @@ add_action( 'admin_post_nopriv_' . SIGNUP, function () {
     $page_id = absint( request_value( $_POST, 'page_id' ) );
     $post = get_post( $page_id );
     if ( 'POST' !== request_value( $_SERVER, 'REQUEST_METHOD' ) || ! $page_id || ! $post
-        || 'publish' !== $post->post_status || ! has_shortcode( $post->post_content, SHORTCODE ) || ! assets_ready() ) {
+        || 'publish' !== $post->post_status || post_password_required( $post ) || ! has_shortcode( $post->post_content, SHORTCODE ) || ! assets_ready() ) {
         wp_die( 'Basic registration is not available.', '', array( 'response' => 400 ) );
     }
     $page = get_permalink( $post );
