@@ -1185,10 +1185,31 @@
         ],
         "count": 2
       }
+    },
+    "2026-12-09": {
+      "FMP": {
+        "attempts": [],
+        "count": 0
+      },
+      "ALPHA_VANTAGE": {
+        "attempts": [
+          {
+            "id": "AMD:income",
+            "at": "2026-12-09T23:26:21.240Z",
+            "status": "AVAILABLE"
+          },
+          {
+            "id": "AMD:balance",
+            "at": "2026-12-09T23:26:21.455Z",
+            "status": "PREMIUM_REQUIRED"
+          }
+        ],
+        "count": 2
+      }
     }
   },
   "cursor": {
     "FMP": 1,
-    "ALPHA_VANTAGE": 9
+    "ALPHA_VANTAGE": 10
   }
 }
