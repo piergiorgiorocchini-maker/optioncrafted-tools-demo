@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:32:03.574Z",
+  "generatedAt": "2026-12-12T01:29:31.238Z",
   "budgets": {
     "FMP": 0,
     "ALPHA_VANTAGE": 3
@@ -15,12 +15,12 @@
       "requestsToday": 2,
       "attempts": [
         {
-          "ticker": "GOOGL",
+          "ticker": "AMZN",
           "statement": "income",
           "status": "AVAILABLE"
         },
         {
-          "ticker": "GOOGL",
+          "ticker": "AMZN",
           "statement": "balance",
           "status": "PREMIUM_REQUIRED"
         }
