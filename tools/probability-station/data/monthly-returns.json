@@ -20688,11 +20688,11 @@
     },
     {
       "month": "February",
-      "avgReturn": 3.18,
+      "avgReturn": 0.89,
       "medianReturn": 1.03,
-      "positivePct": 72.7,
+      "positivePct": 63.6,
       "bestReturn": 27.42,
-      "worstReturn": -12.16
+      "worstReturn": -24.62
     },
     {
       "month": "March",
@@ -20720,7 +20720,7 @@
     },
     {
       "month": "June",
-      "avgReturn": -1.7,
+      "avgReturn": -1.12,
       "medianReturn": -0.94,
       "positivePct": 45.5,
       "bestReturn": 13.71,
@@ -20728,15 +20728,15 @@
     },
     {
       "month": "July",
-      "avgReturn": 1.72,
-      "medianReturn": 0.68,
-      "positivePct": 54.5,
+      "avgReturn": 0.36,
+      "medianReturn": 0,
+      "positivePct": 45.5,
       "bestReturn": 16.35,
       "worstReturn": -21.01
     },
     {
       "month": "August",
-      "avgReturn": -0.52,
+      "avgReturn": -0.95,
       "medianReturn": -0.67,
       "positivePct": 45.5,
       "bestReturn": 5.59,
@@ -20744,7 +20744,7 @@
     },
     {
       "month": "September",
-      "avgReturn": -3.89,
+      "avgReturn": -3.69,
       "medianReturn": -7.58,
       "positivePct": 27.3,
       "bestReturn": 12.99,
@@ -20752,17 +20752,17 @@
     },
     {
       "month": "October",
-      "avgReturn": -0.1,
+      "avgReturn": 0.9,
       "medianReturn": 0.46,
       "positivePct": 54.5,
       "bestReturn": 12.04,
-      "worstReturn": -19.01
+      "worstReturn": -8.96
     },
     {
       "month": "November",
-      "avgReturn": 3.64,
-      "medianReturn": 2.77,
-      "positivePct": 63.6,
+      "avgReturn": 2.1,
+      "medianReturn": 2.68,
+      "positivePct": 54.5,
       "bestReturn": 37.63,
       "worstReturn": -16.12
     },
