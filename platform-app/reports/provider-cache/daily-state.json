@@ -1248,10 +1248,31 @@
         ],
         "count": 2
       }
+    },
+    "2026-12-15": {
+      "FMP": {
+        "attempts": [],
+        "count": 0
+      },
+      "ALPHA_VANTAGE": {
+        "attempts": [
+          {
+            "id": "COST:income",
+            "at": "2026-12-15T05:02:29.177Z",
+            "status": "AVAILABLE"
+          },
+          {
+            "id": "COST:balance",
+            "at": "2026-12-15T05:02:29.528Z",
+            "status": "PREMIUM_REQUIRED"
+          }
+        ],
+        "count": 2
+      }
     }
   },
   "cursor": {
     "FMP": 1,
-    "ALPHA_VANTAGE": 12
+    "ALPHA_VANTAGE": 13
   }
 }
