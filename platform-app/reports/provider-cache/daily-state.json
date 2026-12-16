@@ -1286,14 +1286,19 @@
             "id": "PG:balance",
             "at": "2026-12-16T03:42:44.738Z",
             "status": "PREMIUM_REQUIRED"
+          },
+          {
+            "id": "CAT:income",
+            "at": "2026-12-16T18:55:37.640Z",
+            "status": "AVAILABLE"
           }
         ],
-        "count": 2
+        "count": 3
       }
     }
   },
   "cursor": {
     "FMP": 1,
-    "ALPHA_VANTAGE": 14
+    "ALPHA_VANTAGE": 15
   }
 }
