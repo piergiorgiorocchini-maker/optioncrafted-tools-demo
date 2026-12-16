@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T05:02:29.177Z",
+  "generatedAt": "2026-12-16T03:42:44.614Z",
   "budgets": {
     "FMP": 0,
     "ALPHA_VANTAGE": 3
@@ -15,12 +15,12 @@
       "requestsToday": 2,
       "attempts": [
         {
-          "ticker": "COST",
+          "ticker": "PG",
           "statement": "income",
           "status": "AVAILABLE"
         },
         {
-          "ticker": "COST",
+          "ticker": "PG",
           "statement": "balance",
           "status": "PREMIUM_REQUIRED"
         }
