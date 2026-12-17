@@ -1295,10 +1295,31 @@
         ],
         "count": 3
       }
+    },
+    "2026-12-17": {
+      "FMP": {
+        "attempts": [],
+        "count": 0
+      },
+      "ALPHA_VANTAGE": {
+        "attempts": [
+          {
+            "id": "DE:income",
+            "at": "2026-12-17T15:03:12.767Z",
+            "status": "AVAILABLE"
+          },
+          {
+            "id": "DE:balance",
+            "at": "2026-12-17T15:03:13.201Z",
+            "status": "PREMIUM_REQUIRED"
+          }
+        ],
+        "count": 2
+      }
     }
   },
   "cursor": {
     "FMP": 1,
-    "ALPHA_VANTAGE": 15
+    "ALPHA_VANTAGE": 16
   }
 }

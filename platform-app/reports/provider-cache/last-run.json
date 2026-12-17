@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:55:37.640Z",
+  "generatedAt": "2026-12-17T15:03:12.767Z",
   "budgets": {
     "FMP": 0,
     "ALPHA_VANTAGE": 3
@@ -11,13 +11,18 @@
       "requestsToday": 0
     },
     "ALPHA_VANTAGE": {
-      "status": "COMPLETED",
-      "requestsToday": 3,
+      "status": "PROVIDER_NOTICE",
+      "requestsToday": 2,
       "attempts": [
         {
-          "ticker": "CAT",
+          "ticker": "DE",
           "statement": "income",
           "status": "AVAILABLE"
+        },
+        {
+          "ticker": "DE",
+          "statement": "balance",
+          "status": "PREMIUM_REQUIRED"
         }
       ]
     }
