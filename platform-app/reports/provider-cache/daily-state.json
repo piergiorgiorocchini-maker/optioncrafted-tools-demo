@@ -1316,10 +1316,31 @@
         ],
         "count": 2
       }
+    },
+    "2026-12-18": {
+      "FMP": {
+        "attempts": [],
+        "count": 0
+      },
+      "ALPHA_VANTAGE": {
+        "attempts": [
+          {
+            "id": "CVX:income",
+            "at": "2026-12-18T14:59:28.181Z",
+            "status": "AVAILABLE"
+          },
+          {
+            "id": "CVX:balance",
+            "at": "2026-12-18T14:59:28.450Z",
+            "status": "PREMIUM_REQUIRED"
+          }
+        ],
+        "count": 2
+      }
     }
   },
   "cursor": {
     "FMP": 1,
-    "ALPHA_VANTAGE": 16
+    "ALPHA_VANTAGE": 17
   }
 }
