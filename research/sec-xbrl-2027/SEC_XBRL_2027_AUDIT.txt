@@ -1,0 +1,117 @@
+OPTIONCRAFTED — SEC XBRL 2027 RESEARCH PILOT
+Date: 2026-12-21. Status: TESTED, RESEARCH ONLY. No production changes.
+
+1. EXISTING IMPLEMENTATION
+The demo repository already has SEC CompanyFacts ingestion and annual filing XBRL
+enrichment (.github/scripts/backfill-sec-universe.mjs), a manually reviewed
+exception registry (docs/SEC_XBRL_EXCEPTION_REGISTRY.txt), and FDVE source
+semantics (platform-app/scripts/fdve-cluster-mapping.mjs). This pilot complements
+rather than replaces them. One difference worth reviewing: the FDVE mapper
+prefers nonoperating interest expense, while the universe backfill prefers
+InterestExpense and both omit InterestExpenseOperating from current aliases.
+These concepts are not interchangeable. Do not feed bank operating interest into
+industrial interest-coverage calculations.
+
+2. REAL FASB TAXONOMY DIFF
+Compared the official US-GAAP core schema ZIPs, 2026 and 2027, downloaded on
+2026-12-21. The 2027 package is published but still pending SEC acceptance.
+Core elements (includes abstract elements): 17,182 -> 17,160.
+Added: 200. Removed: 222. Newly deprecated by standard-label marker: 663.
+Common elements with any inspected property/label/documentation hash change:
+1,156; documentation hash changes: 304; period type changes: 2; balance changes: 0.
+DQC individual rule files: 90 -> 100. Added file identifiers:
+0124, 0142, 0179, 0181, 0190, 0199, 0208, 0217, 0246, 0252.
+These are additions to DQCRT, not ten newly invented DQC rules.
+68 unique concept names monitored (union of backfill and FDVE aliases plus
+three research-only candidates). 37 are present in both core US-GAAP schemas;
+none of those 37 changed the inspected fields. 31 absent in both: mixed
+framework aliases, legacy names or variants require separate review, not
+automatic removal. This is not a full presentation/calculation/linkbase,
+reference, SRT or IFRS comparison. Label/definition hashes distinguish textual
+changes, not necessarily accounting-semantic changes.
+
+3. REAL SEC NOTES PILOT
+October and November 2026 monthly Notes archives; five periodic filings:
+MSFT 10-Q 0001193125-26-436133; AAPL 10-K 0000320193-26-000026;
+JPM 10-Q 0001628280-26-069523; WMT 10-Q 0000104169-26-000174;
+XOM 10-Q 0002115436-26-000020 (new CIK; do not conflate predecessor).
+580 candidate rows: 475 standard, 105 issuer extensions; 347 dimensioned and
+233 unsegmented. Broad name matching is intentionally review-only; counts are
+not unique financial metrics and may include repeated periods, partial expenses,
+compensation, hedging, and false-positive concepts.
+CompanyFacts presence comparison against five live CIK responses downloaded
+2026-12-21: 189 approximate-period value matches; 258 no accession/value match;
+28 tags not exposed; 105 custom rows outside CompanyFacts by design.
+Narrow filter: unsegmented, duration-tagged rows ending in rounded filing period:
+83 candidates, 68 standard matched in CompanyFacts, 15 custom (JPM 10, XOM 4,
+MSFT 1). The 15 are NOT approved replacement facts. No standard missing core
+metric was demonstrated by this narrower sample. No new normalized coverage
+claim or provider subscription decision is warranted.
+
+Concrete findings, USD amounts as reported in the flattened archive; the exact
+filing period/scope and statement definition must still be independently checked:
+- MSFT September 2026 quarter: Depreciation 11.1B, AmortizationOfIntangibleAssets
+  1.0B and custom DepreciationAmortizationAndOther 11.744B (CF presentation).
+  Do not simply sum or equate these measures; "and other" is not clean D&A.
+  InterestExpenseNonoperating 0.870B, standard, matched in CompanyFacts.
+- AAPL fiscal 2026: D&A cash-flow concept 13.423B; notes show depreciation 8.7B
+  and intangible amortization 4.9B (sum 13.6B). Difference 177M. This may be
+  scope/definition-related; never override the reported total with that sum
+  without reconciling the exact original filing.
+- JPM: InterestExpenseOperating 74.958B in nine-month duration, matched in
+  CompanyFacts. Operating financial-sector interest is not an industrial
+  financing-cost substitute; retain sector rules.
+- WMT: DepreciationAmortizationAndAccretionNet 11.763B and InterestExpenseDebt
+  1.359B, nine-month period, matched; issuer-specific validation required.
+- XOM: D&A 22.263B and InterestExpense 0.705B, nine-month period, matched.
+There is evidence for an audit/reconciliation layer, not a bulk overwrite.
+
+4. DESIGN AND NEXT GATES
+Keep CompanyFacts as primary. Keep annual raw filing enrichment. Add Notes as a
+monthly/offline exception and diagnostic source before FMP/Alpha Vantage fallback.
+Preserve accession, CIK, taxonomy version, original numeric value, dimensional
+qualifiers, coregistrant, filing date, rounded dates/durations/offsets and source.
+Never equate an unsegmented fact with consolidated scope automatically.
+A tag-level presentation join is not fact-level proof. No guessed extensions,
+no missing-to-zero conversion, no double counting or exact-period claims from
+rounded dates. Never mark a review candidate VERIFIED_SOURCE.
+Next: validate exact original filings and current normalized financial snapshot,
+then propose issuer-scoped mappings and economic coverage tests (ticker + metric
++ fiscal period + applicability). Gate any production update on these tests.
+Reconcile bank and industrial interest policies in a separate reviewed change.
+Monitor DISE once adoption occurs; the detail is dimensional and the relevant
+tagging model dates to 2025, not a new 2027 tagging feature.
+
+5. REPRODUCE (Python 3 standard library only, no Google credentials)
+From this directory:
+  python -m unittest -v test_sec_xbrl_research.py
+  python sec_xbrl_research.py taxonomy us-gaap-2026.zip us-gaap-2027.zip --output taxonomy-delta.json
+  python sec_xbrl_research.py notes 2026_10_notes.zip 2026_11_notes.zip --companyfacts-dir companyfacts --output notes-review.json
+Use official archives; input files are not included. CompanyFacts directory
+contains <ten-digit-CIK>.json downloaded from data.sec.gov with the project's
+existing SEC_USER_AGENT contact. Do not commit raw archives, credential files or
+generated data exports. Outputs fail if destination exists. Audit only.
+Five automated tests passed; the official taxonomy ZIPs and both monthly SEC ZIPs
+were processed successfully. All candidate outputs remain REVIEW_ONLY.
+
+Sources:
+https://fasb.org/news-and-meetings/in-the-news/2027-fasb-taxonomies-now-available-426890
+https://xbrl.fasb.org/us-gaap/2026/us-gaap-2026.zip
+https://xbrl.fasb.org/us-gaap/2027/us-gaap-2027.zip
+https://www.sec.gov/data-research/sec-markets-data/financial-statement-notes-data-sets
+https://www.sec.gov/files/aqfsn_1.pdf
+https://www.sec.gov/files/dera/data/financial-statement-notes-data-sets/2026_10_notes.zip
+https://www.sec.gov/files/dera/data/financial-statement-notes-data-sets/2026_11_notes.zip
+https://www.sec.gov/search-filings/edgar-application-programming-interfaces
+https://xbrl.us/data-rule/dqc_0181/
+https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json
+https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json
+https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json
+https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json
+https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json
+
+SHA256 of downloaded inputs:
+us-gaap-2026.zip f4c8b8b5697ba7d825a8614b159611cd25a46640e98a9737cda1e4a672bd4c81
+us-gaap-2027.zip e7a2df53c0fe31e47f93cb780a4e05e2fa0e824f9dd0a4d11f923c4711d0aef8
+2026_10_notes.zip 44d1b48909babe6611fcf59ff5bd273281616acbf2b91567e9597a51f924cee1
+2026_11_notes.zip e02fcde7aecc51eb0b5f4c94ed4dda8af830293072c2825466618503d153b735
