@@ -1379,10 +1379,31 @@
         ],
         "count": 2
       }
+    },
+    "2026-12-23": {
+      "FMP": {
+        "attempts": [],
+        "count": 0
+      },
+      "ALPHA_VANTAGE": {
+        "attempts": [
+          {
+            "id": "UNH:income",
+            "at": "2026-12-23T15:46:36.027Z",
+            "status": "AVAILABLE"
+          },
+          {
+            "id": "UNH:balance",
+            "at": "2026-12-23T15:46:36.319Z",
+            "status": "PREMIUM_REQUIRED"
+          }
+        ],
+        "count": 2
+      }
     }
   },
   "cursor": {
     "FMP": 1,
-    "ALPHA_VANTAGE": 19
+    "ALPHA_VANTAGE": 0
   }
 }
