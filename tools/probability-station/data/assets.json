@@ -27,7 +27,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "AAPL",
@@ -41,7 +41,7 @@
     "ytdChange": 27.15,
     "dividendYield": 0.3124,
     "dividendYieldBasis": "FORWARD_CALCULATED",
-    "marketCap": 5023338855734,
+    "marketCap": 5023340000000,
     "averageVolume": 45149658,
     "beta": 1.07,
     "pe": 38.5,
@@ -57,7 +57,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ABNB",
@@ -71,7 +71,7 @@
     "ytdChange": 36.03,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 110170560512,
+    "marketCap": 110170500000,
     "averageVolume": 4786506,
     "beta": 1.22,
     "pe": 34.5,
@@ -87,7 +87,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ACN",
@@ -99,9 +99,9 @@
     "defaultIV": 22,
     "dailyChange": 0.82,
     "ytdChange": -15.86,
-    "dividendYield": 2.95,
+    "dividendYield": 2.92,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 151544760136,
+    "marketCap": 151544800000,
     "averageVolume": 5587190,
     "beta": 1.02,
     "pe": 16.03,
@@ -117,7 +117,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ADBE",
@@ -131,7 +131,7 @@
     "ytdChange": -40.2,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 81459540257,
+    "marketCap": 81459560000,
     "averageVolume": 5208293,
     "beta": 1.39,
     "pe": 11.45,
@@ -147,7 +147,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ADI",
@@ -159,9 +159,9 @@
     "defaultIV": 22,
     "dailyChange": -0.91,
     "ytdChange": 32.49,
-    "dividendYield": 1.23,
+    "dividendYield": 1.22,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 173435251651,
+    "marketCap": 173435300000,
     "averageVolume": 5292396,
     "beta": 1.29,
     "pe": 35.18,
@@ -177,7 +177,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ADP",
@@ -189,9 +189,9 @@
     "defaultIV": 22,
     "dailyChange": 1.63,
     "ytdChange": 23.47,
-    "dividendYield": 2.24,
+    "dividendYield": 2.2,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 125371604641,
+    "marketCap": 125371600000,
     "averageVolume": 2236020,
     "beta": 0.74,
     "pe": 28.15,
@@ -207,7 +207,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ADSK",
@@ -221,7 +221,7 @@
     "ytdChange": -26.13,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 45483359619,
+    "marketCap": 45483360000,
     "averageVolume": 1952316,
     "beta": 1.24,
     "pe": 24.85,
@@ -237,7 +237,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "AEP",
@@ -249,9 +249,9 @@
     "defaultIV": 22,
     "dailyChange": 1.01,
     "ytdChange": 9.9,
-    "dividendYield": 3.06,
+    "dividendYield": 3.01,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 69007819826,
+    "marketCap": 69007820000,
     "averageVolume": 3649840,
     "beta": 0.46,
     "pe": 20.69,
@@ -267,7 +267,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ALAB",
@@ -281,7 +281,7 @@
     "ytdChange": 24.46,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 36188613633,
+    "marketCap": 36188630000,
     "averageVolume": 4948084,
     "beta": null,
     "pe": 82.15,
@@ -297,7 +297,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ALNY",
@@ -311,7 +311,7 @@
     "ytdChange": -56.75,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 23037250000,
+    "marketCap": 23037260000,
     "averageVolume": 2962354,
     "beta": 0.45,
     "pe": 8.71,
@@ -327,7 +327,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "AMAT",
@@ -339,9 +339,9 @@
     "defaultIV": 22,
     "dailyChange": -1.52,
     "ytdChange": 15.77,
-    "dividendYield": 0.68,
+    "dividendYield": 0.69,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 234186194904,
+    "marketCap": 234186200000,
     "averageVolume": 8108977,
     "beta": 1.72,
     "pe": 23.56,
@@ -357,7 +357,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "AMD",
@@ -371,7 +371,7 @@
     "ytdChange": 124.65,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 789045865710,
+    "marketCap": 789046000000,
     "averageVolume": 34663652,
     "beta": 2.57,
     "pe": 104.56,
@@ -387,7 +387,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "AMGN",
@@ -399,9 +399,9 @@
     "defaultIV": 22,
     "dailyChange": 0.54,
     "ytdChange": 45.56,
-    "dividendYield": 2.16,
+    "dividendYield": 2.12,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 257711828736,
+    "marketCap": 257711900000,
     "averageVolume": 2869698,
     "beta": 0.42,
     "pe": 27.63,
@@ -417,7 +417,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "AMLP",
@@ -429,7 +429,7 @@
     "defaultIV": 22,
     "dailyChange": 0.94,
     "ytdChange": 9.15,
-    "dividendYield": 8.1,
+    "dividendYield": 8.01,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 9409645112,
     "averageVolume": 1466314,
@@ -447,7 +447,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "AMZN",
@@ -461,7 +461,7 @@
     "ytdChange": 18.8,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 2965068284902,
+    "marketCap": 2965071000000,
     "averageVolume": 43245710,
     "beta": 1.46,
     "pe": 22.16,
@@ -477,7 +477,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "APP",
@@ -491,7 +491,7 @@
     "ytdChange": -24.96,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 167532967277,
+    "marketCap": 167533000000,
     "averageVolume": 5134225,
     "beta": 2.22,
     "pe": 34.03,
@@ -507,7 +507,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ARM",
@@ -521,7 +521,7 @@
     "ytdChange": 69.05,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 197725292816,
+    "marketCap": 197725300000,
     "averageVolume": 5904306,
     "beta": 3.98,
     "pe": 211.76,
@@ -537,7 +537,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ASML",
@@ -551,7 +551,7 @@
     "ytdChange": 25.67,
     "dividendYield": 0.69,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 516259005178,
+    "marketCap": 526915800000,
     "averageVolume": 1766514,
     "beta": 1.84,
     "pe": 35.99,
@@ -567,7 +567,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ASST",
@@ -581,7 +581,7 @@
     "ytdChange": -17.68,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 1572760345,
+    "marketCap": 1572761000,
     "averageVolume": 10902096,
     "beta": 13.27,
     "pe": null,
@@ -597,7 +597,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "AVGO",
@@ -609,9 +609,9 @@
     "defaultIV": 22,
     "dailyChange": -0.32,
     "ytdChange": 15.11,
-    "dividendYield": 0.69,
+    "dividendYield": 0.67,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 1905839983859,
+    "marketCap": 1905841000000,
     "averageVolume": 34910897,
     "beta": 1.35,
     "pe": 42.79,
@@ -627,7 +627,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "AXON",
@@ -641,7 +641,7 @@
     "ytdChange": -22.43,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 34521770000,
+    "marketCap": 35873550000,
     "averageVolume": 1556600,
     "beta": 1.51,
     "pe": null,
@@ -657,7 +657,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "AXP",
@@ -669,9 +669,9 @@
     "defaultIV": 22,
     "dailyChange": 1.36,
     "ytdChange": -17.11,
-    "dividendYield": 1.22,
+    "dividendYield": 1.2,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 205631448109,
+    "marketCap": 205631500000,
     "averageVolume": 2920618,
     "beta": 1.07,
     "pe": 17.25,
@@ -687,7 +687,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "BA",
@@ -701,7 +701,7 @@
     "ytdChange": -25.29,
     "dividendYield": 5.0672,
     "dividendYieldBasis": "FORWARD_CALCULATED",
-    "marketCap": 128551223745,
+    "marketCap": 128551200000,
     "averageVolume": 7603761,
     "beta": 1.32,
     "pe": 17.26,
@@ -717,7 +717,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "BAC",
@@ -731,7 +731,7 @@
     "ytdChange": -13.73,
     "dividendYield": 2.6976,
     "dividendYieldBasis": "FORWARD_CALCULATED",
-    "marketCap": 327414874864,
+    "marketCap": 327414900000,
     "averageVolume": 41756654,
     "beta": 1.18,
     "pe": 11.41,
@@ -747,7 +747,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "BHP",
@@ -759,9 +759,9 @@
     "defaultIV": 22,
     "dailyChange": -0.09,
     "ytdChange": 26.29,
-    "dividendYield": 4.6,
+    "dividendYield": 4.51,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 150244377880,
+    "marketCap": 194271700000,
     "averageVolume": 3429225,
     "beta": 0.8,
     "pe": 19.73,
@@ -777,7 +777,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "BIL",
@@ -789,7 +789,7 @@
     "defaultIV": 22,
     "dailyChange": 0.04,
     "ytdChange": -0.07,
-    "dividendYield": 3.65,
+    "dividendYield": 3.64,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": null,
     "averageVolume": 13197360,
@@ -807,7 +807,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "BKNG",
@@ -821,7 +821,7 @@
     "ytdChange": -28.57,
     "dividendYield": 1.1,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 113786283600,
+    "marketCap": 113786300000,
     "averageVolume": 6537994,
     "beta": 1.12,
     "pe": 16.5,
@@ -837,7 +837,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "BKR",
@@ -849,9 +849,9 @@
     "defaultIV": 22,
     "dailyChange": 1.12,
     "ytdChange": 7.2,
-    "dividendYield": 1.93,
+    "dividendYield": 1.88,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 48482092066,
+    "marketCap": 48482090000,
     "averageVolume": 8303978,
     "beta": 1.1,
     "pe": 16.78,
@@ -867,7 +867,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "BTBT",
@@ -881,7 +881,7 @@
     "ytdChange": -70.37,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 205012976,
+    "marketCap": 203935600,
     "averageVolume": 24979948,
     "beta": 3.57,
     "pe": null,
@@ -897,7 +897,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "BTC",
@@ -927,7 +927,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "BTCS",
@@ -941,7 +941,7 @@
     "ytdChange": -78.41,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 30171566,
+    "marketCap": 30442170,
     "averageVolume": 505078,
     "beta": 3.44,
     "pe": null,
@@ -957,7 +957,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CAT",
@@ -969,9 +969,9 @@
     "defaultIV": 22,
     "dailyChange": 0.49,
     "ytdChange": 2.78,
-    "dividendYield": 1.09,
+    "dividendYield": 1.07,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 269422267604,
+    "marketCap": 269422300000,
     "averageVolume": 3362803,
     "beta": 1.66,
     "pe": 23.09,
@@ -987,7 +987,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CCCM",
@@ -1001,7 +1001,7 @@
     "ytdChange": -58.62,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 60136730,
+    "marketCap": 60027900,
     "averageVolume": 69753,
     "beta": 0.21,
     "pe": null,
@@ -1017,7 +1017,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CCEP",
@@ -1029,9 +1029,9 @@
     "defaultIV": 22,
     "dailyChange": 0.43,
     "ytdChange": 28.25,
-    "dividendYield": 2.07,
+    "dividendYield": 2.05,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 51000492234,
+    "marketCap": 51000490000,
     "averageVolume": 1755966,
     "beta": 0.52,
     "pe": 24.55,
@@ -1047,7 +1047,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CDNS",
@@ -1061,7 +1061,7 @@
     "ytdChange": -10.54,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 76721854640,
+    "marketCap": 76721860000,
     "averageVolume": 2296918,
     "beta": 1.11,
     "pe": 55.59,
@@ -1077,7 +1077,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CEG",
@@ -1091,7 +1091,7 @@
     "ytdChange": -20.56,
     "dividendYield": 0.61,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 98680655072,
+    "marketCap": 98680690000,
     "averageVolume": 3925322,
     "beta": 1.15,
     "pe": 22.5,
@@ -1107,7 +1107,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CI",
@@ -1119,9 +1119,9 @@
     "defaultIV": 22,
     "dailyChange": 0.74,
     "ytdChange": -3.82,
-    "dividendYield": 2.39,
+    "dividendYield": 2.36,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 69751744523,
+    "marketCap": 69751770000,
     "averageVolume": 2336011,
     "beta": 0.27,
     "pe": 11.72,
@@ -1137,7 +1137,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CMCSA",
@@ -1149,9 +1149,9 @@
     "defaultIV": 22,
     "dailyChange": 0.96,
     "ytdChange": -2.29,
-    "dividendYield": 4.9,
+    "dividendYield": 4.82,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 97155526327,
+    "marketCap": 97155530000,
     "averageVolume": 29972645,
     "beta": 0.67,
     "pe": 8.68,
@@ -1167,7 +1167,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "COIN",
@@ -1181,7 +1181,7 @@
     "ytdChange": -55.02,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 26931733371,
+    "marketCap": 26931730000,
     "averageVolume": 9941043,
     "beta": 3.41,
     "pe": null,
@@ -1197,7 +1197,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CONL",
@@ -1227,7 +1227,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "COST",
@@ -1241,7 +1241,7 @@
     "ytdChange": 21.97,
     "dividendYield": 0.559,
     "dividendYieldBasis": "FORWARD_CALCULATED",
-    "marketCap": 466765115494,
+    "marketCap": 466765100000,
     "averageVolume": 2499352,
     "beta": 0.82,
     "pe": 47.99,
@@ -1257,7 +1257,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CPA",
@@ -1269,9 +1269,9 @@
     "defaultIV": 22,
     "dailyChange": 0.4,
     "ytdChange": 32.9,
-    "dividendYield": 4.36,
+    "dividendYield": 4.27,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 6543265137,
+    "marketCap": 6543266000,
     "averageVolume": 344885,
     "beta": 1.06,
     "pe": 10.47,
@@ -1287,7 +1287,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CPRT",
@@ -1301,7 +1301,7 @@
     "ytdChange": -12.8,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 29779037803,
+    "marketCap": 29779040000,
     "averageVolume": 13435568,
     "beta": 0.97,
     "pe": 22.92,
@@ -1317,7 +1317,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CRCL",
@@ -1331,7 +1331,7 @@
     "ytdChange": -39.58,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 12291458981,
+    "marketCap": 12291460000,
     "averageVolume": 10467957,
     "beta": null,
     "pe": 26.73,
@@ -1347,7 +1347,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CRM",
@@ -1359,9 +1359,9 @@
     "defaultIV": 22,
     "dailyChange": 1.87,
     "ytdChange": -40.86,
-    "dividendYield": 1.14,
+    "dividendYield": 1.12,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 124709318542,
+    "marketCap": 124709300000,
     "averageVolume": 9422532,
     "beta": 1.27,
     "pe": 13.92,
@@ -1377,7 +1377,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CRWD",
@@ -1391,7 +1391,7 @@
     "ytdChange": 121.55,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 267583960536,
+    "marketCap": 267584100000,
     "averageVolume": 12224896,
     "beta": 1.17,
     "pe": 2269.58,
@@ -1407,7 +1407,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CRWV",
@@ -1421,7 +1421,7 @@
     "ytdChange": -20.33,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 32028731026,
+    "marketCap": 32028730000,
     "averageVolume": 64077561,
     "beta": null,
     "pe": null,
@@ -1437,7 +1437,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CSCO",
@@ -1449,9 +1449,9 @@
     "defaultIV": 22,
     "dailyChange": 1.63,
     "ytdChange": 72.96,
-    "dividendYield": 1.28,
+    "dividendYield": 1.25,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 525252196966,
+    "marketCap": 525252400000,
     "averageVolume": 28993923,
     "beta": 1.02,
     "pe": 35.47,
@@ -1467,7 +1467,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CSX",
@@ -1479,9 +1479,9 @@
     "defaultIV": 22,
     "dailyChange": 0.86,
     "ytdChange": 36.58,
-    "dividendYield": 1.16,
+    "dividendYield": 1.13,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 91266631885,
+    "marketCap": 91266650000,
     "averageVolume": 10536243,
     "beta": 1.1,
     "pe": 25.7,
@@ -1497,7 +1497,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CTAS",
@@ -1509,9 +1509,9 @@
     "defaultIV": 22,
     "dailyChange": 1.42,
     "ytdChange": 21.4,
-    "dividendYield": 0.86,
+    "dividendYield": 0.85,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 90691880557,
+    "marketCap": 90691900000,
     "averageVolume": 2173375,
     "beta": 0.84,
     "pe": 45.01,
@@ -1527,7 +1527,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "CVX",
@@ -1539,9 +1539,9 @@
     "defaultIV": 22,
     "dailyChange": 0.61,
     "ytdChange": 37.61,
-    "dividendYield": 3.42,
+    "dividendYield": 3.39,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 412207737932,
+    "marketCap": 412207900000,
     "averageVolume": 8339030,
     "beta": 0.5,
     "pe": 15.35,
@@ -1557,7 +1557,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "DASH",
@@ -1571,7 +1571,7 @@
     "ytdChange": -21.7,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 77316035445,
+    "marketCap": 77316040000,
     "averageVolume": 4579927,
     "beta": 1.97,
     "pe": 73.57,
@@ -1587,7 +1587,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "DDOG",
@@ -1601,7 +1601,7 @@
     "ytdChange": 44.74,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 71063995936,
+    "marketCap": 71064010000,
     "averageVolume": 5386906,
     "beta": 1.59,
     "pe": 257.56,
@@ -1617,7 +1617,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "DE",
@@ -1629,9 +1629,9 @@
     "defaultIV": 22,
     "dailyChange": 0.48,
     "ytdChange": 37.73,
-    "dividendYield": 1.03,
+    "dividendYield": 1.01,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 172888176463,
+    "marketCap": 172888200000,
     "averageVolume": 1244922,
     "beta": 0.89,
     "pe": 35.73,
@@ -1647,7 +1647,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "DFS",
@@ -1677,7 +1677,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "DURA",
@@ -1689,7 +1689,7 @@
     "defaultIV": 22,
     "dailyChange": 0.79,
     "ytdChange": 18.11,
-    "dividendYield": 3.16,
+    "dividendYield": 3.12,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": null,
     "averageVolume": 4124,
@@ -1707,7 +1707,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "DXCM",
@@ -1721,7 +1721,7 @@
     "ytdChange": 22.98,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 30440253482,
+    "marketCap": 30440250000,
     "averageVolume": 6029853,
     "beta": 1.42,
     "pe": 32.07,
@@ -1737,7 +1737,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "EA",
@@ -1767,7 +1767,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "EEM",
@@ -1779,7 +1779,7 @@
     "defaultIV": 22,
     "dailyChange": 0.3,
     "ytdChange": 4.39,
-    "dividendYield": 2,
+    "dividendYield": 1.98,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 36107797885,
     "averageVolume": 31022291,
@@ -1797,7 +1797,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "EFA",
@@ -1809,7 +1809,7 @@
     "defaultIV": 22,
     "dailyChange": 0.87,
     "ytdChange": 4.78,
-    "dividendYield": 2.26,
+    "dividendYield": 2.22,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 91161722488,
     "averageVolume": 16925697,
@@ -1827,7 +1827,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "EL",
@@ -1841,7 +1841,7 @@
     "ytdChange": -0.62,
     "dividendYield": 1.35,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 37707735024,
+    "marketCap": 37707730000,
     "averageVolume": 3367580,
     "beta": 1.2,
     "pe": 103.58,
@@ -1857,7 +1857,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ENVL",
@@ -1887,7 +1887,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "EPD",
@@ -1899,9 +1899,9 @@
     "defaultIV": 22,
     "dailyChange": 2.2,
     "ytdChange": 19.06,
-    "dividendYield": 5.95,
+    "dividendYield": 5.82,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 82317608901,
+    "marketCap": 82317610000,
     "averageVolume": 3234887,
     "beta": 0.48,
     "pe": 12.65,
@@ -1917,7 +1917,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ETH",
@@ -1929,7 +1929,7 @@
     "defaultIV": 22,
     "dailyChange": 3.23,
     "ytdChange": -46.54,
-    "dividendYield": 0.96,
+    "dividendYield": 0.93,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": null,
     "averageVolume": 4311658,
@@ -1947,7 +1947,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "EWZ",
@@ -1959,7 +1959,7 @@
     "defaultIV": 22,
     "dailyChange": 0.3,
     "ytdChange": -4.56,
-    "dividendYield": 5.27,
+    "dividendYield": 5.21,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 6511219934,
     "averageVolume": 32742063,
@@ -1977,7 +1977,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "EXC",
@@ -1989,9 +1989,9 @@
     "defaultIV": 22,
     "dailyChange": 0.82,
     "ytdChange": 1.06,
-    "dividendYield": 3.85,
+    "dividendYield": 3.81,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 45587168010,
+    "marketCap": 45587200000,
     "averageVolume": 7911279,
     "beta": 0.23,
     "pe": 17.15,
@@ -2007,7 +2007,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "FANG",
@@ -2019,9 +2019,9 @@
     "defaultIV": 22,
     "dailyChange": 1.61,
     "ytdChange": 16.38,
-    "dividendYield": 2.56,
+    "dividendYield": 2.53,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 50655144581,
+    "marketCap": 50655150000,
     "averageVolume": 2184577,
     "beta": 0.52,
     "pe": 23.82,
@@ -2037,7 +2037,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "FAST",
@@ -2049,9 +2049,9 @@
     "defaultIV": 22,
     "dailyChange": 0.71,
     "ytdChange": 30.65,
-    "dividendYield": 1.95,
+    "dividendYield": 1.91,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 60152991780,
+    "marketCap": 60153020000,
     "averageVolume": 6777102,
     "beta": 0.65,
     "pe": 42.53,
@@ -2067,7 +2067,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "FCX",
@@ -2079,9 +2079,9 @@
     "defaultIV": 22,
     "dailyChange": -0.68,
     "ytdChange": 0.77,
-    "dividendYield": 1.18,
+    "dividendYield": 1.17,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 73439973737,
+    "marketCap": 73440020000,
     "averageVolume": 15567512,
     "beta": 1.43,
     "pe": 21.58,
@@ -2097,7 +2097,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "FER",
@@ -2109,9 +2109,9 @@
     "defaultIV": 22,
     "dailyChange": 0.45,
     "ytdChange": -3.06,
-    "dividendYield": 2.73,
+    "dividendYield": 2.67,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 42372578967,
+    "marketCap": 42372570000,
     "averageVolume": 4058024,
     "beta": 0.88,
     "pe": null,
@@ -2127,7 +2127,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "FTNT",
@@ -2141,7 +2141,7 @@
     "ytdChange": 154.55,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 148514238523,
+    "marketCap": 148514200000,
     "averageVolume": 6087822,
     "beta": 1.01,
     "pe": 65.81,
@@ -2157,7 +2157,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "FXI",
@@ -2169,7 +2169,7 @@
     "defaultIV": 22,
     "dailyChange": 0.79,
     "ytdChange": -17.03,
-    "dividendYield": 2.7,
+    "dividendYield": 2.65,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 3393036048,
     "averageVolume": 22634461,
@@ -2187,7 +2187,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "GBTC",
@@ -2217,7 +2217,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "GDX",
@@ -2229,7 +2229,7 @@
     "defaultIV": 22,
     "dailyChange": 0.7,
     "ytdChange": -9.39,
-    "dividendYield": 1.06,
+    "dividendYield": 1.04,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": null,
     "averageVolume": 25523533,
@@ -2247,7 +2247,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "GDXY",
@@ -2257,9 +2257,9 @@
     "currency": "USD",
     "defaultSpot": 8.14,
     "defaultIV": 22,
-    "dailyChange": 1.38,
+    "dailyChange": 1.06,
     "ytdChange": -49.19,
-    "dividendYield": 80.97,
+    "dividendYield": 80.82,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": null,
     "averageVolume": 747367,
@@ -2277,7 +2277,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "GE",
@@ -2289,7 +2289,7 @@
     "defaultIV": 22,
     "dailyChange": 1.18,
     "ytdChange": 16.91,
-    "dividendYield": 0.51,
+    "dividendYield": 0.49,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 372130357074,
     "averageVolume": 4416471,
@@ -2307,7 +2307,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "GEHC",
@@ -2321,7 +2321,7 @@
     "ytdChange": -2.91,
     "dividendYield": 0.18,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 36003731772,
+    "marketCap": 36003730000,
     "averageVolume": 3233895,
     "beta": 0.68,
     "pe": 16.83,
@@ -2337,7 +2337,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "GILD",
@@ -2349,9 +2349,9 @@
     "defaultIV": 22,
     "dailyChange": 0.84,
     "ytdChange": 33.07,
-    "dividendYield": 2.03,
+    "dividendYield": 2.01,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 202584407811,
+    "marketCap": 202584500000,
     "averageVolume": 7410632,
     "beta": 0.35,
     "pe": null,
@@ -2367,7 +2367,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "GLD",
@@ -2397,7 +2397,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "GLDM",
@@ -2427,7 +2427,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "GME",
@@ -2441,7 +2441,7 @@
     "ytdChange": 10.66,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 11218544353,
+    "marketCap": 11218550000,
     "averageVolume": 8884570,
     "beta": 1.63,
     "pe": 15.48,
@@ -2457,7 +2457,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "GOLD",
@@ -2469,9 +2469,9 @@
     "defaultIV": 22,
     "dailyChange": 1.54,
     "ytdChange": 13.07,
-    "dividendYield": 4.8,
+    "dividendYield": 4.68,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 1122557975,
+    "marketCap": 1122558000,
     "averageVolume": 656168,
     "beta": 0.57,
     "pe": 12.78,
@@ -2487,7 +2487,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "GOOG",
@@ -2501,7 +2501,7 @@
     "ytdChange": -7.84,
     "dividendYield": 0.3,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 3578900376045,
+    "marketCap": 3580338000000,
     "averageVolume": 23950449,
     "beta": 1.18,
     "pe": 15.1,
@@ -2517,7 +2517,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "GOOGL",
@@ -2531,7 +2531,7 @@
     "ytdChange": -6.42,
     "dividendYield": 0.3,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 3578900376045,
+    "marketCap": 3580338000000,
     "averageVolume": 36181937,
     "beta": 1.19,
     "pe": 15.29,
@@ -2547,7 +2547,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "GUNR",
@@ -2559,7 +2559,7 @@
     "defaultIV": 22,
     "dailyChange": 0.55,
     "ytdChange": 7.44,
-    "dividendYield": 2.55,
+    "dividendYield": 2.52,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": null,
     "averageVolume": 444132,
@@ -2577,7 +2577,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "HD",
@@ -2589,9 +2589,9 @@
     "defaultIV": 22,
     "dailyChange": 0.31,
     "ytdChange": -3.4,
-    "dividendYield": 2.82,
+    "dividendYield": 2.8,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 331686065189,
+    "marketCap": 331686100000,
     "averageVolume": 4768725,
     "beta": 0.91,
     "pe": 23.1,
@@ -2607,7 +2607,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "HDB",
@@ -2619,9 +2619,9 @@
     "defaultIV": 22,
     "dailyChange": -0.23,
     "ytdChange": -22.93,
-    "dividendYield": 3.11,
+    "dividendYield": 3.12,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 143704365301,
+    "marketCap": 142948400000,
     "averageVolume": 9100948,
     "beta": 0.56,
     "pe": 19.05,
@@ -2637,7 +2637,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "HON",
@@ -2649,9 +2649,9 @@
     "defaultIV": 22,
     "dailyChange": 1.15,
     "ytdChange": 14.66,
-    "dividendYield": 1.7,
+    "dividendYield": 1.66,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 74414219724,
+    "marketCap": 74414230000,
     "averageVolume": 2705232,
     "beta": 0.82,
     "pe": 10.6,
@@ -2667,7 +2667,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "HONA",
@@ -2681,7 +2681,7 @@
     "ytdChange": null,
     "dividendYield": 0.23,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 55163533200,
+    "marketCap": 55163540000,
     "averageVolume": 3406411,
     "beta": null,
     "pe": 27.21,
@@ -2697,7 +2697,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "HOOD",
@@ -2711,7 +2711,7 @@
     "ytdChange": -32.24,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 69013645018,
+    "marketCap": 69013650000,
     "averageVolume": 19294007,
     "beta": 2.57,
     "pe": 35.33,
@@ -2727,7 +2727,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "IAU",
@@ -2757,7 +2757,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "IBB",
@@ -2787,7 +2787,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "IBIT",
@@ -2817,7 +2817,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ICE",
@@ -2831,7 +2831,7 @@
     "ytdChange": 12.3,
     "dividendYield": 1.15,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 101645150332,
+    "marketCap": 101645200000,
     "averageVolume": 3428650,
     "beta": 0.8,
     "pe": 24.82,
@@ -2847,7 +2847,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "IDXX",
@@ -2861,7 +2861,7 @@
     "ytdChange": 8.22,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 57682566229,
+    "marketCap": 57682570000,
     "averageVolume": 513447,
     "beta": 1.42,
     "pe": 49.35,
@@ -2877,7 +2877,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "IEMG",
@@ -2907,7 +2907,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "INDA",
@@ -2937,7 +2937,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "INDEXNASDAQ:.IXIC",
@@ -2967,7 +2967,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "INTC",
@@ -2981,7 +2981,7 @@
     "ytdChange": 54.66,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 303327048377,
+    "marketCap": 303327100000,
     "averageVolume": 106208025,
     "beta": 2.43,
     "pe": null,
@@ -2997,7 +2997,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "INTU",
@@ -3009,9 +3009,9 @@
     "defaultIV": 22,
     "dailyChange": 1.94,
     "ytdChange": -57.07,
-    "dividendYield": 1.79,
+    "dividendYield": 1.75,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 74933304577,
+    "marketCap": 74933320000,
     "averageVolume": 3909756,
     "beta": 0.98,
     "pe": 16.24,
@@ -3027,7 +3027,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ISRG",
@@ -3041,7 +3041,7 @@
     "ytdChange": -22.61,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 151927044240,
+    "marketCap": 151927000000,
     "averageVolume": 2250856,
     "beta": 1.43,
     "pe": 53.02,
@@ -3057,7 +3057,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ITUB",
@@ -3069,9 +3069,9 @@
     "defaultIV": 22,
     "dailyChange": 0.29,
     "ytdChange": -2.65,
-    "dividendYield": 7.63,
+    "dividendYield": 7.5,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 81915619534,
+    "marketCap": 81563090000,
     "averageVolume": 25196145,
     "beta": 0.55,
     "pe": 9.32,
@@ -3087,7 +3087,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ITW",
@@ -3099,9 +3099,9 @@
     "defaultIV": 22,
     "dailyChange": 0.83,
     "ytdChange": 14.13,
-    "dividendYield": 2.38,
+    "dividendYield": 2.33,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 79891457836,
+    "marketCap": 79891460000,
     "averageVolume": 1180892,
     "beta": 0.91,
     "pe": 25.06,
@@ -3117,7 +3117,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "IWM",
@@ -3129,7 +3129,7 @@
     "defaultIV": 22,
     "dailyChange": 0.49,
     "ytdChange": 8.9,
-    "dividendYield": 1.11,
+    "dividendYield": 1.1,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 75300865057,
     "averageVolume": 25655739,
@@ -3147,7 +3147,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "IXC",
@@ -3159,7 +3159,7 @@
     "defaultIV": 22,
     "dailyChange": 0.77,
     "ytdChange": 33.53,
-    "dividendYield": 3.13,
+    "dividendYield": 3.11,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 1620910548,
     "averageVolume": 675214,
@@ -3177,7 +3177,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "IYR",
@@ -3189,7 +3189,7 @@
     "defaultIV": 22,
     "dailyChange": 1.14,
     "ytdChange": 10.68,
-    "dividendYield": 2.53,
+    "dividendYield": 2.48,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 5081687910,
     "averageVolume": 4505417,
@@ -3207,7 +3207,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "JD",
@@ -3219,9 +3219,9 @@
     "defaultIV": 22,
     "dailyChange": 1.34,
     "ytdChange": -4.81,
-    "dividendYield": 3.72,
+    "dividendYield": 3.66,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 39002441364,
+    "marketCap": 38546690000,
     "averageVolume": 9021716,
     "beta": 0.29,
     "pe": 16.19,
@@ -3237,7 +3237,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "JNJ",
@@ -3249,9 +3249,9 @@
     "defaultIV": 22,
     "dailyChange": 0.63,
     "ytdChange": 24.55,
-    "dividendYield": 2.09,
+    "dividendYield": 2.06,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 620508249108,
+    "marketCap": 620508300000,
     "averageVolume": 8207693,
     "beta": 0.21,
     "pe": 39.12,
@@ -3267,7 +3267,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "JPM",
@@ -3279,9 +3279,9 @@
     "defaultIV": 22,
     "dailyChange": 0.85,
     "ytdChange": -3.33,
-    "dividendYield": 2,
+    "dividendYield": 1.97,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 827222203500,
+    "marketCap": 827222400000,
     "averageVolume": 8185795,
     "beta": 1.03,
     "pe": 13.07,
@@ -3297,7 +3297,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "KDP",
@@ -3309,9 +3309,9 @@
     "defaultIV": 22,
     "dailyChange": 0.75,
     "ytdChange": 19.28,
-    "dividendYield": 2.8,
+    "dividendYield": 2.75,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 47696583522,
+    "marketCap": 47696620000,
     "averageVolume": 18795996,
     "beta": 0.35,
     "pe": 30.54,
@@ -3327,7 +3327,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "KHC",
@@ -3339,9 +3339,9 @@
     "defaultIV": 22,
     "dailyChange": 2.8,
     "ytdChange": 1.32,
-    "dividendYield": 6.77,
+    "dividendYield": 6.51,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 29086653598,
+    "marketCap": 29086680000,
     "averageVolume": 16537266,
     "beta": 0.1,
     "pe": null,
@@ -3357,7 +3357,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "KLAC",
@@ -3369,9 +3369,9 @@
     "defaultIV": 22,
     "dailyChange": -1.4,
     "ytdChange": 14.06,
-    "dividendYield": 0.64,
+    "dividendYield": 0.63,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 180590541152,
+    "marketCap": 180590600000,
     "averageVolume": 12217368,
     "beta": 1.55,
     "pe": 34.68,
@@ -3387,7 +3387,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "KO",
@@ -3399,9 +3399,9 @@
     "defaultIV": 22,
     "dailyChange": 0.52,
     "ytdChange": 34.56,
-    "dividendYield": 2.27,
+    "dividendYield": 2.25,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 404679825757,
+    "marketCap": 404679900000,
     "averageVolume": 19722733,
     "beta": 0.26,
     "pe": 27.73,
@@ -3417,7 +3417,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "KWEB",
@@ -3429,7 +3429,7 @@
     "defaultIV": 22,
     "dailyChange": 0.67,
     "ytdChange": -33.72,
-    "dividendYield": 9.44,
+    "dividendYield": 0.05,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": null,
     "averageVolume": 23570960,
@@ -3447,7 +3447,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "LIN",
@@ -3459,9 +3459,9 @@
     "defaultIV": 22,
     "dailyChange": 0.7,
     "ytdChange": 19.2,
-    "dividendYield": 1.27,
+    "dividendYield": 1.26,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 233329341350,
+    "marketCap": 233329300000,
     "averageVolume": 2173861,
     "beta": 0.66,
     "pe": 33.75,
@@ -3477,7 +3477,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "LITE",
@@ -3491,7 +3491,7 @@
     "ytdChange": 71.55,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 57475232212,
+    "marketCap": 57475230000,
     "averageVolume": 4227590,
     "beta": 1.75,
     "pe": null,
@@ -3507,7 +3507,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "LOW",
@@ -3519,9 +3519,9 @@
     "defaultIV": 22,
     "dailyChange": 0.58,
     "ytdChange": -9.02,
-    "dividendYield": 2.26,
+    "dividendYield": 2.23,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 123093905835,
+    "marketCap": 123093900000,
     "averageVolume": 3174474,
     "beta": 0.76,
     "pe": 18.39,
@@ -3537,7 +3537,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "LRCX",
@@ -3551,7 +3551,7 @@
     "ytdChange": 4.6,
     "dividendYield": 0.66,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 223663892312,
+    "marketCap": 223664100000,
     "averageVolume": 12987910,
     "beta": 2.01,
     "pe": 26.64,
@@ -3567,7 +3567,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "LULU",
@@ -3581,7 +3581,7 @@
     "ytdChange": -53.72,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 10871562064,
+    "marketCap": 10871570000,
     "averageVolume": 3766084,
     "beta": 0.84,
     "pe": 8.47,
@@ -3597,7 +3597,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "MAR",
@@ -3611,7 +3611,7 @@
     "ytdChange": 30.04,
     "dividendYield": 0.71,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 103890112978,
+    "marketCap": 103890100000,
     "averageVolume": 1609775,
     "beta": 1.11,
     "pe": 40.28,
@@ -3627,7 +3627,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "MARA",
@@ -3641,7 +3641,7 @@
     "ytdChange": -45.43,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 1898291396,
+    "marketCap": 1898291000,
     "averageVolume": 37723115,
     "beta": 5.23,
     "pe": null,
@@ -3657,7 +3657,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "MCHP",
@@ -3669,9 +3669,9 @@
     "defaultIV": 22,
     "dailyChange": 0.68,
     "ytdChange": 5.62,
-    "dividendYield": 2.75,
+    "dividendYield": 2.7,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 36623510830,
+    "marketCap": 36626250000,
     "averageVolume": 16609447,
     "beta": 1.91,
     "pe": 50.91,
@@ -3687,7 +3687,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "MDLZ",
@@ -3699,9 +3699,9 @@
     "defaultIV": 22,
     "dailyChange": 0.98,
     "ytdChange": 18.69,
-    "dividendYield": 3.22,
+    "dividendYield": 3.16,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 80874389047,
+    "marketCap": 80874410000,
     "averageVolume": 9401257,
     "beta": 0.33,
     "pe": 20.12,
@@ -3717,7 +3717,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "MELI",
@@ -3731,7 +3731,7 @@
     "ytdChange": -24.05,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 77555967115,
+    "marketCap": 77555970000,
     "averageVolume": 560561,
     "beta": 1.39,
     "pe": 41.03,
@@ -3747,7 +3747,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "META",
@@ -3759,9 +3759,9 @@
     "defaultIV": 22,
     "dailyChange": 0.91,
     "ytdChange": 11.63,
-    "dividendYield": 0.29,
+    "dividendYield": 0.28,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 1913131541390,
+    "marketCap": 1913132000000,
     "averageVolume": 14786478,
     "beta": 1.26,
     "pe": 25.12,
@@ -3777,7 +3777,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "MMM",
@@ -3789,9 +3789,9 @@
     "defaultIV": 22,
     "dailyChange": 0.81,
     "ytdChange": 16.8,
-    "dividendYield": 1.69,
+    "dividendYield": 1.67,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 96623252043,
+    "marketCap": 96623270000,
     "averageVolume": 3202528,
     "beta": 0.96,
     "pe": 27.87,
@@ -3807,7 +3807,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "MNST",
@@ -3821,7 +3821,7 @@
     "ytdChange": 16.12,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 87148390616,
+    "marketCap": 87148430000,
     "averageVolume": 11429910,
     "beta": 0.55,
     "pe": 40.53,
@@ -3837,7 +3837,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "MO",
@@ -3849,9 +3849,9 @@
     "defaultIV": 22,
     "dailyChange": 0.77,
     "ytdChange": 34.27,
-    "dividendYield": 5.62,
+    "dividendYield": 5.54,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 128783289494,
+    "marketCap": 128783300000,
     "averageVolume": 7836292,
     "beta": 0.44,
     "pe": 15.98,
@@ -3867,7 +3867,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "MPWR",
@@ -3881,7 +3881,7 @@
     "ytdChange": 58.36,
     "dividendYield": 0.53,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 69995248312,
+    "marketCap": 69995250000,
     "averageVolume": 891117,
     "beta": 1.68,
     "pe": 78.72,
@@ -3897,7 +3897,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "MRK",
@@ -3909,9 +3909,9 @@
     "defaultIV": 22,
     "dailyChange": 0.71,
     "ytdChange": 31.92,
-    "dividendYield": 2.52,
+    "dividendYield": 2.47,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 342323922204,
+    "marketCap": 342324000000,
     "averageVolume": 11302825,
     "beta": 0.13,
     "pe": 141.67,
@@ -3927,7 +3927,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "MRNA",
@@ -3941,7 +3941,7 @@
     "ytdChange": 750.66,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 101503174134,
+    "marketCap": 101503200000,
     "averageVolume": 9841024,
     "beta": 1.12,
     "pe": null,
@@ -3957,7 +3957,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "MRVL",
@@ -3971,7 +3971,7 @@
     "ytdChange": 89,
     "dividendYield": 0.15,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 140936978001,
+    "marketCap": 140937000000,
     "averageVolume": 27415224,
     "beta": 2.4,
     "pe": 101.64,
@@ -3987,7 +3987,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "MSFT",
@@ -3999,9 +3999,9 @@
     "defaultIV": 22,
     "dailyChange": 1.4,
     "ytdChange": -3.51,
-    "dividendYield": 0.81,
+    "dividendYield": 0.8,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 3465284942480,
+    "marketCap": 3465285000000,
     "averageVolume": 28193158,
     "beta": 1.06,
     "pe": 24.37,
@@ -4017,7 +4017,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "MSTR",
@@ -4031,7 +4031,7 @@
     "ytdChange": -56.63,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 2557884055,
+    "marketCap": 28486680000,
     "averageVolume": 33340908,
     "beta": 3.7,
     "pe": null,
@@ -4047,7 +4047,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "MSTY",
@@ -4059,7 +4059,7 @@
     "defaultIV": 22,
     "dailyChange": 5.56,
     "ytdChange": -79.09,
-    "dividendYield": 245.94,
+    "dividendYield": 230.35,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": null,
     "averageVolume": 2725695,
@@ -4077,7 +4077,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "MU",
@@ -4091,7 +4091,7 @@
     "ytdChange": 166.35,
     "dividendYield": 0.07,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 859512627210,
+    "marketCap": 859512700000,
     "averageVolume": 38605002,
     "beta": 2.45,
     "pe": 6.86,
@@ -4107,7 +4107,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "NBIS",
@@ -4121,7 +4121,7 @@
     "ytdChange": 13.69,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 27875520871,
+    "marketCap": 27875520000,
     "averageVolume": 29405020,
     "beta": null,
     "pe": null,
@@ -4137,7 +4137,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "NFLX",
@@ -4151,7 +4151,7 @@
     "ytdChange": -30.04,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 269333841712,
+    "marketCap": 269333900000,
     "averageVolume": 40758392,
     "beta": 1.59,
     "pe": 18.95,
@@ -4167,7 +4167,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "NKE",
@@ -4177,11 +4177,11 @@
     "currency": "USD",
     "defaultSpot": 33.29,
     "defaultIV": 22,
-    "dailyChange": 0.92,
+    "dailyChange": 0.85,
     "ytdChange": -47.75,
-    "dividendYield": 5.03,
+    "dividendYield": 4.93,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 49445904679,
+    "marketCap": 49445930000,
     "averageVolume": 26906780,
     "beta": 1.02,
     "pe": 17.37,
@@ -4197,7 +4197,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "NTR",
@@ -4207,11 +4207,11 @@
     "currency": "USD",
     "defaultSpot": 67.03,
     "defaultIV": 22,
-    "dailyChange": 0.4,
+    "dailyChange": 0.39,
     "ytdChange": 8.6,
-    "dividendYield": 3.28,
+    "dividendYield": 3.27,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 45635070250,
+    "marketCap": 45552490000,
     "averageVolume": 1556939,
     "beta": 0.66,
     "pe": null,
@@ -4227,7 +4227,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "NVDA",
@@ -4241,7 +4241,7 @@
     "ytdChange": -23.95,
     "dividendYield": 0.7051,
     "dividendYieldBasis": "FORWARD_CALCULATED",
-    "marketCap": 3403920043945,
+    "marketCap": 3403920000000,
     "averageVolume": 339498876,
     "beta": 2.32,
     "pe": 15.24,
@@ -4257,7 +4257,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "NXPI",
@@ -4269,9 +4269,9 @@
     "defaultIV": 22,
     "dailyChange": -0.82,
     "ytdChange": 23.25,
-    "dividendYield": 1.53,
+    "dividendYield": 1.52,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 67429189038,
+    "marketCap": 67429220000,
     "averageVolume": 4937598,
     "beta": 1.83,
     "pe": 21.03,
@@ -4287,7 +4287,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "O",
@@ -4299,9 +4299,9 @@
     "defaultIV": 22,
     "dailyChange": 1.4,
     "ytdChange": 6.32,
-    "dividendYield": 5.52,
+    "dividendYield": 5.43,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 56993256493,
+    "marketCap": 56993250000,
     "averageVolume": 6282235,
     "beta": 0.63,
     "pe": 41.33,
@@ -4317,7 +4317,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ODFL",
@@ -4329,9 +4329,9 @@
     "defaultIV": 22,
     "dailyChange": 0.1,
     "ytdChange": 9.82,
-    "dividendYield": 0.68,
+    "dividendYield": 0.67,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 35480052931,
+    "marketCap": 35480070000,
     "averageVolume": 2492401,
     "beta": 1.13,
     "pe": 30.95,
@@ -4347,7 +4347,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ORCL",
@@ -4359,9 +4359,9 @@
     "defaultIV": 22,
     "dailyChange": 1.88,
     "ytdChange": -38.41,
-    "dividendYield": 1.69,
+    "dividendYield": 1.67,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 376859220754,
+    "marketCap": 376859200000,
     "averageVolume": 35195519,
     "beta": 1.82,
     "pe": 20.5,
@@ -4377,7 +4377,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ORLY",
@@ -4391,7 +4391,7 @@
     "ytdChange": -1.69,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 71919705460,
+    "marketCap": 71919710000,
     "averageVolume": 6357595,
     "beta": 0.53,
     "pe": 27.5,
@@ -4407,7 +4407,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "OXY",
@@ -4421,7 +4421,7 @@
     "ytdChange": 27.77,
     "dividendYield": 2.06,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 52534473707,
+    "marketCap": 52534470000,
     "averageVolume": 9704700,
     "beta": 0.19,
     "pe": 7.08,
@@ -4437,7 +4437,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "PAAS",
@@ -4447,11 +4447,11 @@
     "currency": "USD",
     "defaultSpot": 33.92,
     "defaultIV": 22,
-    "dailyChange": 0.1,
+    "dailyChange": 0.09,
     "ytdChange": -34.53,
-    "dividendYield": 2.19,
+    "dividendYield": 2.15,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 13977410253,
+    "marketCap": 13953570000,
     "averageVolume": 5681001,
     "beta": 0.78,
     "pe": 9.08,
@@ -4467,7 +4467,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "PANW",
@@ -4481,7 +4481,7 @@
     "ytdChange": 171.96,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 411279960021,
+    "marketCap": 411279900000,
     "averageVolume": 8753037,
     "beta": 1.44,
     "pe": 816.92,
@@ -4497,7 +4497,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "PAYX",
@@ -4509,9 +4509,9 @@
     "defaultIV": 22,
     "dailyChange": 1.91,
     "ytdChange": 0.66,
-    "dividendYield": 4.25,
+    "dividendYield": 4.12,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 40206452636,
+    "marketCap": 40206460000,
     "averageVolume": 2673764,
     "beta": 0.79,
     "pe": 22.31,
@@ -4527,7 +4527,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "PCAR",
@@ -4539,9 +4539,9 @@
     "defaultIV": 22,
     "dailyChange": 1.18,
     "ytdChange": -1.81,
-    "dividendYield": 3.02,
+    "dividendYield": 2.96,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 56615114266,
+    "marketCap": 56615120000,
     "averageVolume": 3738799,
     "beta": 0.9,
     "pe": 20.54,
@@ -4557,7 +4557,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "PDD",
@@ -4571,7 +4571,7 @@
     "ytdChange": -20.51,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 128290677570,
+    "marketCap": 128290700000,
     "averageVolume": 8502604,
     "beta": -0.11,
     "pe": 9.66,
@@ -4587,7 +4587,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "PEP",
@@ -4601,7 +4601,7 @@
     "ytdChange": -1.11,
     "dividendYield": 4.1711,
     "dividendYieldBasis": "FORWARD_CALCULATED",
-    "marketCap": 193413678218,
+    "marketCap": 193413800000,
     "averageVolume": 9587199,
     "beta": 0.29,
     "pe": 17.84,
@@ -4617,7 +4617,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "PFE",
@@ -4629,9 +4629,9 @@
     "defaultIV": 22,
     "dailyChange": 1.04,
     "ytdChange": 7.27,
-    "dividendYield": 6.55,
+    "dividendYield": 6.44,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 152243041701,
+    "marketCap": 152243100000,
     "averageVolume": 37070116,
     "beta": 0.35,
     "pe": 38.2,
@@ -4647,7 +4647,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "PG",
@@ -4659,9 +4659,9 @@
     "defaultIV": 22,
     "dailyChange": 0.77,
     "ytdChange": 23.15,
-    "dividendYield": 2.48,
+    "dividendYield": 2.45,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 409065534401,
+    "marketCap": 409065600000,
     "averageVolume": 9332766,
     "beta": 0.34,
     "pe": 26.6,
@@ -4677,7 +4677,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "PHYS",
@@ -4707,7 +4707,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "PLD",
@@ -4719,9 +4719,9 @@
     "defaultIV": 22,
     "dailyChange": 1.02,
     "ytdChange": 4.21,
-    "dividendYield": 3.3,
+    "dividendYield": 3.22,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 126463853025,
+    "marketCap": 126463800000,
     "averageVolume": 4013744,
     "beta": 1.26,
     "pe": 29.36,
@@ -4737,7 +4737,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "PLTR",
@@ -4751,7 +4751,7 @@
     "ytdChange": 17.11,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 501560904343,
+    "marketCap": 501561000000,
     "averageVolume": 20010503,
     "beta": 1.64,
     "pe": 145.9,
@@ -4767,7 +4767,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "PM",
@@ -4779,9 +4779,9 @@
     "defaultIV": 22,
     "dailyChange": 1.15,
     "ytdChange": 14.94,
-    "dividendYield": 3.29,
+    "dividendYield": 3.33,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 287369214739,
+    "marketCap": 287369300000,
     "averageVolume": 6182231,
     "beta": 0.37,
     "pe": 26.92,
@@ -4797,7 +4797,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "PPLT",
@@ -4827,7 +4827,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "PYPL",
@@ -4839,9 +4839,9 @@
     "defaultIV": 22,
     "dailyChange": 1.33,
     "ytdChange": -2.07,
-    "dividendYield": 1.01,
+    "dividendYield": 0.98,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 47488727773,
+    "marketCap": 47488730000,
     "averageVolume": 9496057,
     "beta": 1.27,
     "pe": 10.88,
@@ -4857,7 +4857,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "QCOM",
@@ -4869,9 +4869,9 @@
     "defaultIV": 22,
     "dailyChange": 0.41,
     "ytdChange": -3.62,
-    "dividendYield": 2.26,
+    "dividendYield": 2.21,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 176400200653,
+    "marketCap": 176400200000,
     "averageVolume": 11921778,
     "beta": 1.72,
     "pe": 12.98,
@@ -4887,7 +4887,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "QQQ",
@@ -4899,7 +4899,7 @@
     "defaultIV": 22,
     "dailyChange": 0.53,
     "ytdChange": 10.83,
-    "dividendYield": 0.52,
+    "dividendYield": 0.51,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 265902004404,
     "averageVolume": 52201130,
@@ -4917,7 +4917,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "RBLX",
@@ -4931,7 +4931,7 @@
     "ytdChange": -4.22,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 55546509649,
+    "marketCap": 55546510000,
     "averageVolume": 11074101,
     "beta": 1.4,
     "pe": null,
@@ -4947,7 +4947,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "REGN",
@@ -4961,7 +4961,7 @@
     "ytdChange": 35.97,
     "dividendYield": 0.36,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 108569501588,
+    "marketCap": 108569600000,
     "averageVolume": 875247,
     "beta": 0.08,
     "pe": 23.18,
@@ -4977,7 +4977,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "RIO",
@@ -4989,9 +4989,9 @@
     "defaultIV": 22,
     "dailyChange": 0.03,
     "ytdChange": -2.17,
-    "dividendYield": 6,
+    "dividendYield": 5.94,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 133182878477,
+    "marketCap": 133623900000,
     "averageVolume": 2621896,
     "beta": 0.66,
     "pe": 10.61,
@@ -5007,7 +5007,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "RIOT",
@@ -5021,7 +5021,7 @@
     "ytdChange": 39.15,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 6614491842,
+    "marketCap": 6614493000,
     "averageVolume": 19004581,
     "beta": 3.76,
     "pe": null,
@@ -5037,7 +5037,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "RKLB",
@@ -5051,7 +5051,7 @@
     "ytdChange": -19.09,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 38064579937,
+    "marketCap": 38067890000,
     "averageVolume": 16900924,
     "beta": 3.15,
     "pe": null,
@@ -5067,7 +5067,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ROP",
@@ -5079,9 +5079,9 @@
     "defaultIV": 22,
     "dailyChange": 1.23,
     "ytdChange": 1.57,
-    "dividendYield": 0.8,
+    "dividendYield": 0.81,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 44777337058,
+    "marketCap": 44777340000,
     "averageVolume": 780233,
     "beta": 0.65,
     "pe": 17.85,
@@ -5097,7 +5097,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "ROST",
@@ -5109,9 +5109,9 @@
     "defaultIV": 22,
     "dailyChange": -1.23,
     "ytdChange": 7.55,
-    "dividendYield": 0.91,
+    "dividendYield": 0.92,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 61617420079,
+    "marketCap": 61617430000,
     "averageVolume": 3025868,
     "beta": 0.85,
     "pe": 22.54,
@@ -5127,7 +5127,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "RSP",
@@ -5139,7 +5139,7 @@
     "defaultIV": 22,
     "dailyChange": 0.83,
     "ytdChange": 13.72,
-    "dividendYield": 1.5,
+    "dividendYield": 1.48,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 391232678,
     "averageVolume": 9955979,
@@ -5157,7 +5157,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "SBET",
@@ -5171,7 +5171,7 @@
     "ytdChange": -48.21,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 1005204508,
+    "marketCap": 1006313000,
     "averageVolume": 7906008,
     "beta": 11.24,
     "pe": null,
@@ -5187,7 +5187,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "SBUX",
@@ -5199,9 +5199,9 @@
     "defaultIV": 22,
     "dailyChange": 1.2,
     "ytdChange": 26.66,
-    "dividendYield": 2.38,
+    "dividendYield": 2.33,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 121602963515,
+    "marketCap": 121603100000,
     "averageVolume": 7824245,
     "beta": 0.99,
     "pe": 48.27,
@@ -5217,7 +5217,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "SHOP",
@@ -5231,7 +5231,7 @@
     "ytdChange": 11.82,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 231561101847,
+    "marketCap": 332081800000,
     "averageVolume": 13883245,
     "beta": 2.68,
     "pe": 109.76,
@@ -5247,7 +5247,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "SHY",
@@ -5277,7 +5277,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "SIVR",
@@ -5307,7 +5307,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "SLV",
@@ -5337,7 +5337,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "SLYV",
@@ -5349,7 +5349,7 @@
     "defaultIV": 22,
     "dailyChange": 0.61,
     "ytdChange": 8.72,
-    "dividendYield": 2.18,
+    "dividendYield": 2.16,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 3624891756,
     "averageVolume": 276382,
@@ -5367,7 +5367,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "SMLR",
@@ -5397,7 +5397,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "SNDK",
@@ -5411,7 +5411,7 @@
     "ytdChange": 194.78,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 102440497567,
+    "marketCap": 102446400000,
     "averageVolume": 112754879,
     "beta": null,
     "pe": 5.62,
@@ -5427,7 +5427,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "SNPS",
@@ -5441,7 +5441,7 @@
     "ytdChange": -9.37,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 81011610341,
+    "marketCap": 81011630000,
     "averageVolume": 2063471,
     "beta": 1.2,
     "pe": 103.55,
@@ -5457,7 +5457,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "SPCX",
@@ -5471,7 +5471,7 @@
     "ytdChange": null,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 2107101376107,
+    "marketCap": 2107102000000,
     "averageVolume": 110742031,
     "beta": null,
     "pe": null,
@@ -5487,7 +5487,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "SPY",
@@ -5499,7 +5499,7 @@
     "defaultIV": 22,
     "dailyChange": 0.79,
     "ytdChange": 8.55,
-    "dividendYield": 1.09,
+    "dividendYield": 1.07,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 668132246578,
     "averageVolume": 59283350,
@@ -5517,7 +5517,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "STRC",
@@ -5529,9 +5529,9 @@
     "defaultIV": 22,
     "dailyChange": 0.43,
     "ytdChange": -0.04,
-    "dividendYield": 11.57,
+    "dividendYield": 11.68,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 2557884055,
+    "marketCap": 28486680000,
     "averageVolume": 2579584,
     "beta": null,
     "pe": null,
@@ -5547,7 +5547,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "STX",
@@ -5559,9 +5559,9 @@
     "defaultIV": 22,
     "dailyChange": -0.84,
     "ytdChange": 118.25,
-    "dividendYield": 0.51,
+    "dividendYield": 0.5,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 137973114658,
+    "marketCap": 137973100000,
     "averageVolume": 4193709,
     "beta": 2.21,
     "pe": 31.57,
@@ -5577,7 +5577,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "STZ",
@@ -5587,11 +5587,11 @@
     "currency": "USD",
     "defaultSpot": 133.89,
     "defaultIV": 22,
-    "dailyChange": -0.52,
+    "dailyChange": -0.55,
     "ytdChange": -2.95,
     "dividendYield": 3.0772,
     "dividendYieldBasis": "FORWARD_CALCULATED",
-    "marketCap": 22657428034,
+    "marketCap": 22657430000,
     "averageVolume": 1942858,
     "beta": 0.39,
     "pe": 12.01,
@@ -5607,7 +5607,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "SU",
@@ -5619,9 +5619,9 @@
     "defaultIV": 22,
     "dailyChange": 0.3,
     "ytdChange": 52.84,
-    "dividendYield": 2.6,
+    "dividendYield": 2.61,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 77999496510,
+    "marketCap": 111696500000,
     "averageVolume": 3854525,
     "beta": 0.24,
     "pe": 10.33,
@@ -5637,7 +5637,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "SYM",
@@ -5651,7 +5651,7 @@
     "ytdChange": -42.74,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 20636314653,
+    "marketCap": 20636320000,
     "averageVolume": 2923108,
     "beta": 2.03,
     "pe": 162.67,
@@ -5667,7 +5667,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "TER",
@@ -5679,9 +5679,9 @@
     "defaultIV": 22,
     "dailyChange": -2.67,
     "ytdChange": 13.84,
-    "dividendYield": 0.23,
+    "dividendYield": 0.24,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 34402078597,
+    "marketCap": 34402090000,
     "averageVolume": 3387932,
     "beta": 1.78,
     "pe": 25.29,
@@ -5697,7 +5697,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "TIP",
@@ -5709,7 +5709,7 @@
     "defaultIV": 22,
     "dailyChange": -0.12,
     "ytdChange": -5.27,
-    "dividendYield": 4.83,
+    "dividendYield": 4.84,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 18064820476,
     "averageVolume": 2329781,
@@ -5727,7 +5727,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "TMUS",
@@ -5739,9 +5739,9 @@
     "defaultIV": 22,
     "dailyChange": 2.01,
     "ytdChange": -14.85,
-    "dividendYield": 2.5,
+    "dividendYield": 2.45,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 183137535433,
+    "marketCap": 183137600000,
     "averageVolume": 5122986,
     "beta": 0.36,
     "pe": 16.66,
@@ -5757,7 +5757,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "TQQQ",
@@ -5769,7 +5769,7 @@
     "defaultIV": 22,
     "dailyChange": 1.43,
     "ytdChange": 3.36,
-    "dividendYield": 0.93,
+    "dividendYield": 1.09,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": null,
     "averageVolume": 105266625,
@@ -5787,7 +5787,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "TRI",
@@ -5799,9 +5799,9 @@
     "defaultIV": 22,
     "dailyChange": 1.32,
     "ytdChange": -23.72,
-    "dividendYield": 4.04,
+    "dividendYield": 3.98,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 44305681400,
+    "marketCap": 63343540000,
     "averageVolume": 1491006,
     "beta": 0.7,
     "pe": 28.62,
@@ -5817,7 +5817,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "TRV",
@@ -5827,11 +5827,11 @@
     "currency": "USD",
     "defaultSpot": 385.98,
     "defaultIV": 22,
-    "dailyChange": 0.75,
+    "dailyChange": 0.74,
     "ytdChange": 33.07,
     "dividendYield": 1.26,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 79105175125,
+    "marketCap": 79105190000,
     "averageVolume": 1589560,
     "beta": 0.38,
     "pe": 10.11,
@@ -5847,7 +5847,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "TSLA",
@@ -5861,7 +5861,7 @@
     "ytdChange": -12.5,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 1555489284733,
+    "marketCap": 1555489000000,
     "averageVolume": 33808094,
     "beta": 1.71,
     "pe": 432.72,
@@ -5877,7 +5877,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "TSLT",
@@ -5907,7 +5907,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "TTWO",
@@ -5921,7 +5921,7 @@
     "ytdChange": -17.49,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 39548830750,
+    "marketCap": 39548850000,
     "averageVolume": 4666033,
     "beta": 0.82,
     "pe": null,
@@ -5937,7 +5937,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "TXN",
@@ -5949,9 +5949,9 @@
     "defaultIV": 22,
     "dailyChange": 0,
     "ytdChange": 69.28,
-    "dividendYield": 1.98,
+    "dividendYield": 1.97,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 268365142899,
+    "marketCap": 268365200000,
     "averageVolume": 8138716,
     "beta": 1.41,
     "pe": 38.1,
@@ -5967,7 +5967,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "UNH",
@@ -5979,9 +5979,9 @@
     "defaultIV": 22,
     "dailyChange": 1.17,
     "ytdChange": 6.13,
-    "dividendYield": 2.66,
+    "dividendYield": 2.62,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 313921523378,
+    "marketCap": 313921500000,
     "averageVolume": 7288767,
     "beta": 0.55,
     "pe": 20,
@@ -5997,7 +5997,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "UNP",
@@ -6009,9 +6009,9 @@
     "defaultIV": 22,
     "dailyChange": 0.43,
     "ytdChange": 25.41,
-    "dividendYield": 1.97,
+    "dividendYield": 1.93,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 172391986647,
+    "marketCap": 172392000000,
     "averageVolume": 3080522,
     "beta": 0.84,
     "pe": 22.62,
@@ -6027,7 +6027,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "URA",
@@ -6039,7 +6039,7 @@
     "defaultIV": 22,
     "dailyChange": 0.59,
     "ytdChange": -28.13,
-    "dividendYield": 6.94,
+    "dividendYield": 6.79,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": null,
     "averageVolume": 4532456,
@@ -6057,7 +6057,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "USB",
@@ -6069,9 +6069,9 @@
     "defaultIV": 22,
     "dailyChange": 1.08,
     "ytdChange": 0.37,
-    "dividendYield": 3.98,
+    "dividendYield": 3.92,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 83457622619,
+    "marketCap": 83457660000,
     "averageVolume": 7873010,
     "beta": 1,
     "pe": 10.42,
@@ -6087,7 +6087,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "USO",
@@ -6117,7 +6117,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "V",
@@ -6127,11 +6127,11 @@
     "currency": "USD",
     "defaultSpot": 447.41,
     "defaultIV": 22,
-    "dailyChange": 1.58,
+    "dailyChange": 1.51,
     "ytdChange": 27.57,
-    "dividendYield": 0.64,
+    "dividendYield": 0.62,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 828999732045,
+    "marketCap": 828999900000,
     "averageVolume": 6552863,
     "beta": 0.77,
     "pe": 36.3,
@@ -6147,7 +6147,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "VEA",
@@ -6159,7 +6159,7 @@
     "defaultIV": 22,
     "dailyChange": 0.79,
     "ytdChange": 6.44,
-    "dividendYield": 2.88,
+    "dividendYield": 2.83,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": null,
     "averageVolume": 15965121,
@@ -6177,7 +6177,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "VIX",
@@ -6207,7 +6207,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "VNQ",
@@ -6219,7 +6219,7 @@
     "defaultIV": 22,
     "dailyChange": 1.15,
     "ytdChange": 10.79,
-    "dividendYield": 3.54,
+    "dividendYield": 3.47,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": null,
     "averageVolume": 3566259,
@@ -6237,7 +6237,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "VRTX",
@@ -6251,7 +6251,7 @@
     "ytdChange": 15.89,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 133211236148,
+    "marketCap": 133211200000,
     "averageVolume": 1390077,
     "beta": 0.31,
     "pe": 33.8,
@@ -6267,7 +6267,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "VTV",
@@ -6279,7 +6279,7 @@
     "defaultIV": 22,
     "dailyChange": 0.79,
     "ytdChange": 16.93,
-    "dividendYield": 1.94,
+    "dividendYield": 1.91,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 103245638510,
     "averageVolume": 3033595,
@@ -6297,7 +6297,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "VWO",
@@ -6309,7 +6309,7 @@
     "defaultIV": 22,
     "dailyChange": 0.32,
     "ytdChange": -2.29,
-    "dividendYield": 2.39,
+    "dividendYield": 2.38,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 78935883625,
     "averageVolume": 14641684,
@@ -6327,7 +6327,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "WBD",
@@ -6357,7 +6357,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "WDAY",
@@ -6371,7 +6371,7 @@
     "ytdChange": -22.23,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 39755501698,
+    "marketCap": 39755520000,
     "averageVolume": 2401667,
     "beta": 1.03,
     "pe": 33.73,
@@ -6387,7 +6387,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "WDC",
@@ -6401,7 +6401,7 @@
     "ytdChange": 108.84,
     "dividendYield": 0.17,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 134670253551,
+    "marketCap": 134670300000,
     "averageVolume": 6794053,
     "beta": 2.31,
     "pe": 13.98,
@@ -6417,7 +6417,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "WELL",
@@ -6427,11 +6427,11 @@
     "currency": "USD",
     "defaultSpot": 266.81,
     "defaultIV": 22,
-    "dailyChange": 1.56,
+    "dailyChange": 1.52,
     "ytdChange": 43.75,
-    "dividendYield": 1.23,
+    "dividendYield": 1.19,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 195734428946,
+    "marketCap": 195734500000,
     "averageVolume": 3164547,
     "beta": 0.77,
     "pe": 115.14,
@@ -6447,7 +6447,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "WHR",
@@ -6459,9 +6459,9 @@
     "defaultIV": 22,
     "dailyChange": -1.12,
     "ytdChange": -70.68,
-    "dividendYield": 20.54,
+    "dividendYield": 21.04,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 1390330968,
+    "marketCap": 1390331000,
     "averageVolume": 4590491,
     "beta": 1.22,
     "pe": null,
@@ -6477,7 +6477,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "WMT",
@@ -6489,9 +6489,9 @@
     "defaultIV": 22,
     "dailyChange": 1.1,
     "ytdChange": 11.94,
-    "dividendYield": 0.81,
+    "dividendYield": 0.79,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 987512386450,
+    "marketCap": 987512400000,
     "averageVolume": 24291523,
     "beta": 0.5,
     "pe": 47.69,
@@ -6507,7 +6507,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "XEL",
@@ -6519,9 +6519,9 @@
     "defaultIV": 22,
     "dailyChange": 1.03,
     "ytdChange": 8.61,
-    "dividendYield": 2.97,
+    "dividendYield": 2.93,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 51491165151,
+    "marketCap": 51491170000,
     "averageVolume": 9235657,
     "beta": 0.33,
     "pe": 18.69,
@@ -6537,7 +6537,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "XLB",
@@ -6549,7 +6549,7 @@
     "defaultIV": 22,
     "dailyChange": 0.85,
     "ytdChange": 9.66,
-    "dividendYield": 2.11,
+    "dividendYield": 2.07,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 14079264084,
     "averageVolume": 11808358,
@@ -6567,7 +6567,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "XLC",
@@ -6579,7 +6579,7 @@
     "defaultIV": 22,
     "dailyChange": 1.21,
     "ytdChange": 0.26,
-    "dividendYield": 1.18,
+    "dividendYield": 1.16,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": null,
     "averageVolume": 6574843,
@@ -6597,7 +6597,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "XLE",
@@ -6609,7 +6609,7 @@
     "defaultIV": 22,
     "dailyChange": 0.88,
     "ytdChange": 38.85,
-    "dividendYield": 2.52,
+    "dividendYield": 2.49,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 10766174653,
     "averageVolume": 31050461,
@@ -6627,7 +6627,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "XLF",
@@ -6639,7 +6639,7 @@
     "defaultIV": 22,
     "dailyChange": 1.04,
     "ytdChange": 2.43,
-    "dividendYield": 1.53,
+    "dividendYield": 1.51,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 48170000019,
     "averageVolume": 41204922,
@@ -6657,7 +6657,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "XLK",
@@ -6669,7 +6669,7 @@
     "defaultIV": 22,
     "dailyChange": 0.45,
     "ytdChange": 16.39,
-    "dividendYield": 0.53,
+    "dividendYield": 0.52,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 14079264084,
     "averageVolume": 14353871,
@@ -6687,7 +6687,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "XLP",
@@ -6699,7 +6699,7 @@
     "defaultIV": 22,
     "dailyChange": 0.72,
     "ytdChange": 14.59,
-    "dividendYield": 2.8,
+    "dividendYield": 2.76,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 14079264084,
     "averageVolume": 18174966,
@@ -6717,7 +6717,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "XLU",
@@ -6729,7 +6729,7 @@
     "defaultIV": 22,
     "dailyChange": 0.78,
     "ytdChange": 2.34,
-    "dividendYield": 2.89,
+    "dividendYield": 2.85,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 7474227194,
     "averageVolume": 21829815,
@@ -6747,7 +6747,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "XLV",
@@ -6759,7 +6759,7 @@
     "defaultIV": 22,
     "dailyChange": 0.96,
     "ytdChange": 17.24,
-    "dividendYield": 1.46,
+    "dividendYield": 1.44,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": null,
     "averageVolume": 11718001,
@@ -6777,7 +6777,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "XLY",
@@ -6789,7 +6789,7 @@
     "defaultIV": 22,
     "dailyChange": 0.52,
     "ytdChange": -0.33,
-    "dividendYield": 0.82,
+    "dividendYield": 0.81,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 14079264084,
     "averageVolume": 7910159,
@@ -6807,7 +6807,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "XOM",
@@ -6819,9 +6819,9 @@
     "defaultIV": 22,
     "dailyChange": 0.62,
     "ytdChange": 33.09,
-    "dividendYield": 2.62,
+    "dividendYield": 2.6,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 653328210458,
+    "marketCap": 653328300000,
     "averageVolume": 14563257,
     "beta": 0.2,
     "pe": 16.46,
@@ -6837,7 +6837,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "XOP",
@@ -6849,7 +6849,7 @@
     "defaultIV": 22,
     "dailyChange": 0.81,
     "ytdChange": 30.62,
-    "dividendYield": 1.93,
+    "dividendYield": 1.92,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
     "marketCap": 4073523954,
     "averageVolume": 2474373,
@@ -6867,7 +6867,7 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   },
   {
     "ticker": "XYZ",
@@ -6881,7 +6881,7 @@
     "ytdChange": 14.23,
     "dividendYield": 0,
     "dividendYieldBasis": "PROVIDER_UNVERIFIED",
-    "marketCap": 44662090000,
+    "marketCap": 44946210000,
     "averageVolume": 5812989,
     "beta": 2.52,
     "pe": null,
@@ -6897,6 +6897,6 @@
       "seasonalityMatrix": true
     },
     "marketDataSource": "Google Finance + Google Sheet + Financial Modeling Prep",
-    "lastUpdated": "2026-12-24T22:43:21.175Z"
+    "lastUpdated": "2026-12-25T15:33:28.675Z"
   }
 ]
