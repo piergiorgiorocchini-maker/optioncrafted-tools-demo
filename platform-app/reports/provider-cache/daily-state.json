@@ -1421,10 +1421,31 @@
         ],
         "count": 2
       }
+    },
+    "2026-12-25": {
+      "FMP": {
+        "attempts": [],
+        "count": 0
+      },
+      "ALPHA_VANTAGE": {
+        "attempts": [
+          {
+            "id": "MSFT:income",
+            "at": "2026-12-25T15:42:03.567Z",
+            "status": "AVAILABLE"
+          },
+          {
+            "id": "MSFT:balance",
+            "at": "2026-12-25T15:42:03.953Z",
+            "status": "PREMIUM_REQUIRED"
+          }
+        ],
+        "count": 2
+      }
     }
   },
   "cursor": {
     "FMP": 1,
-    "ALPHA_VANTAGE": 1
+    "ALPHA_VANTAGE": 2
   }
 }
