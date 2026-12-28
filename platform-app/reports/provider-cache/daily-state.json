@@ -1442,10 +1442,31 @@
         ],
         "count": 2
       }
+    },
+    "2026-12-28": {
+      "FMP": {
+        "attempts": [],
+        "count": 0
+      },
+      "ALPHA_VANTAGE": {
+        "attempts": [
+          {
+            "id": "XOM:income",
+            "at": "2026-12-28T18:58:58.846Z",
+            "status": "AVAILABLE"
+          },
+          {
+            "id": "XOM:balance",
+            "at": "2026-12-28T18:58:59.249Z",
+            "status": "PREMIUM_REQUIRED"
+          }
+        ],
+        "count": 2
+      }
     }
   },
   "cursor": {
     "FMP": 1,
-    "ALPHA_VANTAGE": 2
+    "ALPHA_VANTAGE": 3
   }
 }
