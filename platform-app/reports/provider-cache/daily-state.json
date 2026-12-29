@@ -1463,10 +1463,26 @@
         ],
         "count": 2
       }
+    },
+    "2026-12-29": {
+      "FMP": {
+        "attempts": [],
+        "count": 0
+      },
+      "ALPHA_VANTAGE": {
+        "attempts": [
+          {
+            "id": "WMT:income",
+            "at": "2026-12-29T16:31:14.175Z",
+            "status": "PREMIUM_REQUIRED"
+          }
+        ],
+        "count": 1
+      }
     }
   },
   "cursor": {
     "FMP": 1,
-    "ALPHA_VANTAGE": 3
+    "ALPHA_VANTAGE": 4
   }
 }
