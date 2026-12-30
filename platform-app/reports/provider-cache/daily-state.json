@@ -1479,10 +1479,31 @@
         ],
         "count": 1
       }
+    },
+    "2026-12-30": {
+      "FMP": {
+        "attempts": [],
+        "count": 0
+      },
+      "ALPHA_VANTAGE": {
+        "attempts": [
+          {
+            "id": "JPM:income",
+            "at": "2026-12-30T16:03:38.451Z",
+            "status": "AVAILABLE"
+          },
+          {
+            "id": "JPM:balance",
+            "at": "2026-12-30T16:03:38.617Z",
+            "status": "PREMIUM_REQUIRED"
+          }
+        ],
+        "count": 2
+      }
     }
   },
   "cursor": {
     "FMP": 1,
-    "ALPHA_VANTAGE": 4
+    "ALPHA_VANTAGE": 5
   }
 }
