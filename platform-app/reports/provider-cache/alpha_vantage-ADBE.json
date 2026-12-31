@@ -5,6 +5,15 @@
   "statements": {
     "income": [
       {
+        "date": "2026-11-30",
+        "currency": "USD",
+        "values": {
+          "revenue": 26642000000,
+          "netIncome": 7293000000,
+          "operatingIncome": 9428000000
+        }
+      },
+      {
         "date": "2025-11-30",
         "currency": "USD",
         "values": {
@@ -174,17 +183,8 @@
           "netIncome": 723807000,
           "operatingIncome": 857585000
         }
-      },
-      {
-        "date": "2006-11-30",
-        "currency": "USD",
-        "values": {
-          "revenue": 2575300000,
-          "netIncome": 505809000,
-          "operatingIncome": 551293000
-        }
       }
     ]
   },
-  "updatedAt": "2026-12-03T10:13:03.573Z"
+  "updatedAt": "2026-12-31T16:23:21.047Z"
 }
