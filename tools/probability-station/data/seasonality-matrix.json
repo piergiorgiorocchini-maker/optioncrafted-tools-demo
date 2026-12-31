@@ -3685,8 +3685,8 @@
         "September": 1.79,
         "October": -36.34,
         "November": -0.29,
-        "December": 0,
-        "sum": -80.68
+        "December": 4.84,
+        "sum": -75.84
       },
       {
         "year": 2025,
@@ -3861,7 +3861,7 @@
       "September": 2.83,
       "October": -11.71,
       "November": 8.87,
-      "December": -3.67
+      "December": -3.23
     },
     "empirical10Y": {
       "January": 0,
@@ -3875,7 +3875,7 @@
       "September": 27.27,
       "October": 27.27,
       "November": 72.73,
-      "December": 0
+      "December": 9.09
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -3895,8 +3895,8 @@
         "September": 1.79,
         "October": -36.34,
         "November": -0.29,
-        "December": 0,
-        "sum": -80.68
+        "December": 4.84,
+        "sum": -75.84
       },
       {
         "year": 2025,
@@ -3975,7 +3975,7 @@
       "September": -2.3,
       "October": -10.54,
       "November": 2.1,
-      "December": -3.68
+      "December": -2.71
     },
     "empirical5Y": {
       "January": 0,
@@ -3989,7 +3989,7 @@
       "September": 20,
       "October": 40,
       "November": 40,
-      "December": 0
+      "December": 20
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -4032,7 +4032,7 @@
       },
       {
         "year": 2026,
-        "value": 156.99
+        "value": 161.83
       }
     ]
   },
@@ -5153,8 +5153,8 @@
         "September": -7.06,
         "October": 1.68,
         "November": -8.18,
-        "December": 0,
-        "sum": 6.15
+        "December": 3,
+        "sum": 9.15
       },
       {
         "year": 2025,
@@ -5329,7 +5329,7 @@
       "September": -1.95,
       "October": -0.06,
       "November": -0.55,
-      "December": -0.69
+      "December": -0.41
     },
     "empirical10Y": {
       "January": 18.18,
@@ -5343,7 +5343,7 @@
       "September": 36.36,
       "October": 36.36,
       "November": 45.45,
-      "December": 27.27
+      "December": 36.36
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -5363,8 +5363,8 @@
         "September": -7.06,
         "October": 1.68,
         "November": -8.18,
-        "December": 0,
-        "sum": 6.15
+        "December": 3,
+        "sum": 9.15
       },
       {
         "year": 2025,
@@ -5443,7 +5443,7 @@
       "September": -2.7,
       "October": 2.2,
       "November": 0.24,
-      "December": -1.58
+      "December": -0.98
     },
     "empirical5Y": {
       "January": 40,
@@ -5457,7 +5457,7 @@
       "September": 20,
       "October": 40,
       "November": 60,
-      "December": 0
+      "December": 20
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -5500,7 +5500,7 @@
       },
       {
         "year": 2026,
-        "value": 5.04
+        "value": 8.04
       }
     ]
   },
@@ -6988,8 +6988,8 @@
         "September": 25.36,
         "October": -29.11,
         "November": -33.23,
-        "December": 0,
-        "sum": 82.91
+        "December": -24.27,
+        "sum": 58.64
       },
       {
         "year": 2025,
@@ -7164,7 +7164,7 @@
       "September": -0.78,
       "October": -11.92,
       "November": -0.99,
-      "December": -1.68
+      "December": -3.88
     },
     "empirical10Y": {
       "January": 0,
@@ -7198,8 +7198,8 @@
         "September": 25.36,
         "October": -29.11,
         "November": -33.23,
-        "December": 0,
-        "sum": 82.91
+        "December": -24.27,
+        "sum": 58.64
       },
       {
         "year": 2025,
@@ -7278,7 +7278,7 @@
       "September": -1.72,
       "October": -26.23,
       "November": -2.19,
-      "December": -3.69
+      "December": -8.54
     },
     "empirical5Y": {
       "January": 0,
@@ -7335,7 +7335,7 @@
       },
       {
         "year": 2026,
-        "value": 937.87
+        "value": 913.6
       }
     ]
   },
@@ -7355,8 +7355,8 @@
         "September": -3.59,
         "October": -8.5,
         "November": -1.24,
-        "December": 0,
-        "sum": 7.32
+        "December": 16.34,
+        "sum": 23.66
       },
       {
         "year": 2025,
@@ -7531,7 +7531,7 @@
       "September": -2.37,
       "October": 1.25,
       "November": 5.57,
-      "December": 5.43
+      "December": 6.91
     },
     "empirical10Y": {
       "January": 0,
@@ -7545,7 +7545,7 @@
       "September": 9.09,
       "October": 54.55,
       "November": 72.73,
-      "December": 36.36
+      "December": 45.45
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -7565,8 +7565,8 @@
         "September": -3.59,
         "October": -8.5,
         "November": -1.24,
-        "December": 0,
-        "sum": 7.32
+        "December": 16.34,
+        "sum": 23.66
       },
       {
         "year": 2025,
@@ -7645,7 +7645,7 @@
       "September": -4.13,
       "October": 1.78,
       "November": 5.45,
-      "December": 5.99
+      "December": 9.25
     },
     "empirical5Y": {
       "January": 0,
@@ -7659,7 +7659,7 @@
       "September": 0,
       "October": 60,
       "November": 60,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -7702,7 +7702,7 @@
       },
       {
         "year": 2026,
-        "value": 301.91
+        "value": 318.25
       }
     ]
   },
@@ -7722,8 +7722,8 @@
         "September": -24.21,
         "October": -0.29,
         "November": -15.76,
-        "December": 0,
-        "sum": -36.89
+        "December": 16.62,
+        "sum": -20.27
       },
       {
         "year": 2025,
@@ -7898,7 +7898,7 @@
       "September": -1.68,
       "October": 1.28,
       "November": 9.58,
-      "December": -0.93
+      "December": 0.58
     },
     "empirical10Y": {
       "January": 0,
@@ -7912,7 +7912,7 @@
       "September": 36.36,
       "October": 63.64,
       "November": 63.64,
-      "December": 9.09
+      "December": 18.18
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -7932,8 +7932,8 @@
         "September": -24.21,
         "October": -0.29,
         "November": -15.76,
-        "December": 0,
-        "sum": -36.89
+        "December": 16.62,
+        "sum": -20.27
       },
       {
         "year": 2025,
@@ -8012,7 +8012,7 @@
       "September": -6.37,
       "October": 7.58,
       "November": 8.58,
-      "December": -0.32
+      "December": 3
     },
     "empirical5Y": {
       "January": 0,
@@ -8026,7 +8026,7 @@
       "September": 20,
       "October": 80,
       "November": 60,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -8069,7 +8069,7 @@
       },
       {
         "year": 2026,
-        "value": 396.99
+        "value": 413.62
       }
     ]
   },
@@ -8089,8 +8089,8 @@
         "September": -6.99,
         "October": 8.24,
         "November": -2.23,
-        "December": 0,
-        "sum": -12.72
+        "December": -5.88,
+        "sum": -18.59
       },
       {
         "year": 2025,
@@ -8265,7 +8265,7 @@
       "September": -1.87,
       "October": 2.09,
       "November": 5.65,
-      "December": -0.82
+      "December": -1.35
     },
     "empirical10Y": {
       "January": 9.09,
@@ -8299,8 +8299,8 @@
         "September": -6.99,
         "October": 8.24,
         "November": -2.23,
-        "December": 0,
-        "sum": -12.72
+        "December": -5.88,
+        "sum": -18.59
       },
       {
         "year": 2025,
@@ -8379,7 +8379,7 @@
       "September": -4.71,
       "October": 4.56,
       "November": 6.05,
-      "December": -0.28
+      "December": -1.46
     },
     "empirical5Y": {
       "January": 20,
@@ -8436,7 +8436,7 @@
       },
       {
         "year": 2026,
-        "value": 124.7
+        "value": 118.82
       }
     ]
   },
@@ -8823,8 +8823,8 @@
         "September": -12.17,
         "October": -8.05,
         "November": -3.59,
-        "December": 0,
-        "sum": -9.58
+        "December": -5.41,
+        "sum": -14.99
       },
       {
         "year": 2025,
@@ -8999,7 +8999,7 @@
       "September": -2.62,
       "October": 3.69,
       "November": 6.79,
-      "December": -1
+      "December": -1.49
     },
     "empirical10Y": {
       "January": 9.09,
@@ -9033,8 +9033,8 @@
         "September": -12.17,
         "October": -8.05,
         "November": -3.59,
-        "December": 0,
-        "sum": -9.58
+        "December": -5.41,
+        "sum": -14.99
       },
       {
         "year": 2025,
@@ -9113,7 +9113,7 @@
       "September": -5.75,
       "October": 3.28,
       "November": 5.43,
-      "December": -1.03
+      "December": -2.11
     },
     "empirical5Y": {
       "January": 20,
@@ -9170,7 +9170,7 @@
       },
       {
         "year": 2026,
-        "value": 112.13
+        "value": 106.71
       }
     ]
   },
@@ -11392,8 +11392,8 @@
         "September": 11.36,
         "October": -34.25,
         "November": -45.71,
-        "December": 0,
-        "sum": -102.25
+        "December": -27.42,
+        "sum": -129.67
       },
       {
         "year": 2025,
@@ -11568,7 +11568,7 @@
       "September": -7.57,
       "October": -8.68,
       "November": 20.42,
-      "December": -9.19
+      "December": -11.69
     },
     "empirical10Y": {
       "January": 9.09,
@@ -11602,8 +11602,8 @@
         "September": 11.36,
         "October": -34.25,
         "November": -45.71,
-        "December": 0,
-        "sum": -102.25
+        "December": -27.42,
+        "sum": -129.67
       },
       {
         "year": 2025,
@@ -11682,7 +11682,7 @@
       "September": -0.25,
       "October": -16.46,
       "November": 19.82,
-      "December": -8.7
+      "December": -14.18
     },
     "empirical5Y": {
       "January": 20,
@@ -11739,7 +11739,7 @@
       },
       {
         "year": 2026,
-        "value": 133.01
+        "value": 105.59
       }
     ]
   },
@@ -13594,8 +13594,8 @@
         "September": -2.8,
         "October": 6.96,
         "November": -9.71,
-        "December": 0,
-        "sum": -4.52
+        "December": -3.25,
+        "sum": -7.76
       },
       {
         "year": 2025,
@@ -13770,7 +13770,7 @@
       "September": -0.62,
       "October": 2.94,
       "November": 3.82,
-      "December": -1.53
+      "December": -1.82
     },
     "empirical10Y": {
       "January": 9.09,
@@ -13804,8 +13804,8 @@
         "September": -2.8,
         "October": 6.96,
         "November": -9.71,
-        "December": 0,
-        "sum": -4.52
+        "December": -3.25,
+        "sum": -7.76
       },
       {
         "year": 2025,
@@ -13884,7 +13884,7 @@
       "September": -0.38,
       "October": 1.22,
       "November": -0.45,
-      "December": -3.7
+      "December": -4.35
     },
     "empirical5Y": {
       "January": 20,
@@ -13941,7 +13941,7 @@
       },
       {
         "year": 2026,
-        "value": 62.99
+        "value": 59.74
       }
     ]
   },
@@ -13961,8 +13961,8 @@
         "September": -17.95,
         "October": 8.7,
         "November": 9.97,
-        "December": 0,
-        "sum": -1.54
+        "December": 7.19,
+        "sum": 5.65
       },
       {
         "year": 2025,
@@ -14137,7 +14137,7 @@
       "September": -4.68,
       "October": -1.94,
       "November": 4.35,
-      "December": -0.9
+      "December": -0.25
     },
     "empirical10Y": {
       "January": 18.18,
@@ -14151,7 +14151,7 @@
       "September": 18.18,
       "October": 36.36,
       "November": 63.64,
-      "December": 27.27
+      "December": 36.36
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -14171,8 +14171,8 @@
         "September": -17.95,
         "October": 8.7,
         "November": 9.97,
-        "December": 0,
-        "sum": -1.54
+        "December": 7.19,
+        "sum": 5.65
       },
       {
         "year": 2025,
@@ -14251,7 +14251,7 @@
       "September": -8.29,
       "October": 0.59,
       "November": 3.92,
-      "December": 0.01
+      "December": 1.44
     },
     "empirical5Y": {
       "January": 40,
@@ -14265,7 +14265,7 @@
       "September": 0,
       "October": 60,
       "November": 60,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -14308,7 +14308,7 @@
       },
       {
         "year": 2026,
-        "value": 9.24
+        "value": 16.43
       }
     ]
   },
@@ -15062,8 +15062,8 @@
         "September": -3.91,
         "October": 14.24,
         "November": 6.29,
-        "December": 0,
-        "sum": 25.94
+        "December": -2.24,
+        "sum": 23.7
       },
       {
         "year": 2025,
@@ -15238,7 +15238,7 @@
       "September": -0.66,
       "October": 1.93,
       "November": 5.91,
-      "December": -2.03
+      "December": -2.24
     },
     "empirical10Y": {
       "January": 9.09,
@@ -15272,8 +15272,8 @@
         "September": -3.91,
         "October": 14.24,
         "November": 6.29,
-        "December": 0,
-        "sum": 25.94
+        "December": -2.24,
+        "sum": 23.7
       },
       {
         "year": 2025,
@@ -15352,7 +15352,7 @@
       "September": -1.95,
       "October": 2.94,
       "November": 6.32,
-      "December": -2.25
+      "December": -2.7
     },
     "empirical5Y": {
       "January": 20,
@@ -15409,7 +15409,7 @@
       },
       {
         "year": 2026,
-        "value": 175.6
+        "value": 173.36
       }
     ]
   },
@@ -15429,8 +15429,8 @@
         "September": 5.78,
         "October": 4.07,
         "November": 14.29,
-        "December": 0,
-        "sum": 31.21
+        "December": 3.23,
+        "sum": 34.44
       },
       {
         "year": 2025,
@@ -15605,7 +15605,7 @@
       "September": 0.34,
       "October": 0.01,
       "November": 9.59,
-      "December": 0.24
+      "December": 0.53
     },
     "empirical10Y": {
       "January": 18.18,
@@ -15619,7 +15619,7 @@
       "September": 36.36,
       "October": 54.55,
       "November": 63.64,
-      "December": 27.27
+      "December": 36.36
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -15639,8 +15639,8 @@
         "September": 5.78,
         "October": 4.07,
         "November": 14.29,
-        "December": 0,
-        "sum": 31.21
+        "December": 3.23,
+        "sum": 34.44
       },
       {
         "year": 2025,
@@ -15719,7 +15719,7 @@
       "September": -2.85,
       "October": 3.26,
       "November": 6.19,
-      "December": -0.64
+      "December": 0.01
     },
     "empirical5Y": {
       "January": 40,
@@ -15733,7 +15733,7 @@
       "September": 20,
       "October": 80,
       "November": 60,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -15776,7 +15776,7 @@
       },
       {
         "year": 2026,
-        "value": 139.97
+        "value": 143.21
       }
     ]
   },
@@ -16163,8 +16163,8 @@
         "September": -10.81,
         "October": -11.9,
         "November": -32.81,
-        "December": 0,
-        "sum": 15.07
+        "December": -12.93,
+        "sum": 2.13
       },
       {
         "year": 2025,
@@ -16339,7 +16339,7 @@
       "September": -0.98,
       "October": -1.53,
       "November": -6.58,
-      "December": 0.21
+      "December": -0.96
     },
     "empirical10Y": {
       "January": 0,
@@ -16373,8 +16373,8 @@
         "September": -10.81,
         "October": -11.9,
         "November": -32.81,
-        "December": 0,
-        "sum": 15.07
+        "December": -12.93,
+        "sum": 2.13
       },
       {
         "year": 2025,
@@ -16453,7 +16453,7 @@
       "September": -2.16,
       "October": -3.37,
       "November": -14.48,
-      "December": 0.47
+      "December": -2.12
     },
     "empirical5Y": {
       "January": 0,
@@ -16510,7 +16510,7 @@
       },
       {
         "year": 2026,
-        "value": -27.8
+        "value": -40.73
       }
     ]
   },
@@ -16530,8 +16530,8 @@
         "September": -9.98,
         "October": -3.87,
         "November": -15.75,
-        "December": 0,
-        "sum": -24.92
+        "December": -20.32,
+        "sum": -45.25
       },
       {
         "year": 2025,
@@ -16706,7 +16706,7 @@
       "September": -3.52,
       "October": 3.02,
       "November": 0.89,
-      "December": -0.51
+      "December": -2.36
     },
     "empirical10Y": {
       "January": 0,
@@ -16740,8 +16740,8 @@
         "September": -9.98,
         "October": -3.87,
         "November": -15.75,
-        "December": 0,
-        "sum": -24.92
+        "December": -20.32,
+        "sum": -45.25
       },
       {
         "year": 2025,
@@ -16820,7 +16820,7 @@
       "September": -5.19,
       "October": 4.94,
       "November": 2.05,
-      "December": 3.31
+      "December": -0.75
     },
     "empirical5Y": {
       "January": 0,
@@ -16877,7 +16877,7 @@
       },
       {
         "year": 2026,
-        "value": 97.03
+        "value": 76.71
       }
     ]
   },
@@ -17264,8 +17264,8 @@
         "September": 5.81,
         "October": -42.74,
         "November": -13.73,
-        "December": 0,
-        "sum": -7.59
+        "December": 6.68,
+        "sum": -0.91
       },
       {
         "year": 2025,
@@ -17440,7 +17440,7 @@
       "September": 0.53,
       "October": -4.03,
       "November": -5.1,
-      "December": 0.05
+      "December": 0.65
     },
     "empirical10Y": {
       "January": 9.09,
@@ -17454,7 +17454,7 @@
       "September": 9.09,
       "October": 0,
       "November": 0,
-      "December": 9.09
+      "December": 18.18
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -17474,8 +17474,8 @@
         "September": 5.81,
         "October": -42.74,
         "November": -13.73,
-        "December": 0,
-        "sum": -7.59
+        "December": 6.68,
+        "sum": -0.91
       },
       {
         "year": 2025,
@@ -17554,7 +17554,7 @@
       "September": 1.16,
       "October": -8.87,
       "November": -11.23,
-      "December": 0.1
+      "December": 1.44
     },
     "empirical5Y": {
       "January": 20,
@@ -17568,7 +17568,7 @@
       "September": 20,
       "October": 0,
       "November": 0,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -17611,7 +17611,7 @@
       },
       {
         "year": 2026,
-        "value": 122.03
+        "value": 128.71
       }
     ]
   },
@@ -18365,8 +18365,8 @@
         "September": -3.86,
         "October": 14.97,
         "November": 2.57,
-        "December": 0,
-        "sum": 24.01
+        "December": 0.39,
+        "sum": 24.41
       },
       {
         "year": 2025,
@@ -18541,7 +18541,7 @@
       "September": -1.25,
       "October": 1.36,
       "November": 4.25,
-      "December": -2
+      "December": -1.97
     },
     "empirical10Y": {
       "January": 9.09,
@@ -18555,7 +18555,7 @@
       "September": 18.18,
       "October": 63.64,
       "November": 81.82,
-      "December": 27.27
+      "December": 36.36
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -18575,8 +18575,8 @@
         "September": -3.86,
         "October": 14.97,
         "November": 2.57,
-        "December": 0,
-        "sum": 24.01
+        "December": 0.39,
+        "sum": 24.41
       },
       {
         "year": 2025,
@@ -18655,7 +18655,7 @@
       "September": -2.5,
       "October": 3.89,
       "November": 5.68,
-      "December": -3.47
+      "December": -3.39
     },
     "empirical5Y": {
       "January": 20,
@@ -18669,7 +18669,7 @@
       "September": 0,
       "October": 80,
       "November": 100,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -18712,7 +18712,7 @@
       },
       {
         "year": 2026,
-        "value": 248.83
+        "value": 249.23
       }
     ]
   },
@@ -19099,8 +19099,8 @@
         "September": -20.23,
         "October": 3.47,
         "November": -7.2,
-        "December": 0,
-        "sum": -21.81
+        "December": 3.92,
+        "sum": -17.89
       },
       {
         "year": 2025,
@@ -19275,7 +19275,7 @@
       "September": -3.22,
       "October": -1.36,
       "November": 2.53,
-      "December": -1.34
+      "December": -0.98
     },
     "empirical10Y": {
       "January": 0,
@@ -19289,7 +19289,7 @@
       "September": 9.09,
       "October": 18.18,
       "November": 27.27,
-      "December": 9.09
+      "December": 18.18
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -19309,8 +19309,8 @@
         "September": -20.23,
         "October": 3.47,
         "November": -7.2,
-        "December": 0,
-        "sum": -21.81
+        "December": 3.92,
+        "sum": -17.89
       },
       {
         "year": 2025,
@@ -19389,7 +19389,7 @@
       "September": -8.53,
       "October": -1.98,
       "November": 7.23,
-      "December": 0.79
+      "December": 1.57
     },
     "empirical5Y": {
       "January": 0,
@@ -19403,7 +19403,7 @@
       "September": 0,
       "October": 40,
       "November": 60,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -19446,7 +19446,7 @@
       },
       {
         "year": 2026,
-        "value": -27.48
+        "value": -23.56
       }
     ]
   },
@@ -19833,8 +19833,8 @@
         "September": 2.47,
         "October": 0.48,
         "November": -1.55,
-        "December": 0,
-        "sum": 42.38
+        "December": -6.43,
+        "sum": 35.95
       },
       {
         "year": 2025,
@@ -20009,7 +20009,7 @@
       "September": -0.79,
       "October": 2.19,
       "November": 6.6,
-      "December": -1.1
+      "December": -1.69
     },
     "empirical10Y": {
       "January": 18.18,
@@ -20043,8 +20043,8 @@
         "September": 2.47,
         "October": 0.48,
         "November": -1.55,
-        "December": 0,
-        "sum": 42.38
+        "December": -6.43,
+        "sum": 35.95
       },
       {
         "year": 2025,
@@ -20123,7 +20123,7 @@
       "September": -2.87,
       "October": 2.46,
       "November": 5.04,
-      "December": -1.65
+      "December": -2.93
     },
     "empirical5Y": {
       "January": 40,
@@ -20180,7 +20180,7 @@
       },
       {
         "year": 2026,
-        "value": 202.84
+        "value": 196.4
       }
     ]
   },
@@ -20567,8 +20567,8 @@
         "September": 0,
         "October": 8.59,
         "November": -1.88,
-        "December": 0,
-        "sum": 27.06
+        "December": -2.46,
+        "sum": 24.6
       },
       {
         "year": 2025,
@@ -20743,7 +20743,7 @@
       "September": -1.76,
       "October": 1.49,
       "November": 2.07,
-      "December": -0.78
+      "December": -1.01
     },
     "empirical10Y": {
       "January": 9.09,
@@ -20777,8 +20777,8 @@
         "September": 0,
         "October": 8.59,
         "November": -1.88,
-        "December": 0,
-        "sum": 27.06
+        "December": -2.46,
+        "sum": 24.6
       },
       {
         "year": 2025,
@@ -20857,7 +20857,7 @@
       "September": -2.63,
       "October": 2.48,
       "November": 2.95,
-      "December": -1.61
+      "December": -2.1
     },
     "empirical5Y": {
       "January": 20,
@@ -20914,7 +20914,7 @@
       },
       {
         "year": 2026,
-        "value": 65.18
+        "value": 62.72
       }
     ]
   },
@@ -20934,8 +20934,8 @@
         "September": -5,
         "October": -1.97,
         "November": -0.52,
-        "December": 0,
-        "sum": 28.1
+        "December": -1.24,
+        "sum": 26.85
       },
       {
         "year": 2025,
@@ -21110,7 +21110,7 @@
       "September": -4.66,
       "October": 0.01,
       "November": 8.14,
-      "December": 0.43
+      "December": 0.32
     },
     "empirical10Y": {
       "January": 9.09,
@@ -21144,8 +21144,8 @@
         "September": -5,
         "October": -1.97,
         "November": -0.52,
-        "December": 0,
-        "sum": 28.1
+        "December": -1.24,
+        "sum": 26.85
       },
       {
         "year": 2025,
@@ -21224,7 +21224,7 @@
       "September": -2.8,
       "October": 6.63,
       "November": 9.68,
-      "December": 1.03
+      "December": 0.78
     },
     "empirical5Y": {
       "January": 20,
@@ -21281,7 +21281,7 @@
       },
       {
         "year": 2026,
-        "value": 255.2
+        "value": 253.95
       }
     ]
   },
@@ -21668,8 +21668,8 @@
         "September": -0.4,
         "October": -8.41,
         "November": -3.72,
-        "December": 0,
-        "sum": 13.1
+        "December": -6.39,
+        "sum": 6.71
       },
       {
         "year": 2025,
@@ -21844,7 +21844,7 @@
       "September": -1.85,
       "October": -1.24,
       "November": 1,
-      "December": -0.18
+      "December": -0.76
     },
     "empirical10Y": {
       "January": 9.09,
@@ -21878,8 +21878,8 @@
         "September": -0.4,
         "October": -8.41,
         "November": -3.72,
-        "December": 0,
-        "sum": 13.1
+        "December": -6.39,
+        "sum": 6.71
       },
       {
         "year": 2025,
@@ -21958,7 +21958,7 @@
       "September": -3.2,
       "October": -2.91,
       "November": 2.23,
-      "December": -0.5
+      "December": -1.78
     },
     "empirical5Y": {
       "January": 20,
@@ -22015,7 +22015,7 @@
       },
       {
         "year": 2026,
-        "value": 16.77
+        "value": 10.38
       }
     ]
   },
@@ -22035,8 +22035,8 @@
         "September": -2.94,
         "October": 0.31,
         "November": -3.14,
-        "December": 0,
-        "sum": 5.57
+        "December": -1.99,
+        "sum": 3.58
       },
       {
         "year": 2025,
@@ -22211,7 +22211,7 @@
       "September": -1.82,
       "October": -0.47,
       "November": 1.92,
-      "December": -0.52
+      "December": -0.7
     },
     "empirical10Y": {
       "January": 9.09,
@@ -22245,8 +22245,8 @@
         "September": -2.94,
         "October": 0.31,
         "November": -3.14,
-        "December": 0,
-        "sum": 5.57
+        "December": -1.99,
+        "sum": 3.58
       },
       {
         "year": 2025,
@@ -22325,7 +22325,7 @@
       "September": -3.34,
       "October": -0.36,
       "November": 3.07,
-      "December": -0.64
+      "December": -1.04
     },
     "empirical5Y": {
       "January": 20,
@@ -22382,7 +22382,7 @@
       },
       {
         "year": 2026,
-        "value": 13.96
+        "value": 11.97
       }
     ]
   },
@@ -22402,8 +22402,8 @@
         "September": -8.44,
         "October": 13.99,
         "November": 2.39,
-        "December": 0,
-        "sum": -5.64
+        "December": -12.36,
+        "sum": -18
       },
       {
         "year": 2025,
@@ -22578,7 +22578,7 @@
       "September": -4.28,
       "October": -2.36,
       "November": 4.69,
-      "December": 2.59
+      "December": 1.46
     },
     "empirical10Y": {
       "January": 9.09,
@@ -22612,8 +22612,8 @@
         "September": -8.44,
         "October": 13.99,
         "November": 2.39,
-        "December": 0,
-        "sum": -5.64
+        "December": -12.36,
+        "sum": -18
       },
       {
         "year": 2025,
@@ -22692,7 +22692,7 @@
       "September": -6.95,
       "October": -4.94,
       "November": 8.71,
-      "December": 3.1
+      "December": 0.62
     },
     "empirical5Y": {
       "January": 20,
@@ -22749,7 +22749,7 @@
       },
       {
         "year": 2026,
-        "value": 29.24
+        "value": 16.88
       }
     ]
   },
@@ -23136,8 +23136,8 @@
         "September": -9.18,
         "October": 5.12,
         "November": -3.31,
-        "December": 0,
-        "sum": 19.67
+        "December": 2.34,
+        "sum": 22.01
       },
       {
         "year": 2025,
@@ -23312,7 +23312,7 @@
       "September": -2.24,
       "October": -1.86,
       "November": 2.85,
-      "December": -0.94
+      "December": -0.73
     },
     "empirical10Y": {
       "January": 18.18,
@@ -23326,7 +23326,7 @@
       "September": 18.18,
       "October": 36.36,
       "November": 45.45,
-      "December": 18.18
+      "December": 27.27
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -23346,8 +23346,8 @@
         "September": -9.18,
         "October": 5.12,
         "November": -3.31,
-        "December": 0,
-        "sum": 19.67
+        "December": 2.34,
+        "sum": 22.01
       },
       {
         "year": 2025,
@@ -23426,7 +23426,7 @@
       "September": -3.4,
       "October": 0.24,
       "November": 4.23,
-      "December": -2.13
+      "December": -1.67
     },
     "empirical5Y": {
       "January": 40,
@@ -23440,7 +23440,7 @@
       "September": 20,
       "October": 40,
       "November": 60,
-      "December": 0
+      "December": 20
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -23483,7 +23483,7 @@
       },
       {
         "year": 2026,
-        "value": 34.95
+        "value": 37.29
       }
     ]
   },
@@ -23503,8 +23503,8 @@
         "September": 9.21,
         "October": -16.43,
         "November": -28.54,
-        "December": 0,
-        "sum": -35.39
+        "December": -6.37,
+        "sum": -41.76
       },
       {
         "year": 2025,
@@ -23679,7 +23679,7 @@
       "September": 0.84,
       "October": -2.74,
       "November": -1,
-      "December": -0.23
+      "December": -0.81
     },
     "empirical10Y": {
       "January": 0,
@@ -23713,8 +23713,8 @@
         "September": 9.21,
         "October": -16.43,
         "November": -28.54,
-        "December": 0,
-        "sum": -35.39
+        "December": -6.37,
+        "sum": -41.76
       },
       {
         "year": 2025,
@@ -23793,7 +23793,7 @@
       "September": 1.84,
       "October": -6.02,
       "November": -2.19,
-      "December": -0.52
+      "December": -1.79
     },
     "empirical5Y": {
       "January": 0,
@@ -23850,7 +23850,7 @@
       },
       {
         "year": 2026,
-        "value": 11.74
+        "value": 5.37
       }
     ]
   },
@@ -23870,8 +23870,8 @@
         "September": 3.19,
         "October": -13.55,
         "November": 2.5,
-        "December": 0,
-        "sum": 9.71
+        "December": -9.2,
+        "sum": 0.51
       },
       {
         "year": 2025,
@@ -24046,7 +24046,7 @@
       "September": -2.01,
       "October": 0.52,
       "November": 0.77,
-      "December": -0.73
+      "December": -1.57
     },
     "empirical10Y": {
       "January": 18.18,
@@ -24080,8 +24080,8 @@
         "September": 3.19,
         "October": -13.55,
         "November": 2.5,
-        "December": 0,
-        "sum": 9.71
+        "December": -9.2,
+        "sum": 0.51
       },
       {
         "year": 2025,
@@ -24160,7 +24160,7 @@
       "September": -0.95,
       "October": -3.68,
       "November": 1.96,
-      "December": -3.11
+      "December": -4.95
     },
     "empirical5Y": {
       "January": 40,
@@ -24217,7 +24217,7 @@
       },
       {
         "year": 2026,
-        "value": 14.6
+        "value": 5.4
       }
     ]
   },
@@ -25705,8 +25705,8 @@
         "September": -7.2,
         "October": 8.34,
         "November": 6.25,
-        "December": 0,
-        "sum": -1.33
+        "December": -0.49,
+        "sum": -1.82
       },
       {
         "year": 2025,
@@ -25881,7 +25881,7 @@
       "September": -0.65,
       "October": 0.75,
       "November": 1.29,
-      "December": 0
+      "December": -0.05
     },
     "empirical10Y": {
       "January": 9.09,
@@ -25915,8 +25915,8 @@
         "September": -7.2,
         "October": 8.34,
         "November": 6.25,
-        "December": 0,
-        "sum": -1.33
+        "December": -0.49,
+        "sum": -1.82
       },
       {
         "year": 2025,
@@ -25995,7 +25995,7 @@
       "September": -1.44,
       "October": 1.65,
       "November": 2.84,
-      "December": 0
+      "December": -0.1
     },
     "empirical5Y": {
       "January": 20,
@@ -26052,7 +26052,7 @@
       },
       {
         "year": 2026,
-        "value": 37.72
+        "value": 37.23
       }
     ]
   },
@@ -26072,8 +26072,8 @@
         "September": 6.77,
         "October": -29.51,
         "November": 6.28,
-        "December": 0,
-        "sum": 79.61
+        "December": 48.47,
+        "sum": 128.09
       },
       {
         "year": 2025,
@@ -26248,7 +26248,7 @@
       "September": -1.48,
       "October": -1.71,
       "November": 2.21,
-      "December": 1.6
+      "December": 6
     },
     "empirical10Y": {
       "January": 9.09,
@@ -26262,7 +26262,7 @@
       "September": 27.27,
       "October": 54.55,
       "November": 45.45,
-      "December": 27.27
+      "December": 36.36
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -26282,8 +26282,8 @@
         "September": 6.77,
         "October": -29.51,
         "November": 6.28,
-        "December": 0,
-        "sum": 79.61
+        "December": 48.47,
+        "sum": 128.09
       },
       {
         "year": 2025,
@@ -26362,7 +26362,7 @@
       "September": 1.19,
       "October": -2.68,
       "November": 1.34,
-      "December": -0.45
+      "December": 9.24
     },
     "empirical5Y": {
       "January": 20,
@@ -26376,7 +26376,7 @@
       "September": 40,
       "October": 60,
       "November": 40,
-      "December": 0
+      "December": 20
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -26419,7 +26419,7 @@
       },
       {
         "year": 2026,
-        "value": 306.95
+        "value": 355.42
       }
     ]
   },
@@ -27173,8 +27173,8 @@
         "September": -7.73,
         "October": -9.74,
         "November": -1.18,
-        "December": 0,
-        "sum": 1.13
+        "December": -4.85,
+        "sum": -3.72
       },
       {
         "year": 2025,
@@ -27349,7 +27349,7 @@
       "September": -3.55,
       "October": -0.69,
       "November": 0.32,
-      "December": 1.01
+      "December": 0.57
     },
     "empirical10Y": {
       "January": 9.09,
@@ -27383,8 +27383,8 @@
         "September": -7.73,
         "October": -9.74,
         "November": -1.18,
-        "December": 0,
-        "sum": 1.13
+        "December": -4.85,
+        "sum": -3.72
       },
       {
         "year": 2025,
@@ -27463,7 +27463,7 @@
       "September": -3.36,
       "October": -2.43,
       "November": 6.73,
-      "December": -1.32
+      "December": -2.29
     },
     "empirical5Y": {
       "January": 20,
@@ -27520,7 +27520,7 @@
       },
       {
         "year": 2026,
-        "value": 121.86
+        "value": 117
       }
     ]
   },
@@ -27907,8 +27907,8 @@
         "September": -6.42,
         "October": 1.8,
         "November": 7.28,
-        "December": 0,
-        "sum": 15.41
+        "December": 2.39,
+        "sum": 17.8
       },
       {
         "year": 2025,
@@ -28083,7 +28083,7 @@
       "September": -3.2,
       "October": 1.17,
       "November": 3.21,
-      "December": -0.2
+      "December": 0.02
     },
     "empirical10Y": {
       "January": 0,
@@ -28097,7 +28097,7 @@
       "September": 0,
       "October": 54.55,
       "November": 63.64,
-      "December": 27.27
+      "December": 36.36
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -28117,8 +28117,8 @@
         "September": -6.42,
         "October": 1.8,
         "November": 7.28,
-        "December": 0,
-        "sum": 15.41
+        "December": 2.39,
+        "sum": 17.8
       },
       {
         "year": 2025,
@@ -28197,7 +28197,7 @@
       "September": -5.46,
       "October": 4,
       "November": 5.39,
-      "December": -0.72
+      "December": -0.24
     },
     "empirical5Y": {
       "January": 0,
@@ -28211,7 +28211,7 @@
       "September": 0,
       "October": 60,
       "November": 80,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -28254,7 +28254,7 @@
       },
       {
         "year": 2026,
-        "value": 51.53
+        "value": 53.92
       }
     ]
   },
@@ -29375,8 +29375,8 @@
         "September": -4.33,
         "October": -5.33,
         "November": -8.11,
-        "December": 0,
-        "sum": -15.09
+        "December": -1.86,
+        "sum": -16.95
       },
       {
         "year": 2025,
@@ -29551,7 +29551,7 @@
       "September": -1.94,
       "October": 1.32,
       "November": -0.71,
-      "December": 1.48
+      "December": 1.31
     },
     "empirical10Y": {
       "January": 9.09,
@@ -29585,8 +29585,8 @@
         "September": -4.33,
         "October": -5.33,
         "November": -8.11,
-        "December": 0,
-        "sum": -15.09
+        "December": -1.86,
+        "sum": -16.95
       },
       {
         "year": 2025,
@@ -29665,7 +29665,7 @@
       "September": -2.54,
       "October": 1.47,
       "November": 0.6,
-      "December": 0.12
+      "December": -0.25
     },
     "empirical5Y": {
       "January": 20,
@@ -29722,7 +29722,7 @@
       },
       {
         "year": 2026,
-        "value": 47.41
+        "value": 45.55
       }
     ]
   },
@@ -30476,8 +30476,8 @@
         "September": 2.56,
         "October": -20.05,
         "November": 3.99,
-        "December": 0,
-        "sum": -1.68
+        "December": -4.83,
+        "sum": -6.51
       },
       {
         "year": 2025,
@@ -30652,7 +30652,7 @@
       "September": -2.56,
       "October": 0.8,
       "November": 3.15,
-      "December": 0.42
+      "December": -0.01
     },
     "empirical10Y": {
       "January": 9.09,
@@ -30686,8 +30686,8 @@
         "September": 2.56,
         "October": -20.05,
         "November": 3.99,
-        "December": 0,
-        "sum": -1.68
+        "December": -4.83,
+        "sum": -6.51
       },
       {
         "year": 2025,
@@ -30766,7 +30766,7 @@
       "September": -2.35,
       "October": -1.75,
       "November": 5.88,
-      "December": 2.13
+      "December": 1.16
     },
     "empirical5Y": {
       "January": 20,
@@ -30823,7 +30823,7 @@
       },
       {
         "year": 2026,
-        "value": 176.83
+        "value": 172
       }
     ]
   },
@@ -31210,8 +31210,8 @@
         "September": -6.44,
         "October": 1.16,
         "November": -6.01,
-        "December": 0,
-        "sum": 12.86
+        "December": -2.78,
+        "sum": 10.08
       },
       {
         "year": 2025,
@@ -31386,7 +31386,7 @@
       "September": -2.1,
       "October": 0.04,
       "November": 1.52,
-      "December": -0.15
+      "December": -0.4
     },
     "empirical10Y": {
       "January": 18.18,
@@ -31420,8 +31420,8 @@
         "September": -6.44,
         "October": 1.16,
         "November": -6.01,
-        "December": 0,
-        "sum": 12.86
+        "December": -2.78,
+        "sum": 10.08
       },
       {
         "year": 2025,
@@ -31500,7 +31500,7 @@
       "September": -3.81,
       "October": 0.06,
       "November": 1.33,
-      "December": -1.22
+      "December": -1.78
     },
     "empirical5Y": {
       "January": 40,
@@ -31557,7 +31557,7 @@
       },
       {
         "year": 2026,
-        "value": 55.18
+        "value": 52.4
       }
     ]
   },
@@ -31577,8 +31577,8 @@
         "September": -12.74,
         "October": 20.5,
         "November": 6.35,
-        "December": 0,
-        "sum": 7.01
+        "December": -9.35,
+        "sum": -2.34
       },
       {
         "year": 2025,
@@ -31753,7 +31753,7 @@
       "September": -2.12,
       "October": 0.15,
       "November": 4.14,
-      "December": -1.91
+      "December": -2.76
     },
     "empirical10Y": {
       "January": 9.09,
@@ -31787,8 +31787,8 @@
         "September": -12.74,
         "October": 20.5,
         "November": 6.35,
-        "December": 0,
-        "sum": 7.01
+        "December": -9.35,
+        "sum": -2.34
       },
       {
         "year": 2025,
@@ -31867,7 +31867,7 @@
       "September": -5.35,
       "October": 2.39,
       "November": 5.38,
-      "December": -2.43
+      "December": -4.3
     },
     "empirical5Y": {
       "January": 20,
@@ -31924,7 +31924,7 @@
       },
       {
         "year": 2026,
-        "value": 49.49
+        "value": 40.15
       }
     ]
   },
@@ -32311,8 +32311,8 @@
         "September": -1.05,
         "October": 6.08,
         "November": 2.48,
-        "December": 0,
-        "sum": 16.1
+        "December": -0.05,
+        "sum": 16.05
       },
       {
         "year": 2025,
@@ -32487,7 +32487,7 @@
       "September": -1.93,
       "October": 2.05,
       "November": 4.33,
-      "December": -0.84
+      "December": -0.85
     },
     "empirical10Y": {
       "January": 9.09,
@@ -32521,8 +32521,8 @@
         "September": -1.05,
         "October": 6.08,
         "November": 2.48,
-        "December": 0,
-        "sum": 16.1
+        "December": -0.05,
+        "sum": 16.05
       },
       {
         "year": 2025,
@@ -32601,7 +32601,7 @@
       "September": -3.23,
       "October": 5.36,
       "November": 4.44,
-      "December": -0.12
+      "December": -0.13
     },
     "empirical5Y": {
       "January": 20,
@@ -32658,7 +32658,7 @@
       },
       {
         "year": 2026,
-        "value": 93.91
+        "value": 93.87
       }
     ]
   },
@@ -32678,8 +32678,8 @@
         "September": -2.1,
         "October": 1.79,
         "November": 4.76,
-        "December": 0,
-        "sum": -20.94
+        "December": 1.94,
+        "sum": -19
       },
       {
         "year": 2025,
@@ -32854,7 +32854,7 @@
       "September": -0.19,
       "October": 0.16,
       "November": 0.43,
-      "December": 0
+      "December": 0.18
     },
     "empirical10Y": {
       "January": 0,
@@ -32868,7 +32868,7 @@
       "September": 0,
       "October": 9.09,
       "November": 9.09,
-      "December": 0
+      "December": 9.09
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -32888,8 +32888,8 @@
         "September": -2.1,
         "October": 1.79,
         "November": 4.76,
-        "December": 0,
-        "sum": -20.94
+        "December": 1.94,
+        "sum": -19
       },
       {
         "year": 2025,
@@ -32968,7 +32968,7 @@
       "September": -0.42,
       "October": 0.36,
       "November": 0.95,
-      "December": 0
+      "December": 0.39
     },
     "empirical5Y": {
       "January": 0,
@@ -32982,7 +32982,7 @@
       "September": 0,
       "October": 20,
       "November": 20,
-      "December": 0
+      "December": 20
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -33025,7 +33025,7 @@
       },
       {
         "year": 2026,
-        "value": -20.94
+        "value": -19
       }
     ]
   },
@@ -33412,8 +33412,8 @@
         "September": -4.35,
         "October": -5.29,
         "November": -8.14,
-        "December": 0,
-        "sum": -15.19
+        "December": -1.83,
+        "sum": -17.02
       },
       {
         "year": 2025,
@@ -33588,7 +33588,7 @@
       "September": -2.26,
       "October": 1.04,
       "November": -1.53,
-      "December": 1.48
+      "December": 1.31
     },
     "empirical10Y": {
       "January": 9.09,
@@ -33622,8 +33622,8 @@
         "September": -4.35,
         "October": -5.29,
         "November": -8.14,
-        "December": 0,
-        "sum": -15.19
+        "December": -1.83,
+        "sum": -17.02
       },
       {
         "year": 2025,
@@ -33702,7 +33702,7 @@
       "September": -2.54,
       "October": 1.49,
       "November": 0.61,
-      "December": 0.1
+      "December": -0.27
     },
     "empirical5Y": {
       "January": 20,
@@ -33759,7 +33759,7 @@
       },
       {
         "year": 2026,
-        "value": 54.41
+        "value": 52.58
       }
     ]
   },
@@ -33779,8 +33779,8 @@
         "September": 0.86,
         "October": 1.76,
         "November": 1.19,
-        "December": 0,
-        "sum": 26.94
+        "December": -1.44,
+        "sum": 25.5
       },
       {
         "year": 2025,
@@ -33955,7 +33955,7 @@
       "September": -1.04,
       "October": -1.65,
       "November": 4.36,
-      "December": -1.77
+      "December": -1.9
     },
     "empirical10Y": {
       "January": 9.09,
@@ -33989,8 +33989,8 @@
         "September": 0.86,
         "October": 1.76,
         "November": 1.19,
-        "December": 0,
-        "sum": 26.94
+        "December": -1.44,
+        "sum": 25.5
       },
       {
         "year": 2025,
@@ -34069,7 +34069,7 @@
       "September": -1.92,
       "October": 1.99,
       "November": 4.05,
-      "December": -1.73
+      "December": -2.02
     },
     "empirical5Y": {
       "January": 20,
@@ -34126,7 +34126,7 @@
       },
       {
         "year": 2026,
-        "value": 62.69
+        "value": 61.25
       }
     ]
   },
@@ -34146,8 +34146,8 @@
         "September": 7.4,
         "October": -8.23,
         "November": -25.01,
-        "December": 0,
-        "sum": -28.59
+        "December": -18.47,
+        "sum": -47.06
       },
       {
         "year": 2025,
@@ -34322,7 +34322,7 @@
       "September": 0.67,
       "October": -0.36,
       "November": -0.82,
-      "December": -0.14
+      "December": -1.81
     },
     "empirical10Y": {
       "January": 0,
@@ -34356,8 +34356,8 @@
         "September": 7.4,
         "October": -8.23,
         "November": -25.01,
-        "December": 0,
-        "sum": -28.59
+        "December": -18.47,
+        "sum": -47.06
       },
       {
         "year": 2025,
@@ -34436,7 +34436,7 @@
       "September": 1.48,
       "October": -0.8,
       "November": -1.81,
-      "December": -0.3
+      "December": -3.99
     },
     "empirical5Y": {
       "January": 0,
@@ -34493,7 +34493,7 @@
       },
       {
         "year": 2026,
-        "value": 56.23
+        "value": 37.76
       }
     ]
   },
@@ -34513,8 +34513,8 @@
         "September": -5.33,
         "October": 12.87,
         "November": 5.75,
-        "December": 0,
-        "sum": 12.99
+        "December": 0.91,
+        "sum": 13.9
       },
       {
         "year": 2025,
@@ -34689,7 +34689,7 @@
       "September": -2.78,
       "October": 1.33,
       "November": 4.87,
-      "December": -0.15
+      "December": -0.06
     },
     "empirical10Y": {
       "January": 9.09,
@@ -34703,7 +34703,7 @@
       "September": 9.09,
       "October": 54.55,
       "November": 81.82,
-      "December": 27.27
+      "December": 36.36
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -34723,8 +34723,8 @@
         "September": -5.33,
         "October": 12.87,
         "November": 5.75,
-        "December": 0,
-        "sum": 12.99
+        "December": 0.91,
+        "sum": 13.9
       },
       {
         "year": 2025,
@@ -34803,7 +34803,7 @@
       "September": -4.64,
       "October": 0.08,
       "November": 6.92,
-      "December": -0.73
+      "December": -0.54
     },
     "empirical5Y": {
       "January": 20,
@@ -34817,7 +34817,7 @@
       "September": 0,
       "October": 40,
       "November": 100,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -34860,7 +34860,7 @@
       },
       {
         "year": 2026,
-        "value": 118.03
+        "value": 118.94
       }
     ]
   },
@@ -36348,8 +36348,8 @@
         "September": 38.45,
         "October": -49.49,
         "November": -9.48,
-        "December": 0,
-        "sum": 131.2
+        "December": -7.5,
+        "sum": 123.7
       },
       {
         "year": 2025,
@@ -36524,7 +36524,7 @@
       "September": 3.18,
       "October": -2.73,
       "November": 3,
-      "December": -2.28
+      "December": -2.96
     },
     "empirical10Y": {
       "January": 9.09,
@@ -36558,8 +36558,8 @@
         "September": 38.45,
         "October": -49.49,
         "November": -9.48,
-        "December": 0,
-        "sum": 131.2
+        "December": -7.5,
+        "sum": 123.7
       },
       {
         "year": 2025,
@@ -36638,7 +36638,7 @@
       "September": 3.83,
       "October": -5.6,
       "November": 4.17,
-      "December": -5.34
+      "December": -6.84
     },
     "empirical5Y": {
       "January": 20,
@@ -36695,7 +36695,7 @@
       },
       {
         "year": 2026,
-        "value": 121.22
+        "value": 113.72
       }
     ]
   },
@@ -36715,8 +36715,8 @@
         "September": -21.92,
         "October": 23.65,
         "November": -20.49,
-        "December": 0,
-        "sum": -70.96
+        "December": 2.17,
+        "sum": -68.78
       },
       {
         "year": 2025,
@@ -36891,7 +36891,7 @@
       "September": -4.35,
       "October": 2.64,
       "November": 1.05,
-      "December": -0.14
+      "December": 0.06
     },
     "empirical10Y": {
       "January": 0,
@@ -36905,7 +36905,7 @@
       "September": 0,
       "October": 36.36,
       "November": 63.64,
-      "December": 27.27
+      "December": 36.36
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -36925,8 +36925,8 @@
         "September": -21.92,
         "October": 23.65,
         "November": -20.49,
-        "December": 0,
-        "sum": -70.96
+        "December": 2.17,
+        "sum": -68.78
       },
       {
         "year": 2025,
@@ -37005,7 +37005,7 @@
       "September": -7.27,
       "October": 5.46,
       "November": -2.26,
-      "December": 0.79
+      "December": 1.23
     },
     "empirical5Y": {
       "January": 0,
@@ -37019,7 +37019,7 @@
       "September": 0,
       "October": 40,
       "November": 40,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -37062,7 +37062,7 @@
       },
       {
         "year": 2026,
-        "value": 119.22
+        "value": 121.39
       }
     ]
   },
@@ -37449,8 +37449,8 @@
         "September": 12.24,
         "October": -15.75,
         "November": 7.72,
-        "December": 0,
-        "sum": 12.48
+        "December": -11.2,
+        "sum": 1.29
       },
       {
         "year": 2025,
@@ -37625,7 +37625,7 @@
       "September": -0.56,
       "October": 1.97,
       "November": 0.89,
-      "December": -0.1
+      "December": -1.12
     },
     "empirical10Y": {
       "January": 18.18,
@@ -37659,8 +37659,8 @@
         "September": 12.24,
         "October": -15.75,
         "November": 7.72,
-        "December": 0,
-        "sum": 12.48
+        "December": -11.2,
+        "sum": 1.29
       },
       {
         "year": 2025,
@@ -37739,7 +37739,7 @@
       "September": 2.02,
       "October": -3.8,
       "November": 0.73,
-      "December": -2.38
+      "December": -4.62
     },
     "empirical5Y": {
       "January": 40,
@@ -37796,7 +37796,7 @@
       },
       {
         "year": 2026,
-        "value": 60.57
+        "value": 49.37
       }
     ]
   },
@@ -37816,8 +37816,8 @@
         "September": -6.46,
         "October": 13.02,
         "November": 1.13,
-        "December": 0,
-        "sum": 22.13
+        "December": -4.35,
+        "sum": 17.78
       },
       {
         "year": 2025,
@@ -37992,7 +37992,7 @@
       "September": -2.26,
       "October": 2.99,
       "November": 5.31,
-      "December": -1.47
+      "December": -1.86
     },
     "empirical10Y": {
       "January": 9.09,
@@ -38026,8 +38026,8 @@
         "September": -6.46,
         "October": 13.02,
         "November": 1.13,
-        "December": 0,
-        "sum": 22.13
+        "December": -4.35,
+        "sum": 17.78
       },
       {
         "year": 2025,
@@ -38106,7 +38106,7 @@
       "September": -4.18,
       "October": 4.25,
       "November": 4.61,
-      "December": -1.85
+      "December": -2.72
     },
     "empirical5Y": {
       "January": 20,
@@ -38163,7 +38163,7 @@
       },
       {
         "year": 2026,
-        "value": 118.09
+        "value": 113.73
       }
     ]
   },
@@ -38183,8 +38183,8 @@
         "September": -4.83,
         "October": 0.64,
         "November": -2.85,
-        "December": 0,
-        "sum": 13.65
+        "December": -5.2,
+        "sum": 8.45
       },
       {
         "year": 2025,
@@ -38359,7 +38359,7 @@
       "September": -1.97,
       "October": 0.15,
       "November": 4.2,
-      "December": -1.2
+      "December": -1.67
     },
     "empirical10Y": {
       "January": 9.09,
@@ -38393,8 +38393,8 @@
         "September": -4.83,
         "October": 0.64,
         "November": -2.85,
-        "December": 0,
-        "sum": 13.65
+        "December": -5.2,
+        "sum": 8.45
       },
       {
         "year": 2025,
@@ -38473,7 +38473,7 @@
       "September": -4.5,
       "October": 0.95,
       "November": 3.49,
-      "December": -1.71
+      "December": -2.75
     },
     "empirical5Y": {
       "January": 20,
@@ -38530,7 +38530,7 @@
       },
       {
         "year": 2026,
-        "value": 78.62
+        "value": 73.42
       }
     ]
   },
@@ -38550,8 +38550,8 @@
         "September": -3.42,
         "October": 8.94,
         "November": -10.08,
-        "December": 0,
-        "sum": 35.74
+        "December": -1.85,
+        "sum": 33.89
       },
       {
         "year": 2025,
@@ -38726,7 +38726,7 @@
       "September": -0.5,
       "October": 1.47,
       "November": 1.77,
-      "December": -2.52
+      "December": -2.69
     },
     "empirical10Y": {
       "January": 18.18,
@@ -38760,8 +38760,8 @@
         "September": -3.42,
         "October": 8.94,
         "November": -10.08,
-        "December": 0,
-        "sum": 35.74
+        "December": -1.85,
+        "sum": 33.89
       },
       {
         "year": 2025,
@@ -38840,7 +38840,7 @@
       "September": -2.55,
       "October": 4.26,
       "November": -0.59,
-      "December": -2.38
+      "December": -2.75
     },
     "empirical5Y": {
       "January": 40,
@@ -38897,7 +38897,7 @@
       },
       {
         "year": 2026,
-        "value": 71.68
+        "value": 69.82
       }
     ]
   },
@@ -38917,8 +38917,8 @@
         "September": -7.39,
         "October": 6.54,
         "November": 1.12,
-        "December": 0,
-        "sum": 8.52
+        "December": -0.67,
+        "sum": 7.85
       },
       {
         "year": 2025,
@@ -39093,7 +39093,7 @@
       "September": -4,
       "October": -0.1,
       "November": 2.73,
-      "December": -1.08
+      "December": -1.14
     },
     "empirical10Y": {
       "January": 9.09,
@@ -39127,8 +39127,8 @@
         "September": -7.39,
         "October": 6.54,
         "November": 1.12,
-        "December": 0,
-        "sum": 8.52
+        "December": -0.67,
+        "sum": 7.85
       },
       {
         "year": 2025,
@@ -39207,7 +39207,7 @@
       "September": -6.22,
       "October": -0.27,
       "November": 4.54,
-      "December": -2.16
+      "December": -2.29
     },
     "empirical5Y": {
       "January": 20,
@@ -39264,7 +39264,7 @@
       },
       {
         "year": 2026,
-        "value": 14.74
+        "value": 14.07
       }
     ]
   },
@@ -39284,8 +39284,8 @@
         "September": -4.56,
         "October": -1.39,
         "November": 1.92,
-        "December": 0,
-        "sum": 5.31
+        "December": 2.5,
+        "sum": 7.8
       },
       {
         "year": 2025,
@@ -39460,7 +39460,7 @@
       "September": -4.8,
       "October": -2.38,
       "November": 3.39,
-      "December": -2.64
+      "December": -2.41
     },
     "empirical10Y": {
       "January": 9.09,
@@ -39474,7 +39474,7 @@
       "September": 9.09,
       "October": 36.36,
       "November": 63.64,
-      "December": 18.18
+      "December": 27.27
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -39494,8 +39494,8 @@
         "September": -4.56,
         "October": -1.39,
         "November": 1.92,
-        "December": 0,
-        "sum": 5.31
+        "December": 2.5,
+        "sum": 7.8
       },
       {
         "year": 2025,
@@ -39574,7 +39574,7 @@
       "September": -7.44,
       "October": -8.66,
       "November": 6.69,
-      "December": -2.59
+      "December": -2.09
     },
     "empirical5Y": {
       "January": 20,
@@ -39588,7 +39588,7 @@
       "September": 0,
       "October": 20,
       "November": 60,
-      "December": 0
+      "December": 20
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -39631,7 +39631,7 @@
       },
       {
         "year": 2026,
-        "value": -20.89
+        "value": -18.4
       }
     ]
   },
@@ -39651,8 +39651,8 @@
         "September": -2.25,
         "October": 2.61,
         "November": -0.4,
-        "December": 0,
-        "sum": 28.93
+        "December": -5.34,
+        "sum": 23.58
       },
       {
         "year": 2025,
@@ -39827,7 +39827,7 @@
       "September": -1.52,
       "October": 0.54,
       "November": 1.44,
-      "December": 0.44
+      "December": -0.04
     },
     "empirical10Y": {
       "January": 18.18,
@@ -39861,8 +39861,8 @@
         "September": -2.25,
         "October": 2.61,
         "November": -0.4,
-        "December": 0,
-        "sum": 28.93
+        "December": -5.34,
+        "sum": 23.58
       },
       {
         "year": 2025,
@@ -39941,7 +39941,7 @@
       "September": -0.99,
       "October": 0.78,
       "November": 2.13,
-      "December": -1.27
+      "December": -2.33
     },
     "empirical5Y": {
       "January": 40,
@@ -39998,7 +39998,7 @@
       },
       {
         "year": 2026,
-        "value": 82.3
+        "value": 76.95
       }
     ]
   },
@@ -40018,8 +40018,8 @@
         "September": -7,
         "October": 3.6,
         "November": -5.46,
-        "December": 0,
-        "sum": 2.43
+        "December": -6.05,
+        "sum": -3.61
       },
       {
         "year": 2025,
@@ -40194,7 +40194,7 @@
       "September": -1.17,
       "October": 3.82,
       "November": 5.48,
-      "December": -0.44
+      "December": -0.99
     },
     "empirical10Y": {
       "January": 0,
@@ -40228,8 +40228,8 @@
         "September": -7,
         "October": 3.6,
         "November": -5.46,
-        "December": 0,
-        "sum": 2.43
+        "December": -6.05,
+        "sum": -3.61
       },
       {
         "year": 2025,
@@ -40308,7 +40308,7 @@
       "September": -3.27,
       "October": 4.82,
       "November": 5,
-      "December": -0.2
+      "December": -1.41
     },
     "empirical5Y": {
       "January": 0,
@@ -40365,7 +40365,7 @@
       },
       {
         "year": 2026,
-        "value": 139.61
+        "value": 133.57
       }
     ]
   },
@@ -41486,8 +41486,8 @@
         "September": -3.92,
         "October": 11.13,
         "November": 1.76,
-        "December": 0,
-        "sum": 30.82
+        "December": -2.05,
+        "sum": 28.77
       },
       {
         "year": 2025,
@@ -41662,7 +41662,7 @@
       "September": -2.84,
       "October": 2.1,
       "November": 0.93,
-      "December": 0.84
+      "December": 0.65
     },
     "empirical10Y": {
       "January": 18.18,
@@ -41696,8 +41696,8 @@
         "September": -3.92,
         "October": 11.13,
         "November": 1.76,
-        "December": 0,
-        "sum": 30.82
+        "December": -2.05,
+        "sum": 28.77
       },
       {
         "year": 2025,
@@ -41776,7 +41776,7 @@
       "September": -4.1,
       "October": 2.51,
       "November": 2.48,
-      "December": -1.3
+      "December": -1.71
     },
     "empirical5Y": {
       "January": 40,
@@ -41833,7 +41833,7 @@
       },
       {
         "year": 2026,
-        "value": 75.43
+        "value": 73.38
       }
     ]
   },
@@ -42220,8 +42220,8 @@
         "September": -2.84,
         "October": 10.11,
         "November": 2.12,
-        "December": 0,
-        "sum": 23.33
+        "December": -5.64,
+        "sum": 17.69
       },
       {
         "year": 2025,
@@ -42396,7 +42396,7 @@
       "September": -1.39,
       "October": 1.49,
       "November": 3.16,
-      "December": 0.42
+      "December": -0.09
     },
     "empirical10Y": {
       "January": 9.09,
@@ -42430,8 +42430,8 @@
         "September": -2.84,
         "October": 10.11,
         "November": 2.12,
-        "December": 0,
-        "sum": 23.33
+        "December": -5.64,
+        "sum": 17.69
       },
       {
         "year": 2025,
@@ -42510,7 +42510,7 @@
       "September": -2.13,
       "October": 1.27,
       "November": 3.63,
-      "December": -1.04
+      "December": -2.17
     },
     "empirical5Y": {
       "January": 20,
@@ -42567,7 +42567,7 @@
       },
       {
         "year": 2026,
-        "value": 154.13
+        "value": 148.49
       }
     ]
   },
@@ -42587,8 +42587,8 @@
         "September": 7.79,
         "October": -30.16,
         "November": -31.38,
-        "December": 0,
-        "sum": 92.16
+        "December": 6.18,
+        "sum": 98.33
       },
       {
         "year": 2025,
@@ -42763,7 +42763,7 @@
       "September": -2.27,
       "October": 0.05,
       "November": 4.54,
-      "December": 3.52
+      "December": 4.08
     },
     "empirical10Y": {
       "January": 9.09,
@@ -42777,7 +42777,7 @@
       "September": 18.18,
       "October": 63.64,
       "November": 63.64,
-      "December": 36.36
+      "December": 45.45
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -42797,8 +42797,8 @@
         "September": 7.79,
         "October": -30.16,
         "November": -31.38,
-        "December": 0,
-        "sum": 92.16
+        "December": 6.18,
+        "sum": 98.33
       },
       {
         "year": 2025,
@@ -42877,7 +42877,7 @@
       "September": -4.95,
       "October": -1.96,
       "November": 8.02,
-      "December": 2.66
+      "December": 3.9
     },
     "empirical5Y": {
       "January": 20,
@@ -42891,7 +42891,7 @@
       "September": 20,
       "October": 60,
       "November": 60,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -42934,7 +42934,7 @@
       },
       {
         "year": 2026,
-        "value": 419.89
+        "value": 426.07
       }
     ]
   },
@@ -42954,8 +42954,8 @@
         "September": -9.55,
         "October": 19.07,
         "November": 11.64,
-        "December": 0,
-        "sum": 1.25
+        "December": -9.6,
+        "sum": -8.36
       },
       {
         "year": 2025,
@@ -43130,7 +43130,7 @@
       "September": -1.91,
       "October": -0.89,
       "November": 4.03,
-      "December": -0.4
+      "December": -1.28
     },
     "empirical10Y": {
       "January": 9.09,
@@ -43164,8 +43164,8 @@
         "September": -9.55,
         "October": 19.07,
         "November": 11.64,
-        "December": 0,
-        "sum": 1.25
+        "December": -9.6,
+        "sum": -8.36
       },
       {
         "year": 2025,
@@ -43244,7 +43244,7 @@
       "September": -4.81,
       "October": 0.9,
       "November": 5.85,
-      "December": -2.02
+      "December": -3.94
     },
     "empirical5Y": {
       "January": 20,
@@ -43301,7 +43301,7 @@
       },
       {
         "year": 2026,
-        "value": 69.52
+        "value": 59.91
       }
     ]
   },
@@ -43321,8 +43321,8 @@
         "September": 11.53,
         "October": -31.46,
         "November": -18.54,
-        "December": 0,
-        "sum": 50.11
+        "December": -14.86,
+        "sum": 35.25
       },
       {
         "year": 2025,
@@ -43497,7 +43497,7 @@
       "September": -0.8,
       "October": 0.99,
       "November": 6.89,
-      "December": 0.83
+      "December": -0.52
     },
     "empirical10Y": {
       "January": 9.09,
@@ -43531,8 +43531,8 @@
         "September": 11.53,
         "October": -31.46,
         "November": -18.54,
-        "December": 0,
-        "sum": 50.11
+        "December": -14.86,
+        "sum": 35.25
       },
       {
         "year": 2025,
@@ -43611,7 +43611,7 @@
       "September": -2.66,
       "October": -3.82,
       "November": 3.78,
-      "December": 1.66
+      "December": -1.31
     },
     "empirical5Y": {
       "January": 20,
@@ -43668,7 +43668,7 @@
       },
       {
         "year": 2026,
-        "value": 341.46
+        "value": 326.6
       }
     ]
   },
@@ -43688,8 +43688,8 @@
         "September": -18.52,
         "October": 11.97,
         "November": -5.97,
-        "December": 0,
-        "sum": -66
+        "December": -1.61,
+        "sum": -67.61
       },
       {
         "year": 2025,
@@ -43864,7 +43864,7 @@
       "September": -4.96,
       "October": 2.69,
       "November": 5.71,
-      "December": 0.25
+      "December": 0.1
     },
     "empirical10Y": {
       "January": 0,
@@ -43898,8 +43898,8 @@
         "September": -18.52,
         "October": 11.97,
         "November": -5.97,
-        "December": 0,
-        "sum": -66
+        "December": -1.61,
+        "sum": -67.61
       },
       {
         "year": 2025,
@@ -43978,7 +43978,7 @@
       "September": -5.2,
       "October": 7.63,
       "November": 7.97,
-      "December": 6.62
+      "December": 6.3
     },
     "empirical5Y": {
       "January": 0,
@@ -44035,7 +44035,7 @@
       },
       {
         "year": 2026,
-        "value": 77.46
+        "value": 75.86
       }
     ]
   },
@@ -44422,8 +44422,8 @@
         "September": 8.11,
         "October": -43,
         "November": -15.02,
-        "December": 0,
-        "sum": -8.58
+        "December": -26.04,
+        "sum": -34.62
       },
       {
         "year": 2025,
@@ -44598,7 +44598,7 @@
       "September": -6.66,
       "October": -3.17,
       "November": 29.55,
-      "December": -7.72
+      "December": -10.08
     },
     "empirical10Y": {
       "January": 0,
@@ -44632,8 +44632,8 @@
         "September": 8.11,
         "October": -43,
         "November": -15.02,
-        "December": 0,
-        "sum": -8.58
+        "December": -26.04,
+        "sum": -34.62
       },
       {
         "year": 2025,
@@ -44712,7 +44712,7 @@
       "September": -6.1,
       "October": -5.33,
       "November": -4.35,
-      "December": -11.29
+      "December": -16.5
     },
     "empirical5Y": {
       "January": 0,
@@ -44769,7 +44769,7 @@
       },
       {
         "year": 2026,
-        "value": 549.88
+        "value": 523.84
       }
     ]
   },
@@ -44789,8 +44789,8 @@
         "September": 8.13,
         "October": -2.44,
         "November": -21.83,
-        "December": 0,
-        "sum": 14.65
+        "December": 4.05,
+        "sum": 18.7
       },
       {
         "year": 2025,
@@ -44965,7 +44965,7 @@
       "September": -0.65,
       "October": -3.59,
       "November": 4.82,
-      "December": 0.95
+      "December": 1.32
     },
     "empirical10Y": {
       "January": 9.09,
@@ -44979,7 +44979,7 @@
       "September": 27.27,
       "October": 9.09,
       "November": 54.55,
-      "December": 36.36
+      "December": 45.45
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -44999,8 +44999,8 @@
         "September": 8.13,
         "October": -2.44,
         "November": -21.83,
-        "December": 0,
-        "sum": 14.65
+        "December": 4.05,
+        "sum": 18.7
       },
       {
         "year": 2025,
@@ -45079,7 +45079,7 @@
       "September": -0.31,
       "October": -4.57,
       "November": 0.52,
-      "December": 0.97
+      "December": 1.78
     },
     "empirical5Y": {
       "January": 20,
@@ -45093,7 +45093,7 @@
       "September": 20,
       "October": 0,
       "November": 40,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -45136,7 +45136,7 @@
       },
       {
         "year": 2026,
-        "value": 188.32
+        "value": 192.37
       }
     ]
   },
@@ -45156,8 +45156,8 @@
         "September": -7.38,
         "October": 14.71,
         "November": 2.67,
-        "December": 0,
-        "sum": 21.38
+        "December": -6.09,
+        "sum": 15.29
       },
       {
         "year": 2025,
@@ -45332,7 +45332,7 @@
       "September": -3.01,
       "October": 0.22,
       "November": 1.6,
-      "December": -0.62
+      "December": -1.17
     },
     "empirical10Y": {
       "January": 18.18,
@@ -45366,8 +45366,8 @@
         "September": -7.38,
         "October": 14.71,
         "November": 2.67,
-        "December": 0,
-        "sum": 21.38
+        "December": -6.09,
+        "sum": 15.29
       },
       {
         "year": 2025,
@@ -45446,7 +45446,7 @@
       "September": -4.56,
       "October": 1.3,
       "November": 2.5,
-      "December": -2.82
+      "December": -4.03
     },
     "empirical5Y": {
       "January": 40,
@@ -45503,7 +45503,7 @@
       },
       {
         "year": 2026,
-        "value": 22.93
+        "value": 16.84
       }
     ]
   },
@@ -45523,8 +45523,8 @@
         "September": -9.02,
         "October": -3.03,
         "November": -5.98,
-        "December": 0,
-        "sum": -17.63
+        "December": -3.45,
+        "sum": -21.08
       },
       {
         "year": 2025,
@@ -45699,7 +45699,7 @@
       "September": -2.81,
       "October": -2.71,
       "November": 3.76,
-      "December": -1.66
+      "December": -1.97
     },
     "empirical10Y": {
       "January": 9.09,
@@ -45733,8 +45733,8 @@
         "September": -9.02,
         "October": -3.03,
         "November": -5.98,
-        "December": 0,
-        "sum": -17.63
+        "December": -3.45,
+        "sum": -21.08
       },
       {
         "year": 2025,
@@ -45813,7 +45813,7 @@
       "September": -3.98,
       "October": -0.23,
       "November": 1.86,
-      "December": -3.34
+      "December": -4.03
     },
     "empirical5Y": {
       "January": 20,
@@ -45870,7 +45870,7 @@
       },
       {
         "year": 2026,
-        "value": 206.82
+        "value": 203.37
       }
     ]
   },
@@ -46624,8 +46624,8 @@
         "September": -9.46,
         "October": 15.43,
         "November": -11.34,
-        "December": 0,
-        "sum": 10.27
+        "December": 3.84,
+        "sum": 14.11
       },
       {
         "year": 2025,
@@ -46800,7 +46800,7 @@
       "September": -3.59,
       "October": 0.15,
       "November": 4.32,
-      "December": 0.72
+      "December": 1.07
     },
     "empirical10Y": {
       "January": 9.09,
@@ -46814,7 +46814,7 @@
       "September": 0,
       "October": 36.36,
       "November": 72.73,
-      "December": 36.36
+      "December": 45.45
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -46834,8 +46834,8 @@
         "September": -9.46,
         "October": 15.43,
         "November": -11.34,
-        "December": 0,
-        "sum": 10.27
+        "December": 3.84,
+        "sum": 14.11
       },
       {
         "year": 2025,
@@ -46914,7 +46914,7 @@
       "September": -3.94,
       "October": 3.94,
       "November": 4.43,
-      "December": -0.66
+      "December": 0.11
     },
     "empirical5Y": {
       "January": 20,
@@ -46928,7 +46928,7 @@
       "September": 0,
       "October": 60,
       "November": 80,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -46971,7 +46971,7 @@
       },
       {
         "year": 2026,
-        "value": 141.84
+        "value": 145.67
       }
     ]
   },
@@ -46991,8 +46991,8 @@
         "September": -2.94,
         "October": 14.36,
         "November": -2.55,
-        "December": 0,
-        "sum": 24.94
+        "December": -0.13,
+        "sum": 24.81
       },
       {
         "year": 2025,
@@ -47167,7 +47167,7 @@
       "September": -4.17,
       "October": 2.68,
       "November": 1.58,
-      "December": -0.85
+      "December": -0.86
     },
     "empirical10Y": {
       "January": 18.18,
@@ -47201,8 +47201,8 @@
         "September": -2.94,
         "October": 14.36,
         "November": -2.55,
-        "December": 0,
-        "sum": 24.94
+        "December": -0.13,
+        "sum": 24.81
       },
       {
         "year": 2025,
@@ -47281,7 +47281,7 @@
       "September": -3.93,
       "October": 3.02,
       "November": 2.39,
-      "December": -2.3
+      "December": -2.33
     },
     "empirical5Y": {
       "January": 40,
@@ -47338,7 +47338,7 @@
       },
       {
         "year": 2026,
-        "value": 38.47
+        "value": 38.34
       }
     ]
   },
@@ -47725,8 +47725,8 @@
         "September": -3.27,
         "October": 2.52,
         "November": -4.48,
-        "December": 0,
-        "sum": 27.42
+        "December": -3.81,
+        "sum": 23.61
       },
       {
         "year": 2025,
@@ -47901,7 +47901,7 @@
       "September": -1.16,
       "October": -0.33,
       "November": 2.04,
-      "December": 0.07
+      "December": -0.27
     },
     "empirical10Y": {
       "January": 18.18,
@@ -47935,8 +47935,8 @@
         "September": -3.27,
         "October": 2.52,
         "November": -4.48,
-        "December": 0,
-        "sum": 27.42
+        "December": -3.81,
+        "sum": 23.61
       },
       {
         "year": 2025,
@@ -48015,7 +48015,7 @@
       "September": -1.84,
       "October": 1.96,
       "November": 4.3,
-      "December": -0.34
+      "December": -1.1
     },
     "empirical5Y": {
       "January": 40,
@@ -48072,7 +48072,7 @@
       },
       {
         "year": 2026,
-        "value": 77.32
+        "value": 73.51
       }
     ]
   },
@@ -48092,8 +48092,8 @@
         "September": 37.3,
         "October": 18.34,
         "November": 8.76,
-        "December": 0,
-        "sum": 295.84
+        "December": 5.38,
+        "sum": 301.22
       },
       {
         "year": 2025,
@@ -48268,7 +48268,7 @@
       "September": 2.71,
       "October": -0.09,
       "November": 13.19,
-      "December": -4.93
+      "December": -4.44
     },
     "empirical10Y": {
       "January": 9.09,
@@ -48282,7 +48282,7 @@
       "September": 27.27,
       "October": 36.36,
       "November": 54.55,
-      "December": 9.09
+      "December": 18.18
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -48302,8 +48302,8 @@
         "September": 37.3,
         "October": 18.34,
         "November": 8.76,
-        "December": 0,
-        "sum": 295.84
+        "December": 5.38,
+        "sum": 301.22
       },
       {
         "year": 2025,
@@ -48382,7 +48382,7 @@
       "September": 3.59,
       "October": 0.59,
       "November": -0.45,
-      "December": 2.74
+      "December": 3.81
     },
     "empirical5Y": {
       "January": 20,
@@ -48396,7 +48396,7 @@
       "September": 20,
       "October": 60,
       "November": 60,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -48439,7 +48439,7 @@
       },
       {
         "year": 2026,
-        "value": 479.89
+        "value": 485.27
       }
     ]
   },
@@ -48459,8 +48459,8 @@
         "September": 28.81,
         "October": -35.34,
         "November": -24.34,
-        "December": 0,
-        "sum": 120.77
+        "December": 4.03,
+        "sum": 124.79
       },
       {
         "year": 2025,
@@ -48635,7 +48635,7 @@
       "September": 2.28,
       "October": -4.12,
       "November": 7.15,
-      "December": 2.62
+      "December": 2.98
     },
     "empirical10Y": {
       "January": 0,
@@ -48649,7 +48649,7 @@
       "September": 36.36,
       "October": 36.36,
       "November": 72.73,
-      "December": 36.36
+      "December": 45.45
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -48669,8 +48669,8 @@
         "September": 28.81,
         "October": -35.34,
         "November": -24.34,
-        "December": 0,
-        "sum": 120.77
+        "December": 4.03,
+        "sum": 124.79
       },
       {
         "year": 2025,
@@ -48749,7 +48749,7 @@
       "September": 3.19,
       "October": -6.36,
       "November": 4.13,
-      "December": 1.75
+      "December": 2.56
     },
     "empirical5Y": {
       "January": 0,
@@ -48763,7 +48763,7 @@
       "September": 20,
       "October": 40,
       "November": 60,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -48806,7 +48806,7 @@
       },
       {
         "year": 2026,
-        "value": 355.84
+        "value": 359.87
       }
     ]
   },
@@ -48826,8 +48826,8 @@
         "September": 3.09,
         "October": -2.45,
         "November": -7.03,
-        "December": 0,
-        "sum": -2.57
+        "December": -5.57,
+        "sum": -8.14
       },
       {
         "year": 2025,
@@ -49002,7 +49002,7 @@
       "September": -2.05,
       "October": 1.95,
       "November": 2.28,
-      "December": -0.29
+      "December": -0.8
     },
     "empirical10Y": {
       "January": 0,
@@ -49036,8 +49036,8 @@
         "September": 3.09,
         "October": -2.45,
         "November": -7.03,
-        "December": 0,
-        "sum": -2.57
+        "December": -5.57,
+        "sum": -8.14
       },
       {
         "year": 2025,
@@ -49116,7 +49116,7 @@
       "September": -1.96,
       "October": -0.3,
       "November": 2.45,
-      "December": -0.2
+      "December": -1.32
     },
     "empirical5Y": {
       "January": 0,
@@ -49173,7 +49173,7 @@
       },
       {
         "year": 2026,
-        "value": 186.86
+        "value": 181.29
       }
     ]
   },
@@ -49193,8 +49193,8 @@
         "September": 19.57,
         "October": -14.99,
         "November": -39.84,
-        "December": 0,
-        "sum": -21.59
+        "December": -24.64,
+        "sum": -46.23
       },
       {
         "year": 2025,
@@ -49369,7 +49369,7 @@
       "September": -0.42,
       "October": 9.19,
       "November": 6.62,
-      "December": -4.55
+      "December": -6.79
     },
     "empirical10Y": {
       "January": 0,
@@ -49403,8 +49403,8 @@
         "September": 19.57,
         "October": -14.99,
         "November": -39.84,
-        "December": 0,
-        "sum": -21.59
+        "December": -24.64,
+        "sum": -46.23
       },
       {
         "year": 2025,
@@ -49483,7 +49483,7 @@
       "September": 1.65,
       "October": 11.67,
       "November": -6.43,
-      "December": -7.22
+      "December": -12.15
     },
     "empirical5Y": {
       "January": 0,
@@ -49540,7 +49540,7 @@
       },
       {
         "year": 2026,
-        "value": 358.46
+        "value": 333.82
       }
     ]
   },
@@ -49927,8 +49927,8 @@
         "September": 13.17,
         "October": -20.92,
         "November": -22.47,
-        "December": 0,
-        "sum": 165.26
+        "December": -3.89,
+        "sum": 161.36
       },
       {
         "year": 2025,
@@ -50103,7 +50103,7 @@
       "September": 2.8,
       "October": 1.81,
       "November": 4.78,
-      "December": 2.18
+      "December": 1.82
     },
     "empirical10Y": {
       "January": 9.09,
@@ -50137,8 +50137,8 @@
         "September": 13.17,
         "October": -20.92,
         "November": -22.47,
-        "December": 0,
-        "sum": 165.26
+        "December": -3.89,
+        "sum": 161.36
       },
       {
         "year": 2025,
@@ -50217,7 +50217,7 @@
       "September": 0.13,
       "October": 2.93,
       "November": -0.57,
-      "December": 1.82
+      "December": 1.04
     },
     "empirical5Y": {
       "January": 20,
@@ -50274,7 +50274,7 @@
       },
       {
         "year": 2026,
-        "value": 466.53
+        "value": 462.63
       }
     ]
   },
@@ -50294,8 +50294,8 @@
         "September": 17.99,
         "October": -40.13,
         "November": -38.32,
-        "December": 0,
-        "sum": 86.94
+        "December": -12.28,
+        "sum": 74.66
       },
       {
         "year": 2025,
@@ -50470,7 +50470,7 @@
       "September": 1.64,
       "October": -2.09,
       "November": -4.08,
-      "December": -0.22
+      "December": -1.34
     },
     "empirical10Y": {
       "January": 9.09,
@@ -50504,8 +50504,8 @@
         "September": 17.99,
         "October": -40.13,
         "November": -38.32,
-        "December": 0,
-        "sum": 86.94
+        "December": -12.28,
+        "sum": 74.66
       },
       {
         "year": 2025,
@@ -50584,7 +50584,7 @@
       "September": 3.6,
       "October": -4.61,
       "November": -8.98,
-      "December": -0.48
+      "December": -2.94
     },
     "empirical5Y": {
       "January": 20,
@@ -50641,7 +50641,7 @@
       },
       {
         "year": 2026,
-        "value": 160.52
+        "value": 148.24
       }
     ]
   },
@@ -50661,8 +50661,8 @@
         "September": -13.21,
         "October": -10.19,
         "November": -1,
-        "December": 0,
-        "sum": -37.89
+        "December": 2.13,
+        "sum": -35.76
       },
       {
         "year": 2025,
@@ -50837,7 +50837,7 @@
       "September": -1.54,
       "October": 4.93,
       "November": 1.59,
-      "December": -1.34
+      "December": -1.15
     },
     "empirical10Y": {
       "January": 0,
@@ -50851,7 +50851,7 @@
       "September": 36.36,
       "October": 63.64,
       "November": 45.45,
-      "December": 27.27
+      "December": 36.36
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -50871,8 +50871,8 @@
         "September": -13.21,
         "October": -10.19,
         "November": -1,
-        "December": 0,
-        "sum": -37.89
+        "December": 2.13,
+        "sum": -35.76
       },
       {
         "year": 2025,
@@ -50951,7 +50951,7 @@
       "September": -3.93,
       "October": 4.54,
       "November": 6.37,
-      "December": -2.31
+      "December": -1.88
     },
     "empirical5Y": {
       "January": 0,
@@ -50965,7 +50965,7 @@
       "September": 20,
       "October": 60,
       "November": 60,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -51008,7 +51008,7 @@
       },
       {
         "year": 2026,
-        "value": 137.59
+        "value": 139.72
       }
     ]
   },
@@ -51028,8 +51028,8 @@
         "September": -7.72,
         "October": 10.35,
         "November": -7,
-        "December": 0,
-        "sum": -39.65
+        "December": -8.8,
+        "sum": -48.45
       },
       {
         "year": 2025,
@@ -51204,7 +51204,7 @@
       "September": -4.28,
       "October": -0.2,
       "November": 3.78,
-      "December": 0.19
+      "December": -0.61
     },
     "empirical10Y": {
       "January": 0,
@@ -51238,8 +51238,8 @@
         "September": -7.72,
         "October": 10.35,
         "November": -7,
-        "December": 0,
-        "sum": -39.65
+        "December": -8.8,
+        "sum": -48.45
       },
       {
         "year": 2025,
@@ -51318,7 +51318,7 @@
       "September": -7.28,
       "October": 0.64,
       "November": 3.77,
-      "December": -0.6
+      "December": -2.36
     },
     "empirical5Y": {
       "January": 0,
@@ -51375,7 +51375,7 @@
       },
       {
         "year": 2026,
-        "value": -61.75
+        "value": -70.55
       }
     ]
   },
@@ -51395,8 +51395,8 @@
         "September": -7.57,
         "October": 0.65,
         "November": -2.65,
-        "December": 0,
-        "sum": 15.15
+        "December": -2.67,
+        "sum": 12.48
       },
       {
         "year": 2025,
@@ -51571,7 +51571,7 @@
       "September": -0.77,
       "October": -1.69,
       "November": 0.69,
-      "December": 0.01
+      "December": -0.24
     },
     "empirical10Y": {
       "January": 9.09,
@@ -51605,8 +51605,8 @@
         "September": -7.57,
         "October": 0.65,
         "November": -2.65,
-        "December": 0,
-        "sum": 15.15
+        "December": -2.67,
+        "sum": 12.48
       },
       {
         "year": 2025,
@@ -51685,7 +51685,7 @@
       "September": -4.2,
       "October": -4.23,
       "November": 0.05,
-      "December": 0.29
+      "December": -0.24
     },
     "empirical5Y": {
       "January": 20,
@@ -51742,7 +51742,7 @@
       },
       {
         "year": 2026,
-        "value": 35.46
+        "value": 32.79
       }
     ]
   },
@@ -51762,8 +51762,8 @@
         "September": 5.37,
         "October": -12.14,
         "November": -26.49,
-        "December": 0,
-        "sum": -6.76
+        "December": -14.13,
+        "sum": -20.89
       },
       {
         "year": 2025,
@@ -51938,7 +51938,7 @@
       "September": -0.89,
       "October": 2.87,
       "November": 3.63,
-      "December": -2.29
+      "December": -3.58
     },
     "empirical10Y": {
       "January": 0,
@@ -51972,8 +51972,8 @@
         "September": 5.37,
         "October": -12.14,
         "November": -26.49,
-        "December": 0,
-        "sum": -6.76
+        "December": -14.13,
+        "sum": -20.89
       },
       {
         "year": 2025,
@@ -52052,7 +52052,7 @@
       "September": -3.84,
       "October": 1.63,
       "November": -0.04,
-      "December": 0.69
+      "December": -2.14
     },
     "empirical5Y": {
       "January": 0,
@@ -52109,7 +52109,7 @@
       },
       {
         "year": 2026,
-        "value": 525.98
+        "value": 511.85
       }
     ]
   },
@@ -52496,8 +52496,8 @@
         "September": -11.69,
         "October": 6.14,
         "November": 4.78,
-        "December": 0,
-        "sum": 7.46
+        "December": -2.96,
+        "sum": 4.49
       },
       {
         "year": 2025,
@@ -52672,7 +52672,7 @@
       "September": -4.46,
       "October": -0.08,
       "November": 0.98,
-      "December": -0.61
+      "December": -0.88
     },
     "empirical10Y": {
       "January": 9.09,
@@ -52706,8 +52706,8 @@
         "September": -11.69,
         "October": 6.14,
         "November": 4.78,
-        "December": 0,
-        "sum": 7.46
+        "December": -2.96,
+        "sum": 4.49
       },
       {
         "year": 2025,
@@ -52786,7 +52786,7 @@
       "September": -7.81,
       "October": -0.67,
       "November": 2.78,
-      "December": -1.77
+      "December": -2.36
     },
     "empirical5Y": {
       "January": 20,
@@ -52843,7 +52843,7 @@
       },
       {
         "year": 2026,
-        "value": -6.44
+        "value": -9.4
       }
     ]
   },
@@ -52863,8 +52863,8 @@
         "September": -12.97,
         "October": 1.88,
         "November": 0.93,
-        "December": 0,
-        "sum": 28.98
+        "December": -3.6,
+        "sum": 25.38
       },
       {
         "year": 2025,
@@ -53039,7 +53039,7 @@
       "September": -3.06,
       "October": 3.49,
       "November": 5.55,
-      "December": -2.17
+      "December": -2.49
     },
     "empirical10Y": {
       "January": 9.09,
@@ -53073,8 +53073,8 @@
         "September": -12.97,
         "October": 1.88,
         "November": 0.93,
-        "December": 0,
-        "sum": 28.98
+        "December": -3.6,
+        "sum": 25.38
       },
       {
         "year": 2025,
@@ -53153,7 +53153,7 @@
       "September": -5.5,
       "October": 1.35,
       "November": 4.97,
-      "December": -1.43
+      "December": -2.15
     },
     "empirical5Y": {
       "January": 20,
@@ -53210,7 +53210,7 @@
       },
       {
         "year": 2026,
-        "value": 228.77
+        "value": 225.17
       }
     ]
   },
@@ -53230,8 +53230,8 @@
         "September": -6.44,
         "October": -14.6,
         "November": -12.27,
-        "December": 0,
-        "sum": -37.19
+        "December": -0.36,
+        "sum": -37.55
       },
       {
         "year": 2025,
@@ -53406,7 +53406,7 @@
       "September": -3.77,
       "October": 0.19,
       "November": -1.33,
-      "December": -1.91
+      "December": -1.95
     },
     "empirical10Y": {
       "January": 0,
@@ -53440,8 +53440,8 @@
         "September": -6.44,
         "October": -14.6,
         "November": -12.27,
-        "December": 0,
-        "sum": -37.19
+        "December": -0.36,
+        "sum": -37.55
       },
       {
         "year": 2025,
@@ -53520,7 +53520,7 @@
       "September": -7.17,
       "October": 0.78,
       "November": -2.46,
-      "December": -2.57
+      "December": -2.64
     },
     "empirical5Y": {
       "January": 0,
@@ -53577,7 +53577,7 @@
       },
       {
         "year": 2026,
-        "value": 112.13
+        "value": 111.77
       }
     ]
   },
@@ -53597,8 +53597,8 @@
         "September": -4.28,
         "October": 6.31,
         "November": 6.41,
-        "December": 0,
-        "sum": 5.28
+        "December": -5.05,
+        "sum": 0.23
       },
       {
         "year": 2025,
@@ -53773,7 +53773,7 @@
       "September": 0.14,
       "October": 0.36,
       "November": 5.46,
-      "December": -0.56
+      "December": -1.02
     },
     "empirical10Y": {
       "January": 9.09,
@@ -53807,8 +53807,8 @@
         "September": -4.28,
         "October": 6.31,
         "November": 6.41,
-        "December": 0,
-        "sum": 5.28
+        "December": -5.05,
+        "sum": 0.23
       },
       {
         "year": 2025,
@@ -53887,7 +53887,7 @@
       "September": -1.73,
       "October": 2.9,
       "November": 6.21,
-      "December": -2.92
+      "December": -3.93
     },
     "empirical5Y": {
       "January": 20,
@@ -53944,7 +53944,7 @@
       },
       {
         "year": 2026,
-        "value": 183.12
+        "value": 178.06
       }
     ]
   },
@@ -53964,8 +53964,8 @@
         "September": -9.46,
         "October": 9.01,
         "November": -12.06,
-        "December": 0,
-        "sum": 35.69
+        "December": -5.5,
+        "sum": 30.19
       },
       {
         "year": 2025,
@@ -54140,7 +54140,7 @@
       "September": -2.28,
       "October": -0.95,
       "November": 3.89,
-      "December": -0.86
+      "December": -1.36
     },
     "empirical10Y": {
       "January": 18.18,
@@ -54174,8 +54174,8 @@
         "September": -9.46,
         "October": 9.01,
         "November": -12.06,
-        "December": 0,
-        "sum": 35.69
+        "December": -5.5,
+        "sum": 30.19
       },
       {
         "year": 2025,
@@ -54254,7 +54254,7 @@
       "September": -4.57,
       "October": 0.53,
       "November": -4,
-      "December": -0.83
+      "December": -1.93
     },
     "empirical5Y": {
       "January": 40,
@@ -54311,7 +54311,7 @@
       },
       {
         "year": 2026,
-        "value": 119.74
+        "value": 114.25
       }
     ]
   },
@@ -54331,8 +54331,8 @@
         "September": -8.98,
         "October": -14.22,
         "November": -10.15,
-        "December": 0,
-        "sum": -28.99
+        "December": -8.05,
+        "sum": -37.04
       },
       {
         "year": 2025,
@@ -54507,7 +54507,7 @@
       "September": -4.52,
       "October": -0.85,
       "November": 0.51,
-      "December": 4.2
+      "December": 3.47
     },
     "empirical10Y": {
       "January": 9.09,
@@ -54541,8 +54541,8 @@
         "September": -8.98,
         "October": -14.22,
         "November": -10.15,
-        "December": 0,
-        "sum": -28.99
+        "December": -8.05,
+        "sum": -37.04
       },
       {
         "year": 2025,
@@ -54621,7 +54621,7 @@
       "September": -3.72,
       "October": -2.88,
       "November": 3.19,
-      "December": 0.66
+      "December": -0.95
     },
     "empirical5Y": {
       "January": 20,
@@ -54678,7 +54678,7 @@
       },
       {
         "year": 2026,
-        "value": 181.07
+        "value": 173.02
       }
     ]
   },
@@ -54698,8 +54698,8 @@
         "September": 6.06,
         "October": -11.18,
         "November": 9.75,
-        "December": 0,
-        "sum": 97.79
+        "December": 30.35,
+        "sum": 128.14
       },
       {
         "year": 2025,
@@ -54874,7 +54874,7 @@
       "September": 1.07,
       "October": -0.49,
       "November": 3.58,
-      "December": 1.77
+      "December": 4.53
     },
     "empirical10Y": {
       "January": 0,
@@ -54888,7 +54888,7 @@
       "September": 27.27,
       "October": 63.64,
       "November": 45.45,
-      "December": 36.36
+      "December": 45.45
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -54908,8 +54908,8 @@
         "September": 6.06,
         "October": -11.18,
         "November": 9.75,
-        "December": 0,
-        "sum": 97.79
+        "December": 30.35,
+        "sum": 128.14
       },
       {
         "year": 2025,
@@ -54988,7 +54988,7 @@
       "September": -1.4,
       "October": 2.01,
       "November": 4.38,
-      "December": -1.91
+      "December": 4.16
     },
     "empirical5Y": {
       "January": 0,
@@ -55002,7 +55002,7 @@
       "September": 20,
       "October": 80,
       "November": 60,
-      "December": 0
+      "December": 20
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -55045,7 +55045,7 @@
       },
       {
         "year": 2026,
-        "value": 271.45
+        "value": 301.79
       }
     ]
   },
@@ -55065,8 +55065,8 @@
         "September": -22.65,
         "October": 16.29,
         "November": 2.3,
-        "December": 0,
-        "sum": 10.97
+        "December": -0.68,
+        "sum": 10.29
       },
       {
         "year": 2025,
@@ -55241,7 +55241,7 @@
       "September": -3.28,
       "October": 1.25,
       "November": 4.25,
-      "December": -0.05
+      "December": -0.12
     },
     "empirical10Y": {
       "January": 0,
@@ -55275,8 +55275,8 @@
         "September": -22.65,
         "October": 16.29,
         "November": 2.3,
-        "December": 0,
-        "sum": 10.97
+        "December": -0.68,
+        "sum": 10.29
       },
       {
         "year": 2025,
@@ -55355,7 +55355,7 @@
       "September": -7.75,
       "October": 2.19,
       "November": 3.47,
-      "December": -0.6
+      "December": -0.73
     },
     "empirical5Y": {
       "January": 0,
@@ -55412,7 +55412,7 @@
       },
       {
         "year": 2026,
-        "value": 120.41
+        "value": 119.73
       }
     ]
   },
@@ -55432,8 +55432,8 @@
         "September": -11.44,
         "October": -6.32,
         "November": 4.57,
-        "December": 0,
-        "sum": 3
+        "December": -2.33,
+        "sum": 0.67
       },
       {
         "year": 2025,
@@ -55608,7 +55608,7 @@
       "September": -0.95,
       "October": 1.3,
       "November": 5.41,
-      "December": -1.49
+      "December": -1.71
     },
     "empirical10Y": {
       "January": 18.18,
@@ -55642,8 +55642,8 @@
         "September": -11.44,
         "October": -6.32,
         "November": 4.57,
-        "December": 0,
-        "sum": 3
+        "December": -2.33,
+        "sum": 0.67
       },
       {
         "year": 2025,
@@ -55722,7 +55722,7 @@
       "September": -2.58,
       "October": 2.22,
       "November": 8.45,
-      "December": -1.16
+      "December": -1.62
     },
     "empirical5Y": {
       "January": 40,
@@ -55779,7 +55779,7 @@
       },
       {
         "year": 2026,
-        "value": 85.96
+        "value": 83.62
       }
     ]
   },
@@ -55799,8 +55799,8 @@
         "September": -6.33,
         "October": 4.26,
         "November": 8.92,
-        "December": 0,
-        "sum": -18.98
+        "December": -1.53,
+        "sum": -20.51
       },
       {
         "year": 2025,
@@ -55975,7 +55975,7 @@
       "September": -3.93,
       "October": 0.54,
       "November": 9.41,
-      "December": 0.68
+      "December": 0.54
     },
     "empirical10Y": {
       "January": 9.09,
@@ -56009,8 +56009,8 @@
         "September": -6.33,
         "October": 4.26,
         "November": 8.92,
-        "December": 0,
-        "sum": -18.98
+        "December": -1.53,
+        "sum": -20.51
       },
       {
         "year": 2025,
@@ -56089,7 +56089,7 @@
       "September": -3.31,
       "October": -2.66,
       "November": 12.48,
-      "December": -0.5
+      "December": -0.8
     },
     "empirical5Y": {
       "January": 20,
@@ -56146,7 +56146,7 @@
       },
       {
         "year": 2026,
-        "value": 137.21
+        "value": 135.68
       }
     ]
   },
@@ -56166,8 +56166,8 @@
         "September": -10.25,
         "October": 10.62,
         "November": 2.83,
-        "December": 0,
-        "sum": 0.07
+        "December": -1.78,
+        "sum": -1.72
       },
       {
         "year": 2025,
@@ -56342,7 +56342,7 @@
       "September": -2.6,
       "October": 1.97,
       "November": 1.96,
-      "December": -0.86
+      "December": -1.02
     },
     "empirical10Y": {
       "January": 18.18,
@@ -56376,8 +56376,8 @@
         "September": -10.25,
         "October": 10.62,
         "November": 2.83,
-        "December": 0,
-        "sum": 0.07
+        "December": -1.78,
+        "sum": -1.72
       },
       {
         "year": 2025,
@@ -56456,7 +56456,7 @@
       "September": -4.02,
       "October": 3.79,
       "November": 1.77,
-      "December": -2.07
+      "December": -2.42
     },
     "empirical5Y": {
       "January": 40,
@@ -56513,7 +56513,7 @@
       },
       {
         "year": 2026,
-        "value": 48.11
+        "value": 46.33
       }
     ]
   },
@@ -56533,8 +56533,8 @@
         "September": -1.04,
         "October": 7.8,
         "November": -6.11,
-        "December": 0,
-        "sum": 12.9
+        "December": -7.59,
+        "sum": 5.31
       },
       {
         "year": 2025,
@@ -56709,7 +56709,7 @@
       "September": -1.35,
       "October": -0.35,
       "November": 3.56,
-      "December": -0.04
+      "December": -0.73
     },
     "empirical10Y": {
       "January": 9.09,
@@ -56743,8 +56743,8 @@
         "September": -1.04,
         "October": 7.8,
         "November": -6.11,
-        "December": 0,
-        "sum": 12.9
+        "December": -7.59,
+        "sum": 5.31
       },
       {
         "year": 2025,
@@ -56823,7 +56823,7 @@
       "September": -1.77,
       "October": -0.3,
       "November": -1.71,
-      "December": -0.31
+      "December": -1.83
     },
     "empirical5Y": {
       "January": 20,
@@ -56880,7 +56880,7 @@
       },
       {
         "year": 2026,
-        "value": 51.08
+        "value": 43.49
       }
     ]
   },
@@ -56900,8 +56900,8 @@
         "September": -0.33,
         "October": 13.15,
         "November": 6.61,
-        "December": 0,
-        "sum": 19.94
+        "December": 0.2,
+        "sum": 20.15
       },
       {
         "year": 2025,
@@ -57076,7 +57076,7 @@
       "September": -1.27,
       "October": 1.39,
       "November": 2.86,
-      "December": 0.25
+      "December": 0.27
     },
     "empirical10Y": {
       "January": 9.09,
@@ -57090,7 +57090,7 @@
       "September": 18.18,
       "October": 54.55,
       "November": 72.73,
-      "December": 18.18
+      "December": 27.27
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -57110,8 +57110,8 @@
         "September": -0.33,
         "October": 13.15,
         "November": 6.61,
-        "December": 0,
-        "sum": 19.94
+        "December": 0.2,
+        "sum": 20.15
       },
       {
         "year": 2025,
@@ -57190,7 +57190,7 @@
       "September": -3,
       "October": 3.16,
       "November": 5.23,
-      "December": -1.93
+      "December": -1.89
     },
     "empirical5Y": {
       "January": 20,
@@ -57204,7 +57204,7 @@
       "September": 0,
       "October": 60,
       "November": 80,
-      "December": 0
+      "December": 20
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -57247,7 +57247,7 @@
       },
       {
         "year": 2026,
-        "value": 86.69
+        "value": 86.9
       }
     ]
   },
@@ -57267,8 +57267,8 @@
         "September": -5.07,
         "October": -4.63,
         "November": -8.58,
-        "December": 0,
-        "sum": -16.06
+        "December": -1.43,
+        "sum": -17.49
       },
       {
         "year": 2025,
@@ -57443,7 +57443,7 @@
       "September": -2.47,
       "October": 1.29,
       "November": -1.98,
-      "December": 1.59
+      "December": 1.46
     },
     "empirical10Y": {
       "January": 18.18,
@@ -57477,8 +57477,8 @@
         "September": -5.07,
         "October": -4.63,
         "November": -8.58,
-        "December": 0,
-        "sum": -16.06
+        "December": -1.43,
+        "sum": -17.49
       },
       {
         "year": 2025,
@@ -57557,7 +57557,7 @@
       "September": -3.15,
       "October": 1.83,
       "November": 0.35,
-      "December": 0.1
+      "December": -0.19
     },
     "empirical5Y": {
       "January": 40,
@@ -57614,7 +57614,7 @@
       },
       {
         "year": 2026,
-        "value": 48.19
+        "value": 46.76
       }
     ]
   },
@@ -58001,8 +58001,8 @@
         "September": 2.22,
         "October": -6.18,
         "November": -9.72,
-        "December": 0,
-        "sum": -2.77
+        "December": 23.31,
+        "sum": 20.54
       },
       {
         "year": 2025,
@@ -58177,7 +58177,7 @@
       "September": 0.42,
       "October": 3.16,
       "November": 17.57,
-      "December": -0.69
+      "December": 1.43
     },
     "empirical10Y": {
       "January": 0,
@@ -58191,7 +58191,7 @@
       "September": 27.27,
       "October": 45.45,
       "November": 27.27,
-      "December": 18.18
+      "December": 27.27
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -58211,8 +58211,8 @@
         "September": 2.22,
         "October": -6.18,
         "November": -9.72,
-        "December": 0,
-        "sum": -2.77
+        "December": 23.31,
+        "sum": 20.54
       },
       {
         "year": 2025,
@@ -58291,7 +58291,7 @@
       "September": 2.76,
       "October": 3.25,
       "November": 9.84,
-      "December": 3.97
+      "December": 8.64
     },
     "empirical5Y": {
       "January": 0,
@@ -58305,7 +58305,7 @@
       "September": 60,
       "October": 60,
       "November": 40,
-      "December": 40
+      "December": 60
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -58348,7 +58348,7 @@
       },
       {
         "year": 2026,
-        "value": 381.04
+        "value": 404.35
       }
     ]
   },
@@ -58368,8 +58368,8 @@
         "September": 0.25,
         "October": 7.86,
         "November": -12.85,
-        "December": 0,
-        "sum": 9.97
+        "December": 0.24,
+        "sum": 10.21
       },
       {
         "year": 2025,
@@ -58544,7 +58544,7 @@
       "September": -3.6,
       "October": 1.24,
       "November": -0.78,
-      "December": -0.81
+      "December": -0.79
     },
     "empirical10Y": {
       "January": 18.18,
@@ -58558,7 +58558,7 @@
       "September": 9.09,
       "October": 45.45,
       "November": 45.45,
-      "December": 36.36
+      "December": 45.45
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -58578,8 +58578,8 @@
         "September": 0.25,
         "October": 7.86,
         "November": -12.85,
-        "December": 0,
-        "sum": 9.97
+        "December": 0.24,
+        "sum": 10.21
       },
       {
         "year": 2025,
@@ -58658,7 +58658,7 @@
       "September": -3.66,
       "October": 2.28,
       "November": 1.4,
-      "December": -1.45
+      "December": -1.4
     },
     "empirical5Y": {
       "January": 40,
@@ -58672,7 +58672,7 @@
       "September": 20,
       "October": 60,
       "November": 60,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -58715,7 +58715,7 @@
       },
       {
         "year": 2026,
-        "value": 60.59
+        "value": 60.83
       }
     ]
   },
@@ -58735,8 +58735,8 @@
         "September": -2.9,
         "October": -15.4,
         "November": -9.33,
-        "December": 0,
-        "sum": -40.82
+        "December": 9.21,
+        "sum": -31.62
       },
       {
         "year": 2025,
@@ -58911,7 +58911,7 @@
       "September": -2.83,
       "October": 0.41,
       "November": -1.55,
-      "December": 3.13
+      "December": 3.97
     },
     "empirical10Y": {
       "January": 9.09,
@@ -58925,7 +58925,7 @@
       "September": 9.09,
       "October": 72.73,
       "November": 45.45,
-      "December": 36.36
+      "December": 45.45
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -58945,8 +58945,8 @@
         "September": -2.9,
         "October": -15.4,
         "November": -9.33,
-        "December": 0,
-        "sum": -40.82
+        "December": 9.21,
+        "sum": -31.62
       },
       {
         "year": 2025,
@@ -59025,7 +59025,7 @@
       "September": -1.91,
       "October": -1.42,
       "November": -0.2,
-      "December": 3.61
+      "December": 5.45
     },
     "empirical5Y": {
       "January": 20,
@@ -59039,7 +59039,7 @@
       "September": 20,
       "October": 80,
       "November": 60,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -59082,7 +59082,7 @@
       },
       {
         "year": 2026,
-        "value": 0.64
+        "value": 9.85
       }
     ]
   },
@@ -59102,8 +59102,8 @@
         "September": 0.61,
         "October": 10.76,
         "November": 2.57,
-        "December": 0,
-        "sum": 9.04
+        "December": -7.66,
+        "sum": 1.38
       },
       {
         "year": 2025,
@@ -59278,7 +59278,7 @@
       "September": -1.3,
       "October": -0.7,
       "November": 0.12,
-      "December": -0.23
+      "December": -0.92
     },
     "empirical10Y": {
       "January": 0,
@@ -59312,8 +59312,8 @@
         "September": 0.61,
         "October": 10.76,
         "November": 2.57,
-        "December": 0,
-        "sum": 9.04
+        "December": -7.66,
+        "sum": 1.38
       },
       {
         "year": 2025,
@@ -59392,7 +59392,7 @@
       "September": -2.67,
       "October": -0.09,
       "November": 1.39,
-      "December": -1.46
+      "December": -2.99
     },
     "empirical5Y": {
       "January": 0,
@@ -59449,7 +59449,7 @@
       },
       {
         "year": 2026,
-        "value": 61.94
+        "value": 54.28
       }
     ]
   },
@@ -59469,8 +59469,8 @@
         "September": 11.22,
         "October": -12.47,
         "November": 2.58,
-        "December": 0,
-        "sum": 20.33
+        "December": -8,
+        "sum": 12.33
       },
       {
         "year": 2025,
@@ -59645,7 +59645,7 @@
       "September": -1.19,
       "October": -0.84,
       "November": 8.51,
-      "December": 0.24
+      "December": -0.48
     },
     "empirical10Y": {
       "January": 0,
@@ -59679,8 +59679,8 @@
         "September": 11.22,
         "October": -12.47,
         "November": 2.58,
-        "December": 0,
-        "sum": 20.33
+        "December": -8,
+        "sum": 12.33
       },
       {
         "year": 2025,
@@ -59759,7 +59759,7 @@
       "September": -1.17,
       "October": -1.29,
       "November": 3.65,
-      "December": 0.02
+      "December": -1.58
     },
     "empirical5Y": {
       "January": 0,
@@ -59816,7 +59816,7 @@
       },
       {
         "year": 2026,
-        "value": 207.86
+        "value": 199.86
       }
     ]
   },
@@ -59836,8 +59836,8 @@
         "September": 4.58,
         "October": -8.27,
         "November": -5.35,
-        "December": 0,
-        "sum": 10.83
+        "December": 0.17,
+        "sum": 11.01
       },
       {
         "year": 2025,
@@ -60012,7 +60012,7 @@
       "September": -1.97,
       "October": -0.06,
       "November": 2.62,
-      "December": -0.3
+      "December": -0.28
     },
     "empirical10Y": {
       "January": 9.09,
@@ -60026,7 +60026,7 @@
       "September": 18.18,
       "October": 45.45,
       "November": 72.73,
-      "December": 36.36
+      "December": 45.45
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -60046,8 +60046,8 @@
         "September": 4.58,
         "October": -8.27,
         "November": -5.35,
-        "December": 0,
-        "sum": 10.83
+        "December": 0.17,
+        "sum": 11.01
       },
       {
         "year": 2025,
@@ -60126,7 +60126,7 @@
       "September": -2.08,
       "October": -0.51,
       "November": 2.55,
-      "December": 0.03
+      "December": 0.07
     },
     "empirical5Y": {
       "January": 20,
@@ -60140,7 +60140,7 @@
       "September": 20,
       "October": 40,
       "November": 60,
-      "December": 40
+      "December": 60
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -60183,7 +60183,7 @@
       },
       {
         "year": 2026,
-        "value": 154.64
+        "value": 154.81
       }
     ]
   },
@@ -60203,8 +60203,8 @@
         "September": 3.85,
         "October": -0.3,
         "November": 32.14,
-        "December": 0,
-        "sum": 6.05
+        "December": 38.65,
+        "sum": 44.7
       },
       {
         "year": 2025,
@@ -60379,7 +60379,7 @@
       "September": -0.89,
       "October": 4.05,
       "November": 5.52,
-      "December": -1.72
+      "December": 1.8
     },
     "empirical10Y": {
       "January": 0,
@@ -60393,7 +60393,7 @@
       "September": 18.18,
       "October": 36.36,
       "November": 36.36,
-      "December": 9.09
+      "December": 18.18
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -60413,8 +60413,8 @@
         "September": 3.85,
         "October": -0.3,
         "November": 32.14,
-        "December": 0,
-        "sum": 6.05
+        "December": 38.65,
+        "sum": 44.7
       },
       {
         "year": 2025,
@@ -60493,7 +60493,7 @@
       "September": -0.61,
       "October": 7.56,
       "November": 2.11,
-      "December": 0.12
+      "December": 7.85
     },
     "empirical5Y": {
       "January": 0,
@@ -60507,7 +60507,7 @@
       "September": 40,
       "October": 60,
       "November": 60,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -60550,7 +60550,7 @@
       },
       {
         "year": 2026,
-        "value": 41.76
+        "value": 80.41
       }
     ]
   },
@@ -60937,8 +60937,8 @@
         "September": -7.81,
         "October": -10.8,
         "November": -7.01,
-        "December": 0,
-        "sum": 8.32
+        "December": -0.18,
+        "sum": 8.14
       },
       {
         "year": 2025,
@@ -61113,7 +61113,7 @@
       "September": -1.36,
       "October": -2.07,
       "November": 3.19,
-      "December": 2.83
+      "December": 2.81
     },
     "empirical10Y": {
       "January": 18.18,
@@ -61147,8 +61147,8 @@
         "September": -7.81,
         "October": -10.8,
         "November": -7.01,
-        "December": 0,
-        "sum": 8.32
+        "December": -0.18,
+        "sum": 8.14
       },
       {
         "year": 2025,
@@ -61227,7 +61227,7 @@
       "September": -1.71,
       "October": -2.98,
       "November": 4.3,
-      "December": 0.53
+      "December": 0.49
     },
     "empirical5Y": {
       "January": 40,
@@ -61284,7 +61284,7 @@
       },
       {
         "year": 2026,
-        "value": 57.94
+        "value": 57.76
       }
     ]
   },
@@ -61304,8 +61304,8 @@
         "September": 9.51,
         "October": -41.24,
         "November": 46.31,
-        "December": 0,
-        "sum": 84.16
+        "December": -12.33,
+        "sum": 71.83
       },
       {
         "year": 2025,
@@ -61480,7 +61480,7 @@
       "September": -1.18,
       "October": -2.84,
       "November": 27.46,
-      "December": -0.75
+      "December": -1.87
     },
     "empirical10Y": {
       "January": 9.09,
@@ -61514,8 +61514,8 @@
         "September": 9.51,
         "October": -41.24,
         "November": 46.31,
-        "December": 0,
-        "sum": 84.16
+        "December": -12.33,
+        "sum": 71.83
       },
       {
         "year": 2025,
@@ -61594,7 +61594,7 @@
       "September": -0.61,
       "October": -4.17,
       "November": 7.93,
-      "December": -7.17
+      "December": -9.63
     },
     "empirical5Y": {
       "January": 20,
@@ -61651,7 +61651,7 @@
       },
       {
         "year": 2026,
-        "value": 819.75
+        "value": 807.42
       }
     ]
   },
@@ -61671,8 +61671,8 @@
         "September": 11.95,
         "October": -27.99,
         "November": -1.47,
-        "December": 0,
-        "sum": -12.19
+        "December": -5.6,
+        "sum": -17.78
       },
       {
         "year": 2025,
@@ -61847,7 +61847,7 @@
       "September": 1.2,
       "October": 2.22,
       "November": 7.09,
-      "December": 3.65
+      "December": 3.14
     },
     "empirical10Y": {
       "January": 9.09,
@@ -61881,8 +61881,8 @@
         "September": 11.95,
         "October": -27.99,
         "November": -1.47,
-        "December": 0,
-        "sum": -12.19
+        "December": -5.6,
+        "sum": -17.78
       },
       {
         "year": 2025,
@@ -61961,7 +61961,7 @@
       "September": -9.05,
       "October": 6.96,
       "November": 13.62,
-      "December": 12.11
+      "December": 10.99
     },
     "empirical5Y": {
       "January": 20,
@@ -62018,7 +62018,7 @@
       },
       {
         "year": 2026,
-        "value": 204.14
+        "value": 198.54
       }
     ]
   },
@@ -62405,8 +62405,8 @@
         "September": 3.36,
         "October": -1.61,
         "November": -5.56,
-        "December": 0,
-        "sum": 19.91
+        "December": -8.97,
+        "sum": 10.94
       },
       {
         "year": 2025,
@@ -62581,7 +62581,7 @@
       "September": 0.27,
       "October": 0.36,
       "November": 8.47,
-      "December": 0.92
+      "December": 0.11
     },
     "empirical10Y": {
       "January": 9.09,
@@ -62615,8 +62615,8 @@
         "September": 3.36,
         "October": -1.61,
         "November": -5.56,
-        "December": 0,
-        "sum": 19.91
+        "December": -8.97,
+        "sum": 10.94
       },
       {
         "year": 2025,
@@ -62695,7 +62695,7 @@
       "September": -0.92,
       "October": 2.19,
       "November": 10.35,
-      "December": 0.03
+      "December": -1.77
     },
     "empirical5Y": {
       "January": 20,
@@ -62752,7 +62752,7 @@
       },
       {
         "year": 2026,
-        "value": 141.57
+        "value": 132.6
       }
     ]
   },
@@ -62772,8 +62772,8 @@
         "September": -4.96,
         "October": 5.65,
         "November": -0.84,
-        "December": 0,
-        "sum": 14.56
+        "December": -2.26,
+        "sum": 12.29
       },
       {
         "year": 2025,
@@ -62948,7 +62948,7 @@
       "September": -2.34,
       "October": 0.65,
       "November": 3.94,
-      "December": -0.74
+      "December": -0.95
     },
     "empirical10Y": {
       "January": 9.09,
@@ -62982,8 +62982,8 @@
         "September": -4.96,
         "October": 5.65,
         "November": -0.84,
-        "December": 0,
-        "sum": 14.56
+        "December": -2.26,
+        "sum": 12.29
       },
       {
         "year": 2025,
@@ -63062,7 +63062,7 @@
       "September": -4.21,
       "October": 1.62,
       "November": 4.16,
-      "December": -1.2
+      "December": -1.65
     },
     "empirical5Y": {
       "January": 20,
@@ -63119,7 +63119,7 @@
       },
       {
         "year": 2026,
-        "value": 84.62
+        "value": 82.36
       }
     ]
   },
@@ -63139,8 +63139,8 @@
         "September": 11.94,
         "October": -30.22,
         "November": -32.01,
-        "December": 0,
-        "sum": -33.33
+        "December": -11.04,
+        "sum": -44.38
       },
       {
         "year": 2025,
@@ -63315,7 +63315,7 @@
       "September": -3.91,
       "October": -9.35,
       "November": -7.19,
-      "December": -0.92
+      "December": -1.92
     },
     "empirical10Y": {
       "January": 0,
@@ -63349,8 +63349,8 @@
         "September": 11.94,
         "October": -30.22,
         "November": -32.01,
-        "December": 0,
-        "sum": -33.33
+        "December": -11.04,
+        "sum": -44.38
       },
       {
         "year": 2025,
@@ -63429,7 +63429,7 @@
       "September": -1.56,
       "October": -14.1,
       "November": -18.81,
-      "December": -0.61
+      "December": -2.82
     },
     "empirical5Y": {
       "January": 0,
@@ -63486,7 +63486,7 @@
       },
       {
         "year": 2026,
-        "value": 1183.65
+        "value": 1172.6
       }
     ]
   },
@@ -63506,8 +63506,8 @@
         "September": -11.46,
         "October": 11.02,
         "November": 4.65,
-        "December": 0,
-        "sum": 25.45
+        "December": -2.95,
+        "sum": 22.5
       },
       {
         "year": 2025,
@@ -63682,7 +63682,7 @@
       "September": -2.64,
       "October": 0.54,
       "November": 7.29,
-      "December": -0.07
+      "December": -0.34
     },
     "empirical10Y": {
       "January": 9.09,
@@ -63716,8 +63716,8 @@
         "September": -11.46,
         "October": 11.02,
         "November": 4.65,
-        "December": 0,
-        "sum": 25.45
+        "December": -2.95,
+        "sum": 22.5
       },
       {
         "year": 2025,
@@ -63796,7 +63796,7 @@
       "September": -3.64,
       "October": 2.09,
       "November": 7.55,
-      "December": -2.57
+      "December": -3.16
     },
     "empirical5Y": {
       "January": 20,
@@ -63853,7 +63853,7 @@
       },
       {
         "year": 2026,
-        "value": 74.5
+        "value": 71.56
       }
     ]
   },
@@ -63873,8 +63873,8 @@
         "September": 3.22,
         "October": 4.03,
         "November": -13.54,
-        "December": 0,
-        "sum": -13.91
+        "December": 24.7,
+        "sum": 10.79
       },
       {
         "year": 2025,
@@ -64049,7 +64049,7 @@
       "September": -3.11,
       "October": -0.14,
       "November": 11.21,
-      "December": -0.16
+      "December": 2.09
     },
     "empirical10Y": {
       "January": 0,
@@ -64063,7 +64063,7 @@
       "September": 27.27,
       "October": 45.45,
       "November": 81.82,
-      "December": 27.27
+      "December": 36.36
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -64083,8 +64083,8 @@
         "September": 3.22,
         "October": 4.03,
         "November": -13.54,
-        "December": 0,
-        "sum": -13.91
+        "December": 24.7,
+        "sum": 10.79
       },
       {
         "year": 2025,
@@ -64163,7 +64163,7 @@
       "September": -5.74,
       "October": 6.61,
       "November": 16.63,
-      "December": -0.47
+      "December": 4.47
     },
     "empirical5Y": {
       "January": 0,
@@ -64177,7 +64177,7 @@
       "September": 20,
       "October": 60,
       "November": 60,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -64220,7 +64220,7 @@
       },
       {
         "year": 2026,
-        "value": 321.8
+        "value": 346.5
       }
     ]
   },
@@ -64240,8 +64240,8 @@
         "September": -0.51,
         "October": 0.61,
         "November": 0.1,
-        "December": 0,
-        "sum": 0.07
+        "December": -0.38,
+        "sum": -0.31
       },
       {
         "year": 2025,
@@ -64416,7 +64416,7 @@
       "September": -0.21,
       "October": 0.01,
       "November": 0.11,
-      "December": 0.06
+      "December": 0.02
     },
     "empirical10Y": {
       "January": 0,
@@ -64450,8 +64450,8 @@
         "September": -0.51,
         "October": 0.61,
         "November": 0.1,
-        "December": 0,
-        "sum": 0.07
+        "December": -0.38,
+        "sum": -0.31
       },
       {
         "year": 2025,
@@ -64530,7 +64530,7 @@
       "September": -0.44,
       "October": 0.04,
       "November": 0.32,
-      "December": 0
+      "December": -0.08
     },
     "empirical5Y": {
       "January": 0,
@@ -64587,7 +64587,7 @@
       },
       {
         "year": 2026,
-        "value": 3.79
+        "value": 3.41
       }
     ]
   },
@@ -64607,8 +64607,8 @@
         "September": -6.69,
         "October": -17.26,
         "November": -15.43,
-        "December": 0,
-        "sum": -43.99
+        "December": -3.24,
+        "sum": -47.23
       },
       {
         "year": 2025,
@@ -64783,7 +64783,7 @@
       "September": -4.08,
       "October": -0.09,
       "November": -1.33,
-      "December": 4.1
+      "December": 3.81
     },
     "empirical10Y": {
       "January": 9.09,
@@ -64817,8 +64817,8 @@
         "September": -6.69,
         "October": -17.26,
         "November": -15.43,
-        "December": 0,
-        "sum": -43.99
+        "December": -3.24,
+        "sum": -47.23
       },
       {
         "year": 2025,
@@ -64897,7 +64897,7 @@
       "September": -2.82,
       "October": -1.86,
       "November": 3.61,
-      "December": 3.66
+      "December": 3.02
     },
     "empirical5Y": {
       "January": 20,
@@ -64954,7 +64954,7 @@
       },
       {
         "year": 2026,
-        "value": 52.68
+        "value": 49.44
       }
     ]
   },
@@ -64974,8 +64974,8 @@
         "September": -6.64,
         "October": -17.31,
         "November": -15.43,
-        "December": 0,
-        "sum": -44.32
+        "December": -3.31,
+        "sum": -47.62
       },
       {
         "year": 2025,
@@ -65150,7 +65150,7 @@
       "September": -4.08,
       "October": -0.16,
       "November": -1.3,
-      "December": 4.1
+      "December": 3.8
     },
     "empirical10Y": {
       "January": 9.09,
@@ -65184,8 +65184,8 @@
         "September": -6.64,
         "October": -17.31,
         "November": -15.43,
-        "December": 0,
-        "sum": -44.32
+        "December": -3.31,
+        "sum": -47.62
       },
       {
         "year": 2025,
@@ -65264,7 +65264,7 @@
       "September": -2.8,
       "October": -1.9,
       "November": 3.66,
-      "December": 3.69
+      "December": 3.03
     },
     "empirical5Y": {
       "January": 20,
@@ -65321,7 +65321,7 @@
       },
       {
         "year": 2026,
-        "value": 51.18
+        "value": 47.87
       }
     ]
   },
@@ -65341,8 +65341,8 @@
         "September": -5.86,
         "October": 4.87,
         "November": -2.58,
-        "December": 0,
-        "sum": 18.05
+        "December": -7.37,
+        "sum": 10.68
       },
       {
         "year": 2025,
@@ -65517,7 +65517,7 @@
       "September": -1.99,
       "October": 0.8,
       "November": 4.98,
-      "December": -1.1
+      "December": -1.77
     },
     "empirical10Y": {
       "January": 9.09,
@@ -65551,8 +65551,8 @@
         "September": -5.86,
         "October": 4.87,
         "November": -2.58,
-        "December": 0,
-        "sum": 18.05
+        "December": -7.37,
+        "sum": 10.68
       },
       {
         "year": 2025,
@@ -65631,7 +65631,7 @@
       "September": -4.97,
       "October": 2.03,
       "November": 4.44,
-      "December": -1.34
+      "December": -2.81
     },
     "empirical5Y": {
       "January": 20,
@@ -65688,7 +65688,7 @@
       },
       {
         "year": 2026,
-        "value": 75.89
+        "value": 68.52
       }
     ]
   },
@@ -66075,8 +66075,8 @@
         "September": 14.02,
         "October": -38.04,
         "November": -37.94,
-        "December": 0,
-        "sum": 277.28
+        "December": -6.48,
+        "sum": 270.81
       },
       {
         "year": 2025,
@@ -66251,7 +66251,7 @@
       "September": 1.27,
       "October": 3.48,
       "November": -3.48,
-      "December": 1.1
+      "December": 0.51
     },
     "empirical10Y": {
       "January": 9.09,
@@ -66285,8 +66285,8 @@
         "September": 14.02,
         "October": -38.04,
         "November": -37.94,
-        "December": 0,
-        "sum": 277.28
+        "December": -6.48,
+        "sum": 270.81
       },
       {
         "year": 2025,
@@ -66365,7 +66365,7 @@
       "September": 2.8,
       "October": 7.66,
       "November": -7.66,
-      "December": 2.41
+      "December": 1.11
     },
     "empirical5Y": {
       "January": 20,
@@ -66422,7 +66422,7 @@
       },
       {
         "year": 2026,
-        "value": 361.01
+        "value": 354.53
       }
     ]
   },
@@ -66442,8 +66442,8 @@
         "September": 1.57,
         "October": -0.38,
         "November": -9.12,
-        "December": 0,
-        "sum": -15.05
+        "December": -5.53,
+        "sum": -20.58
       },
       {
         "year": 2025,
@@ -66618,7 +66618,7 @@
       "September": -1.73,
       "October": -0.33,
       "November": 4.03,
-      "December": 0.26
+      "December": -0.25
     },
     "empirical10Y": {
       "January": 0,
@@ -66652,8 +66652,8 @@
         "September": 1.57,
         "October": -0.38,
         "November": -9.12,
-        "December": 0,
-        "sum": -15.05
+        "December": -5.53,
+        "sum": -20.58
       },
       {
         "year": 2025,
@@ -66732,7 +66732,7 @@
       "September": -1.61,
       "October": -1.96,
       "November": 5.73,
-      "December": -1.48
+      "December": -2.58
     },
     "empirical5Y": {
       "January": 0,
@@ -66789,7 +66789,7 @@
       },
       {
         "year": 2026,
-        "value": 270.67
+        "value": 265.14
       }
     ]
   },
@@ -66809,8 +66809,8 @@
         "September": 6.34,
         "October": -9.42,
         "November": 0.66,
-        "December": 0,
-        "sum": -4.21
+        "December": 9.44,
+        "sum": 5.23
       },
       {
         "year": 2025,
@@ -66985,7 +66985,7 @@
       "September": 0.58,
       "October": -0.86,
       "November": 0.06,
-      "December": 0
+      "December": 0.86
     },
     "empirical10Y": {
       "January": 0,
@@ -66999,7 +66999,7 @@
       "September": 9.09,
       "October": 0,
       "November": 9.09,
-      "December": 0
+      "December": 9.09
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -67019,8 +67019,8 @@
         "September": 6.34,
         "October": -9.42,
         "November": 0.66,
-        "December": 0,
-        "sum": -4.21
+        "December": 9.44,
+        "sum": 5.23
       },
       {
         "year": 2025,
@@ -67099,7 +67099,7 @@
       "September": 1.27,
       "October": -1.88,
       "November": 0.13,
-      "December": 0
+      "December": 1.89
     },
     "empirical5Y": {
       "January": 0,
@@ -67113,7 +67113,7 @@
       "September": 20,
       "October": 0,
       "November": 20,
-      "December": 0
+      "December": 20
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -67156,7 +67156,7 @@
       },
       {
         "year": 2026,
-        "value": -4.21
+        "value": 5.23
       }
     ]
   },
@@ -67176,8 +67176,8 @@
         "September": 0.08,
         "October": -1.6,
         "November": -3.49,
-        "December": 0,
-        "sum": 8.31
+        "December": -1.65,
+        "sum": 6.67
       },
       {
         "year": 2025,
@@ -67352,7 +67352,7 @@
       "September": -2.09,
       "October": 0.47,
       "November": 3.02,
-      "December": -0.52
+      "December": -0.67
     },
     "empirical10Y": {
       "January": 9.09,
@@ -67386,8 +67386,8 @@
         "September": 0.08,
         "October": -1.6,
         "November": -3.49,
-        "December": 0,
-        "sum": 8.31
+        "December": -1.65,
+        "sum": 6.67
       },
       {
         "year": 2025,
@@ -67466,7 +67466,7 @@
       "September": -2.94,
       "October": 1.08,
       "November": 2.95,
-      "December": -0.47
+      "December": -0.8
     },
     "empirical5Y": {
       "January": 20,
@@ -67523,7 +67523,7 @@
       },
       {
         "year": 2026,
-        "value": 102.96
+        "value": 101.31
       }
     ]
   },
@@ -67543,8 +67543,8 @@
         "September": 2.93,
         "October": 0.1,
         "November": -1.39,
-        "December": 0,
-        "sum": 0.11
+        "December": 0.55,
+        "sum": 0.66
       },
       {
         "year": 2025,
@@ -67719,7 +67719,7 @@
       "September": 0.27,
       "October": 0.15,
       "November": -0.43,
-      "December": 0.25
+      "December": 0.3
     },
     "empirical10Y": {
       "January": 0,
@@ -67733,7 +67733,7 @@
       "September": 9.09,
       "October": 18.18,
       "November": 0,
-      "December": 9.09
+      "December": 18.18
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -67753,8 +67753,8 @@
         "September": 2.93,
         "October": 0.1,
         "November": -1.39,
-        "December": 0,
-        "sum": 0.11
+        "December": 0.55,
+        "sum": 0.66
       },
       {
         "year": 2025,
@@ -67833,7 +67833,7 @@
       "September": 0.59,
       "October": 0.33,
       "November": -0.95,
-      "December": 0.55
+      "December": 0.66
     },
     "empirical5Y": {
       "January": 0,
@@ -67847,7 +67847,7 @@
       "September": 20,
       "October": 40,
       "November": 0,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -67890,7 +67890,7 @@
       },
       {
         "year": 2026,
-        "value": 1.03
+        "value": 1.58
       }
     ]
   },
@@ -67910,8 +67910,8 @@
         "September": 13.83,
         "October": -34.83,
         "November": -12.75,
-        "December": 0,
-        "sum": 127.37
+        "December": 3.02,
+        "sum": 130.39
       },
       {
         "year": 2025,
@@ -68086,7 +68086,7 @@
       "September": 0.62,
       "October": -3.63,
       "November": 7.7,
-      "December": -1.26
+      "December": -0.99
     },
     "empirical10Y": {
       "January": 9.09,
@@ -68100,7 +68100,7 @@
       "September": 36.36,
       "October": 45.45,
       "November": 90.91,
-      "December": 27.27
+      "December": 36.36
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -68120,8 +68120,8 @@
         "September": 13.83,
         "October": -34.83,
         "November": -12.75,
-        "December": 0,
-        "sum": 127.37
+        "December": 3.02,
+        "sum": 130.39
       },
       {
         "year": 2025,
@@ -68200,7 +68200,7 @@
       "September": -2.36,
       "October": -7.56,
       "November": 3.14,
-      "December": -2.8
+      "December": -2.2
     },
     "empirical5Y": {
       "January": 20,
@@ -68214,7 +68214,7 @@
       "September": 20,
       "October": 40,
       "November": 80,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -68257,7 +68257,7 @@
       },
       {
         "year": 2026,
-        "value": 251.7
+        "value": 254.72
       }
     ]
   },
@@ -68277,8 +68277,8 @@
         "September": -13.72,
         "October": 24.38,
         "November": 1.52,
-        "December": 0,
-        "sum": 2.26
+        "December": -8.69,
+        "sum": -6.43
       },
       {
         "year": 2025,
@@ -68453,7 +68453,7 @@
       "September": -2.01,
       "October": 0.08,
       "November": 2.37,
-      "December": -0.67
+      "December": -1.46
     },
     "empirical10Y": {
       "January": 9.09,
@@ -68487,8 +68487,8 @@
         "September": -13.72,
         "October": 24.38,
         "November": 1.52,
-        "December": 0,
-        "sum": 2.26
+        "December": -8.69,
+        "sum": -6.43
       },
       {
         "year": 2025,
@@ -68567,7 +68567,7 @@
       "September": -5.04,
       "October": 2.18,
       "November": 3,
-      "December": -1.38
+      "December": -3.12
     },
     "empirical5Y": {
       "January": 20,
@@ -68624,7 +68624,7 @@
       },
       {
         "year": 2026,
-        "value": 40.64
+        "value": 31.95
       }
     ]
   },
@@ -68644,8 +68644,8 @@
         "September": -0.22,
         "October": 11.3,
         "November": -15.48,
-        "December": 0,
-        "sum": 50.57
+        "December": 2.62,
+        "sum": 53.19
       },
       {
         "year": 2025,
@@ -68820,7 +68820,7 @@
       "September": -1.08,
       "October": 2.77,
       "November": 3.03,
-      "December": -1.99
+      "December": -1.75
     },
     "empirical10Y": {
       "January": 18.18,
@@ -68834,7 +68834,7 @@
       "September": 27.27,
       "October": 45.45,
       "November": 63.64,
-      "December": 18.18
+      "December": 27.27
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -68854,8 +68854,8 @@
         "September": -0.22,
         "October": 11.3,
         "November": -15.48,
-        "December": 0,
-        "sum": 50.57
+        "December": 2.62,
+        "sum": 53.19
       },
       {
         "year": 2025,
@@ -68934,7 +68934,7 @@
       "September": -2.67,
       "October": 4.14,
       "November": -1.16,
-      "December": -2.39
+      "December": -1.86
     },
     "empirical5Y": {
       "January": 40,
@@ -68948,7 +68948,7 @@
       "September": 0,
       "October": 60,
       "November": 60,
-      "December": 0
+      "December": 20
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -68991,7 +68991,7 @@
       },
       {
         "year": 2026,
-        "value": 114.27
+        "value": 116.89
       }
     ]
   },
@@ -69011,8 +69011,8 @@
         "September": 7.93,
         "October": -11.76,
         "November": 4.14,
-        "December": 0,
-        "sum": -33.63
+        "December": -23.41,
+        "sum": -57.04
       },
       {
         "year": 2025,
@@ -69187,7 +69187,7 @@
       "September": -1.61,
       "October": 5.88,
       "November": 3.7,
-      "December": -3.84
+      "December": -5.96
     },
     "empirical10Y": {
       "January": 0,
@@ -69221,8 +69221,8 @@
         "September": 7.93,
         "October": -11.76,
         "November": 4.14,
-        "December": 0,
-        "sum": -33.63
+        "December": -23.41,
+        "sum": -57.04
       },
       {
         "year": 2025,
@@ -69301,7 +69301,7 @@
       "September": -3.74,
       "October": 12.32,
       "November": 8.13,
-      "December": -8.52
+      "December": -13.2
     },
     "empirical5Y": {
       "January": 0,
@@ -69358,7 +69358,7 @@
       },
       {
         "year": 2026,
-        "value": 232.01
+        "value": 208.6
       }
     ]
   },
@@ -69378,8 +69378,8 @@
         "September": 17.47,
         "October": -35.22,
         "November": -14.9,
-        "December": 0,
-        "sum": 53.51
+        "December": -10.61,
+        "sum": 42.9
       },
       {
         "year": 2025,
@@ -69554,7 +69554,7 @@
       "September": -0.85,
       "October": 2.26,
       "November": 4.56,
-      "December": 2.71
+      "December": 1.75
     },
     "empirical10Y": {
       "January": 9.09,
@@ -69588,8 +69588,8 @@
         "September": 17.47,
         "October": -35.22,
         "November": -14.9,
-        "December": 0,
-        "sum": 53.51
+        "December": -10.61,
+        "sum": 42.9
       },
       {
         "year": 2025,
@@ -69668,7 +69668,7 @@
       "September": 0.09,
       "October": -6.37,
       "November": 2.49,
-      "December": 4.49
+      "December": 2.37
     },
     "empirical5Y": {
       "January": 20,
@@ -69725,7 +69725,7 @@
       },
       {
         "year": 2026,
-        "value": 284.64
+        "value": 274.03
       }
     ]
   },
@@ -69745,8 +69745,8 @@
         "September": -2.48,
         "October": 2.48,
         "November": -0.78,
-        "December": 0,
-        "sum": -2.01
+        "December": -1.16,
+        "sum": -3.16
       },
       {
         "year": 2025,
@@ -69921,7 +69921,7 @@
       "September": -1.11,
       "October": -0.09,
       "November": 0.3,
-      "December": 0
+      "December": -0.11
     },
     "empirical10Y": {
       "January": 9.09,
@@ -69955,8 +69955,8 @@
         "September": -2.48,
         "October": 2.48,
         "November": -0.78,
-        "December": 0,
-        "sum": -2.01
+        "December": -1.16,
+        "sum": -3.16
       },
       {
         "year": 2025,
@@ -70035,7 +70035,7 @@
       "September": -2.26,
       "October": 0.15,
       "November": 0.55,
-      "December": -0.44
+      "December": -0.67
     },
     "empirical5Y": {
       "January": 20,
@@ -70092,7 +70092,7 @@
       },
       {
         "year": 2026,
-        "value": -2.18
+        "value": -3.34
       }
     ]
   },
@@ -70112,8 +70112,8 @@
         "September": -10.3,
         "October": -1.98,
         "November": 10.05,
-        "December": 0,
-        "sum": -15.39
+        "December": -0.22,
+        "sum": -15.61
       },
       {
         "year": 2025,
@@ -70288,7 +70288,7 @@
       "September": -2.61,
       "October": 0.15,
       "November": 3.56,
-      "December": -1.31
+      "December": -1.33
     },
     "empirical10Y": {
       "January": 0,
@@ -70322,8 +70322,8 @@
         "September": -10.3,
         "October": -1.98,
         "November": 10.05,
-        "December": 0,
-        "sum": -15.39
+        "December": -0.22,
+        "sum": -15.61
       },
       {
         "year": 2025,
@@ -70402,7 +70402,7 @@
       "September": -3.04,
       "October": 1.7,
       "November": 4.32,
-      "December": -2.69
+      "December": -2.74
     },
     "empirical5Y": {
       "January": 0,
@@ -70459,7 +70459,7 @@
       },
       {
         "year": 2026,
-        "value": 111.02
+        "value": 110.8
       }
     ]
   },
@@ -70479,8 +70479,8 @@
         "September": 12.97,
         "October": -24.62,
         "November": -20.36,
-        "December": 0,
-        "sum": 24.22
+        "December": -2.25,
+        "sum": 21.98
       },
       {
         "year": 2025,
@@ -70655,7 +70655,7 @@
       "September": -5.96,
       "October": -1.12,
       "November": 6.69,
-      "December": -1.06
+      "December": -1.27
     },
     "empirical10Y": {
       "January": 9.09,
@@ -70689,8 +70689,8 @@
         "September": 12.97,
         "October": -24.62,
         "November": -20.36,
-        "December": 0,
-        "sum": 24.22
+        "December": -2.25,
+        "sum": 21.98
       },
       {
         "year": 2025,
@@ -70769,7 +70769,7 @@
       "September": -6.26,
       "October": -3.11,
       "November": 5.75,
-      "December": -0.48
+      "December": -0.93
     },
     "empirical5Y": {
       "January": 20,
@@ -70826,7 +70826,7 @@
       },
       {
         "year": 2026,
-        "value": 388.56
+        "value": 386.31
       }
     ]
   },
@@ -70846,8 +70846,8 @@
         "September": -9.19,
         "October": 22.36,
         "November": -7.94,
-        "December": 0,
-        "sum": -3.24
+        "December": -4.54,
+        "sum": -7.78
       },
       {
         "year": 2025,
@@ -71022,7 +71022,7 @@
       "September": -2.13,
       "October": 2.12,
       "November": 0.97,
-      "December": -0.42
+      "December": -0.83
     },
     "empirical10Y": {
       "January": 0,
@@ -71056,8 +71056,8 @@
         "September": -9.19,
         "October": 22.36,
         "November": -7.94,
-        "December": 0,
-        "sum": -3.24
+        "December": -4.54,
+        "sum": -7.78
       },
       {
         "year": 2025,
@@ -71136,7 +71136,7 @@
       "September": -4.35,
       "October": 3.64,
       "November": 0.42,
-      "December": -0.57
+      "December": -1.48
     },
     "empirical5Y": {
       "January": 0,
@@ -71193,7 +71193,7 @@
       },
       {
         "year": 2026,
-        "value": 106.31
+        "value": 101.77
       }
     ]
   },
@@ -71213,8 +71213,8 @@
         "September": -2.59,
         "October": 12.02,
         "November": 1.37,
-        "December": 0,
-        "sum": 36
+        "December": -5.22,
+        "sum": 30.78
       },
       {
         "year": 2025,
@@ -71389,7 +71389,7 @@
       "September": -1.88,
       "October": 3.86,
       "November": 3.31,
-      "December": -0.78
+      "December": -1.26
     },
     "empirical10Y": {
       "January": 9.09,
@@ -71423,8 +71423,8 @@
         "September": -2.59,
         "October": 12.02,
         "November": 1.37,
-        "December": 0,
-        "sum": 36
+        "December": -5.22,
+        "sum": 30.78
       },
       {
         "year": 2025,
@@ -71503,7 +71503,7 @@
       "September": -1.53,
       "October": 7.27,
       "November": 5.44,
-      "December": -2.14
+      "December": -3.18
     },
     "empirical5Y": {
       "January": 20,
@@ -71560,7 +71560,7 @@
       },
       {
         "year": 2026,
-        "value": 108.38
+        "value": 103.16
       }
     ]
   },
@@ -71580,8 +71580,8 @@
         "September": -1.69,
         "October": 13.18,
         "November": 2.24,
-        "December": 0,
-        "sum": -3.15
+        "December": -6.65,
+        "sum": -9.79
       },
       {
         "year": 2025,
@@ -71756,7 +71756,7 @@
       "September": -2,
       "October": 5.4,
       "November": 7.39,
-      "December": 4.45
+      "December": 3.84
     },
     "empirical10Y": {
       "January": 0,
@@ -71790,8 +71790,8 @@
         "September": -1.69,
         "October": 13.18,
         "November": 2.24,
-        "December": 0,
-        "sum": -3.15
+        "December": -6.65,
+        "sum": -9.79
       },
       {
         "year": 2025,
@@ -71870,7 +71870,7 @@
       "September": -1.32,
       "October": -3.48,
       "November": 7.82,
-      "December": 4.07
+      "December": 2.74
     },
     "empirical5Y": {
       "January": 0,
@@ -71927,7 +71927,7 @@
       },
       {
         "year": 2026,
-        "value": 386.65
+        "value": 380
       }
     ]
   },
@@ -71947,8 +71947,8 @@
         "September": -5.33,
         "October": 25.06,
         "November": -0.88,
-        "December": 0,
-        "sum": -25.14
+        "December": -15.92,
+        "sum": -41.06
       },
       {
         "year": 2025,
@@ -72123,7 +72123,7 @@
       "September": -0.48,
       "October": 1.07,
       "November": 6.74,
-      "December": 3.09
+      "December": 1.65
     },
     "empirical10Y": {
       "January": 0,
@@ -72157,8 +72157,8 @@
         "September": -5.33,
         "October": 25.06,
         "November": -0.88,
-        "December": 0,
-        "sum": -25.14
+        "December": -15.92,
+        "sum": -41.06
       },
       {
         "year": 2025,
@@ -72237,7 +72237,7 @@
       "September": -1.07,
       "October": 2.35,
       "November": 14.83,
-      "December": 6.81
+      "December": 3.62
     },
     "empirical5Y": {
       "January": 0,
@@ -72294,7 +72294,7 @@
       },
       {
         "year": 2026,
-        "value": 61.21
+        "value": 45.28
       }
     ]
   },
@@ -72314,8 +72314,8 @@
         "September": -4.38,
         "October": -7.42,
         "November": 24.4,
-        "December": 0,
-        "sum": -3.56
+        "December": -14.11,
+        "sum": -17.67
       },
       {
         "year": 2025,
@@ -72490,7 +72490,7 @@
       "September": -1.77,
       "October": 0.86,
       "November": 4.18,
-      "December": 1.46
+      "December": 0.18
     },
     "empirical10Y": {
       "January": 0,
@@ -72524,8 +72524,8 @@
         "September": -4.38,
         "October": -7.42,
         "November": 24.4,
-        "December": 0,
-        "sum": -3.56
+        "December": -14.11,
+        "sum": -17.67
       },
       {
         "year": 2025,
@@ -72604,7 +72604,7 @@
       "September": -3.39,
       "October": 0.26,
       "November": 8.73,
-      "December": 0.36
+      "December": -2.47
     },
     "empirical5Y": {
       "January": 0,
@@ -72661,7 +72661,7 @@
       },
       {
         "year": 2026,
-        "value": 177.85
+        "value": 163.75
       }
     ]
   },
@@ -72681,8 +72681,8 @@
         "September": 9.33,
         "October": 7.27,
         "November": -6.46,
-        "December": 0,
-        "sum": 67.1
+        "December": -2.4,
+        "sum": 64.69
       },
       {
         "year": 2025,
@@ -72857,7 +72857,7 @@
       "September": 0.79,
       "October": -2.88,
       "November": 3.52,
-      "December": -0.54
+      "December": -0.76
     },
     "empirical10Y": {
       "January": 9.09,
@@ -72891,8 +72891,8 @@
         "September": 9.33,
         "October": 7.27,
         "November": -6.46,
-        "December": 0,
-        "sum": 67.1
+        "December": -2.4,
+        "sum": 64.69
       },
       {
         "year": 2025,
@@ -72971,7 +72971,7 @@
       "September": -0.36,
       "October": -2.87,
       "November": 2.95,
-      "December": -0.43
+      "December": -0.91
     },
     "empirical5Y": {
       "January": 20,
@@ -73028,7 +73028,7 @@
       },
       {
         "year": 2026,
-        "value": 183.71
+        "value": 181.3
       }
     ]
   },
@@ -73048,8 +73048,8 @@
         "September": -6.38,
         "October": 8.82,
         "November": -12.53,
-        "December": 0,
-        "sum": 13.61
+        "December": -1.66,
+        "sum": 11.96
       },
       {
         "year": 2025,
@@ -73224,7 +73224,7 @@
       "September": -0.57,
       "October": 5.2,
       "November": 3.1,
-      "December": -1.07
+      "December": -1.22
     },
     "empirical10Y": {
       "January": 0,
@@ -73258,8 +73258,8 @@
         "September": -6.38,
         "October": 8.82,
         "November": -12.53,
-        "December": 0,
-        "sum": 13.61
+        "December": -1.66,
+        "sum": 11.96
       },
       {
         "year": 2025,
@@ -73338,7 +73338,7 @@
       "September": -0.34,
       "October": 4.01,
       "November": -1.3,
-      "December": -3.34
+      "December": -3.67
     },
     "empirical5Y": {
       "January": 0,
@@ -73395,7 +73395,7 @@
       },
       {
         "year": 2026,
-        "value": 121.83
+        "value": 120.17
       }
     ]
   },
@@ -73415,8 +73415,8 @@
         "September": -9.59,
         "October": 13.32,
         "November": -1.93,
-        "December": 0,
-        "sum": 32.45
+        "December": -3.4,
+        "sum": 29.06
       },
       {
         "year": 2025,
@@ -73591,7 +73591,7 @@
       "September": -2.44,
       "October": -0.26,
       "November": 6.08,
-      "December": -0.77
+      "December": -1.08
     },
     "empirical10Y": {
       "January": 9.09,
@@ -73625,8 +73625,8 @@
         "September": -9.59,
         "October": 13.32,
         "November": -1.93,
-        "December": 0,
-        "sum": 32.45
+        "December": -3.4,
+        "sum": 29.06
       },
       {
         "year": 2025,
@@ -73705,7 +73705,7 @@
       "September": -6.21,
       "October": 0.78,
       "November": 5.05,
-      "December": -1.32
+      "December": -2
     },
     "empirical5Y": {
       "January": 20,
@@ -73762,7 +73762,7 @@
       },
       {
         "year": 2026,
-        "value": 128.35
+        "value": 124.95
       }
     ]
   },
@@ -73782,8 +73782,8 @@
         "September": -9.98,
         "October": -16.95,
         "November": -13.26,
-        "December": 0,
-        "sum": -27.36
+        "December": -1.94,
+        "sum": -29.31
       },
       {
         "year": 2025,
@@ -73958,7 +73958,7 @@
       "September": -2.23,
       "October": -0.92,
       "November": 0.48,
-      "December": -0.97
+      "December": -1.15
     },
     "empirical10Y": {
       "January": 9.09,
@@ -73992,8 +73992,8 @@
         "September": -9.98,
         "October": -16.95,
         "November": -13.26,
-        "December": 0,
-        "sum": -27.36
+        "December": -1.94,
+        "sum": -29.31
       },
       {
         "year": 2025,
@@ -74072,7 +74072,7 @@
       "September": -3.31,
       "October": 0.82,
       "November": -3.83,
-      "December": -4.49
+      "December": -4.88
     },
     "empirical5Y": {
       "January": 20,
@@ -74129,7 +74129,7 @@
       },
       {
         "year": 2026,
-        "value": 20.66
+        "value": 18.72
       }
     ]
   },
@@ -74149,8 +74149,8 @@
         "September": -6.29,
         "October": 5.55,
         "November": -2.18,
-        "December": 0,
-        "sum": 14.31
+        "December": -12.38,
+        "sum": 1.92
       },
       {
         "year": 2025,
@@ -74325,7 +74325,7 @@
       "September": -2.48,
       "October": 2.79,
       "November": 5.24,
-      "December": -1.41
+      "December": -2.53
     },
     "empirical10Y": {
       "January": 18.18,
@@ -74359,8 +74359,8 @@
         "September": -6.29,
         "October": 5.55,
         "November": -2.18,
-        "December": 0,
-        "sum": 14.31
+        "December": -12.38,
+        "sum": 1.92
       },
       {
         "year": 2025,
@@ -74439,7 +74439,7 @@
       "September": -6.11,
       "October": 2.11,
       "November": 7.58,
-      "December": -0.31
+      "December": -2.79
     },
     "empirical5Y": {
       "January": 40,
@@ -74496,7 +74496,7 @@
       },
       {
         "year": 2026,
-        "value": 37.63
+        "value": 25.24
       }
     ]
   },
@@ -74516,8 +74516,8 @@
         "September": 6.17,
         "October": 7.56,
         "November": -13.82,
-        "December": 0,
-        "sum": 95.64
+        "December": -4.22,
+        "sum": 91.42
       },
       {
         "year": 2025,
@@ -74692,7 +74692,7 @@
       "September": 1.65,
       "October": 0.41,
       "November": -3.73,
-      "December": 1.37
+      "December": 0.98
     },
     "empirical10Y": {
       "January": 18.18,
@@ -74726,8 +74726,8 @@
         "September": 6.17,
         "October": 7.56,
         "November": -13.82,
-        "December": 0,
-        "sum": 95.64
+        "December": -4.22,
+        "sum": 91.42
       },
       {
         "year": 2025,
@@ -74806,7 +74806,7 @@
       "September": 0.24,
       "October": 1.9,
       "November": -6.56,
-      "December": 0.61
+      "December": -0.23
     },
     "empirical5Y": {
       "January": 40,
@@ -74863,7 +74863,7 @@
       },
       {
         "year": 2026,
-        "value": 128.77
+        "value": 124.55
       }
     ]
   },
@@ -74883,8 +74883,8 @@
         "September": -5.35,
         "October": 18.74,
         "November": 3.19,
-        "December": 0,
-        "sum": 25.75
+        "December": 1.16,
+        "sum": 26.92
       },
       {
         "year": 2025,
@@ -75059,7 +75059,7 @@
       "September": -2.52,
       "October": 2.43,
       "November": 2.32,
-      "December": 1.06
+      "December": 1.17
     },
     "empirical10Y": {
       "January": 9.09,
@@ -75073,7 +75073,7 @@
       "September": 18.18,
       "October": 72.73,
       "November": 72.73,
-      "December": 36.36
+      "December": 45.45
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -75093,8 +75093,8 @@
         "September": -5.35,
         "October": 18.74,
         "November": 3.19,
-        "December": 0,
-        "sum": 25.75
+        "December": 1.16,
+        "sum": 26.92
       },
       {
         "year": 2025,
@@ -75173,7 +75173,7 @@
       "September": -4.5,
       "October": 8.32,
       "November": 4.47,
-      "December": 1.01
+      "December": 1.25
     },
     "empirical5Y": {
       "January": 20,
@@ -75187,7 +75187,7 @@
       "September": 0,
       "October": 100,
       "November": 80,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -75230,7 +75230,7 @@
       },
       {
         "year": 2026,
-        "value": 143.42
+        "value": 144.59
       }
     ]
   },
@@ -75250,8 +75250,8 @@
         "September": -2.67,
         "October": -1.09,
         "November": -4.11,
-        "December": 0,
-        "sum": 8.47
+        "December": -3.43,
+        "sum": 5.04
       },
       {
         "year": 2025,
@@ -75426,7 +75426,7 @@
       "September": -2.1,
       "October": -0.65,
       "November": 1.9,
-      "December": -0.4
+      "December": -0.71
     },
     "empirical10Y": {
       "January": 9.09,
@@ -75460,8 +75460,8 @@
         "September": -2.67,
         "October": -1.09,
         "November": -4.11,
-        "December": 0,
-        "sum": 8.47
+        "December": -3.43,
+        "sum": 5.04
       },
       {
         "year": 2025,
@@ -75540,7 +75540,7 @@
       "September": -3.67,
       "October": -0.56,
       "November": 2.93,
-      "December": -0.63
+      "December": -1.31
     },
     "empirical5Y": {
       "January": 20,
@@ -75597,7 +75597,7 @@
       },
       {
         "year": 2026,
-        "value": 21.88
+        "value": 18.45
       }
     ]
   },
@@ -75984,8 +75984,8 @@
         "September": -7.19,
         "October": 6.39,
         "November": 1.09,
-        "December": 0,
-        "sum": 7.98
+        "December": -0.58,
+        "sum": 7.41
       },
       {
         "year": 2025,
@@ -76160,7 +76160,7 @@
       "September": -4.03,
       "October": -0.26,
       "November": 2.88,
-      "December": -1.16
+      "December": -1.22
     },
     "empirical10Y": {
       "January": 9.09,
@@ -76194,8 +76194,8 @@
         "September": -7.19,
         "October": 6.39,
         "November": 1.09,
-        "December": 0,
-        "sum": 7.98
+        "December": -0.58,
+        "sum": 7.41
       },
       {
         "year": 2025,
@@ -76274,7 +76274,7 @@
       "September": -6.18,
       "October": -0.19,
       "November": 4.51,
-      "December": -2.19
+      "December": -2.31
     },
     "empirical5Y": {
       "January": 20,
@@ -76331,7 +76331,7 @@
       },
       {
         "year": 2026,
-        "value": 6.17
+        "value": 5.6
       }
     ]
   },
@@ -76351,8 +76351,8 @@
         "September": -4.7,
         "October": 5.89,
         "November": -7.69,
-        "December": 0,
-        "sum": 10.98
+        "December": -0.48,
+        "sum": 10.5
       },
       {
         "year": 2025,
@@ -76527,7 +76527,7 @@
       "September": -2.58,
       "October": -0.72,
       "November": 2.19,
-      "December": -0.34
+      "December": -0.39
     },
     "empirical10Y": {
       "January": 18.18,
@@ -76561,8 +76561,8 @@
         "September": -4.7,
         "October": 5.89,
         "November": -7.69,
-        "December": 0,
-        "sum": 10.98
+        "December": -0.48,
+        "sum": 10.5
       },
       {
         "year": 2025,
@@ -76641,7 +76641,7 @@
       "September": -0.63,
       "October": 5.1,
       "November": -2.2,
-      "December": -1.78
+      "December": -1.88
     },
     "empirical5Y": {
       "January": 40,
@@ -76698,7 +76698,7 @@
       },
       {
         "year": 2026,
-        "value": 130.17
+        "value": 129.68
       }
     ]
   },
@@ -76718,8 +76718,8 @@
         "September": -3.88,
         "October": 5.82,
         "November": -2.34,
-        "December": 0,
-        "sum": 17.61
+        "December": -2.04,
+        "sum": 15.58
       },
       {
         "year": 2025,
@@ -76894,7 +76894,7 @@
       "September": -2.09,
       "October": 1.31,
       "November": 3.44,
-      "December": -0.81
+      "December": -0.99
     },
     "empirical10Y": {
       "January": 9.09,
@@ -76928,8 +76928,8 @@
         "September": -3.88,
         "October": 5.82,
         "November": -2.34,
-        "December": 0,
-        "sum": 17.61
+        "December": -2.04,
+        "sum": 15.58
       },
       {
         "year": 2025,
@@ -77008,7 +77008,7 @@
       "September": -3.44,
       "October": 2.52,
       "November": 3.12,
-      "December": -1.24
+      "December": -1.65
     },
     "empirical5Y": {
       "January": 20,
@@ -77065,7 +77065,7 @@
       },
       {
         "year": 2026,
-        "value": 78.69
+        "value": 76.66
       }
     ]
   },
@@ -77085,8 +77085,8 @@
         "September": -2.35,
         "October": -5.71,
         "November": -2.01,
-        "December": 0,
-        "sum": 4.17
+        "December": -5.99,
+        "sum": -1.83
       },
       {
         "year": 2025,
@@ -77261,7 +77261,7 @@
       "September": -2.47,
       "October": -1.1,
       "November": 1.35,
-      "December": -0.2
+      "December": -0.75
     },
     "empirical10Y": {
       "January": 9.09,
@@ -77295,8 +77295,8 @@
         "September": -2.35,
         "October": -5.71,
         "November": -2.01,
-        "December": 0,
-        "sum": 4.17
+        "December": -5.99,
+        "sum": -1.83
       },
       {
         "year": 2025,
@@ -77375,7 +77375,7 @@
       "September": -3.59,
       "October": -2.91,
       "November": 2.63,
-      "December": -0.82
+      "December": -2.02
     },
     "empirical5Y": {
       "January": 20,
@@ -77432,7 +77432,7 @@
       },
       {
         "year": 2026,
-        "value": 9.45
+        "value": 3.45
       }
     ]
   },
@@ -77819,8 +77819,8 @@
         "September": -3,
         "October": 1.45,
         "November": -10.24,
-        "December": 0,
-        "sum": -16.72
+        "December": -3.99,
+        "sum": -20.71
       },
       {
         "year": 2025,
@@ -77995,7 +77995,7 @@
       "September": -3.55,
       "October": -0.78,
       "November": 3.59,
-      "December": 0.06
+      "December": -0.3
     },
     "empirical10Y": {
       "January": 0,
@@ -78029,8 +78029,8 @@
         "September": -3,
         "October": 1.45,
         "November": -10.24,
-        "December": 0,
-        "sum": -16.72
+        "December": -3.99,
+        "sum": -20.71
       },
       {
         "year": 2025,
@@ -78109,7 +78109,7 @@
       "September": -4.52,
       "October": -0.37,
       "November": 4.3,
-      "December": 1.04
+      "December": 0.24
     },
     "empirical5Y": {
       "January": 0,
@@ -78166,7 +78166,7 @@
       },
       {
         "year": 2026,
-        "value": 104.36
+        "value": 100.37
       }
     ]
   },
@@ -78186,8 +78186,8 @@
         "September": 2.57,
         "October": -25.06,
         "November": -12.48,
-        "December": 0,
-        "sum": 112.9
+        "December": 4.18,
+        "sum": 117.09
       },
       {
         "year": 2025,
@@ -78362,7 +78362,7 @@
       "September": -1.19,
       "October": -4.65,
       "November": 5.14,
-      "December": 2.53
+      "December": 2.91
     },
     "empirical10Y": {
       "January": 9.09,
@@ -78376,7 +78376,7 @@
       "September": 27.27,
       "October": 36.36,
       "November": 72.73,
-      "December": 36.36
+      "December": 45.45
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -78396,8 +78396,8 @@
         "September": 2.57,
         "October": -25.06,
         "November": -12.48,
-        "December": 0,
-        "sum": 112.9
+        "December": 4.18,
+        "sum": 117.09
       },
       {
         "year": 2025,
@@ -78476,7 +78476,7 @@
       "September": -3.46,
       "October": -2.24,
       "November": 6.58,
-      "December": -2.2
+      "December": -1.36
     },
     "empirical5Y": {
       "January": 20,
@@ -78490,7 +78490,7 @@
       "September": 40,
       "October": 40,
       "November": 80,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -78533,7 +78533,7 @@
       },
       {
         "year": 2026,
-        "value": 194.33
+        "value": 198.52
       }
     ]
   },
@@ -78553,8 +78553,8 @@
         "September": -3.28,
         "October": 4.13,
         "November": 4.56,
-        "December": 0,
-        "sum": 27.9
+        "December": 4.56,
+        "sum": 32.46
       },
       {
         "year": 2025,
@@ -78729,7 +78729,7 @@
       "September": -3.46,
       "October": -0.08,
       "November": 4.44,
-      "December": -1.69
+      "December": -1.28
     },
     "empirical10Y": {
       "January": 18.18,
@@ -78743,7 +78743,7 @@
       "September": 0,
       "October": 63.64,
       "November": 63.64,
-      "December": 18.18
+      "December": 27.27
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -78763,8 +78763,8 @@
         "September": -3.28,
         "October": 4.13,
         "November": 4.56,
-        "December": 0,
-        "sum": 27.9
+        "December": 4.56,
+        "sum": 32.46
       },
       {
         "year": 2025,
@@ -78843,7 +78843,7 @@
       "September": -4.16,
       "October": 1.42,
       "November": 8.09,
-      "December": -3.77
+      "December": -2.86
     },
     "empirical5Y": {
       "January": 40,
@@ -78857,7 +78857,7 @@
       "September": 0,
       "October": 80,
       "November": 80,
-      "December": 0
+      "December": 20
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -78900,7 +78900,7 @@
       },
       {
         "year": 2026,
-        "value": 139.36
+        "value": 143.91
       }
     ]
   },
@@ -78920,8 +78920,8 @@
         "September": -23.98,
         "October": 3.03,
         "November": -8.47,
-        "December": 0,
-        "sum": -85.55
+        "December": -28.01,
+        "sum": -113.56
       },
       {
         "year": 2025,
@@ -79096,7 +79096,7 @@
       "September": -4.53,
       "October": -4.72,
       "November": 3.89,
-      "December": -1.7
+      "December": -4.24
     },
     "empirical10Y": {
       "January": 9.09,
@@ -79130,8 +79130,8 @@
         "September": -23.98,
         "October": 3.03,
         "November": -8.47,
-        "December": 0,
-        "sum": -85.55
+        "December": -28.01,
+        "sum": -113.56
       },
       {
         "year": 2025,
@@ -79210,7 +79210,7 @@
       "September": -8.69,
       "October": -5.92,
       "November": 3.61,
-      "December": -0.71
+      "December": -6.32
     },
     "empirical5Y": {
       "January": 20,
@@ -79267,7 +79267,7 @@
       },
       {
         "year": 2026,
-        "value": -119.6
+        "value": -147.61
       }
     ]
   },
@@ -79287,8 +79287,8 @@
         "September": -1.13,
         "October": 22.33,
         "November": 4.78,
-        "December": 0,
-        "sum": 27.03
+        "December": -4.72,
+        "sum": 22.31
       },
       {
         "year": 2025,
@@ -79463,7 +79463,7 @@
       "September": -0.95,
       "October": 5.11,
       "November": 3.88,
-      "December": -0.93
+      "December": -1.36
     },
     "empirical10Y": {
       "January": 9.09,
@@ -79497,8 +79497,8 @@
         "September": -1.13,
         "October": 22.33,
         "November": 4.78,
-        "December": 0,
-        "sum": 27.03
+        "December": -4.72,
+        "sum": 22.31
       },
       {
         "year": 2025,
@@ -79577,7 +79577,7 @@
       "September": -1,
       "October": 6.86,
       "November": 5.81,
-      "December": -0.37
+      "December": -1.31
     },
     "empirical5Y": {
       "January": 20,
@@ -79634,7 +79634,7 @@
       },
       {
         "year": 2026,
-        "value": 169.53
+        "value": 164.81
       }
     ]
   },
@@ -79654,8 +79654,8 @@
         "September": -6.97,
         "October": 12.6,
         "November": 3.08,
-        "December": 0,
-        "sum": 8.95
+        "December": -2.75,
+        "sum": 6.2
       },
       {
         "year": 2025,
@@ -79830,7 +79830,7 @@
       "September": -3.59,
       "October": 2.94,
       "November": 1.03,
-      "December": -1.35
+      "December": -1.6
     },
     "empirical10Y": {
       "January": 18.18,
@@ -79864,8 +79864,8 @@
         "September": -6.97,
         "October": 12.6,
         "November": 3.08,
-        "December": 0,
-        "sum": 8.95
+        "December": -2.75,
+        "sum": 6.2
       },
       {
         "year": 2025,
@@ -79944,7 +79944,7 @@
       "September": -5.02,
       "October": 3.93,
       "November": 3.3,
-      "December": -3.29
+      "December": -3.84
     },
     "empirical5Y": {
       "January": 40,
@@ -80001,7 +80001,7 @@
       },
       {
         "year": 2026,
-        "value": 55.84
+        "value": 53.1
       }
     ]
   },
@@ -80021,8 +80021,8 @@
         "September": -7.13,
         "October": 11.03,
         "November": -2.61,
-        "December": 0,
-        "sum": 17.11
+        "December": -5.67,
+        "sum": 11.44
       },
       {
         "year": 2025,
@@ -80197,7 +80197,7 @@
       "September": -2.52,
       "October": 0.85,
       "November": 3.81,
-      "December": -1
+      "December": -1.51
     },
     "empirical10Y": {
       "January": 9.09,
@@ -80231,8 +80231,8 @@
         "September": -7.13,
         "October": 11.03,
         "November": -2.61,
-        "December": 0,
-        "sum": 17.11
+        "December": -5.67,
+        "sum": 11.44
       },
       {
         "year": 2025,
@@ -80311,7 +80311,7 @@
       "September": -4.64,
       "October": 1.59,
       "November": 4.28,
-      "December": -1.95
+      "December": -3.08
     },
     "empirical5Y": {
       "January": 20,
@@ -80368,7 +80368,7 @@
       },
       {
         "year": 2026,
-        "value": 77.87
+        "value": 72.2
       }
     ]
   },
@@ -80388,8 +80388,8 @@
         "September": 0.37,
         "October": -10.27,
         "November": 8.88,
-        "December": 0,
-        "sum": -8.73
+        "December": 4.27,
+        "sum": -4.46
       },
       {
         "year": 2025,
@@ -80564,7 +80564,7 @@
       "September": -2.45,
       "October": -1.72,
       "November": 2.95,
-      "December": -0.28
+      "December": 0.11
     },
     "empirical10Y": {
       "January": 9.09,
@@ -80578,7 +80578,7 @@
       "September": 9.09,
       "October": 18.18,
       "November": 54.55,
-      "December": 36.36
+      "December": 45.45
     },
     "bestMonth10Y": "Best M",
     "worstMonth10Y": "Worst M",
@@ -80598,8 +80598,8 @@
         "September": 0.37,
         "October": -10.27,
         "November": 8.88,
-        "December": 0,
-        "sum": -8.73
+        "December": 4.27,
+        "sum": -4.46
       },
       {
         "year": 2025,
@@ -80678,7 +80678,7 @@
       "September": -2.82,
       "October": -2.63,
       "November": 5.91,
-      "December": 0.21
+      "December": 1.07
     },
     "empirical5Y": {
       "January": 20,
@@ -80692,7 +80692,7 @@
       "September": 20,
       "October": 20,
       "November": 80,
-      "December": 20
+      "December": 40
     },
     "bestMonth5Y": "Best M",
     "worstMonth5Y": "Worst M",
@@ -80735,7 +80735,7 @@
       },
       {
         "year": 2026,
-        "value": 44.36
+        "value": 48.64
       }
     ]
   },
@@ -80755,8 +80755,8 @@
         "September": -5.2,
         "October": 9.96,
         "November": -9.63,
-        "December": 0,
-        "sum": 38.21
+        "December": -0.95,
+        "sum": 37.26
       },
       {
         "year": 2025,
@@ -80931,7 +80931,7 @@
       "September": -1.06,
       "October": 1.88,
       "November": 2.36,
-      "December": -2.32
+      "December": -2.41
     },
     "empirical10Y": {
       "January": 18.18,
@@ -80965,8 +80965,8 @@
         "September": -5.2,
         "October": 9.96,
         "November": -9.63,
-        "December": 0,
-        "sum": 38.21
+        "December": -0.95,
+        "sum": 37.26
       },
       {
         "year": 2025,
@@ -81045,7 +81045,7 @@
       "September": -3.17,
       "October": 5.18,
       "November": -0.51,
-      "December": -2.32
+      "December": -2.51
     },
     "empirical5Y": {
       "January": 40,
@@ -81102,7 +81102,7 @@
       },
       {
         "year": 2026,
-        "value": 99.01
+        "value": 98.07
       }
     ]
   },
@@ -81122,8 +81122,8 @@
         "September": -7.31,
         "October": 8.09,
         "November": -0.16,
-        "December": 0,
-        "sum": 6.63
+        "December": -3.87,
+        "sum": 2.76
       },
       {
         "year": 2025,
@@ -81298,7 +81298,7 @@
       "September": -2.16,
       "October": 2.49,
       "November": 5.26,
-      "December": -0.81
+      "December": -1.16
     },
     "empirical10Y": {
       "January": 0,
@@ -81332,8 +81332,8 @@
         "September": -7.31,
         "October": 8.09,
         "November": -0.16,
-        "December": 0,
-        "sum": 6.63
+        "December": -3.87,
+        "sum": 2.76
       },
       {
         "year": 2025,
@@ -81412,7 +81412,7 @@
       "September": -3.99,
       "October": 3.46,
       "November": 5.33,
-      "December": -0.56
+      "December": -1.34
     },
     "empirical5Y": {
       "January": 0,
@@ -81469,7 +81469,7 @@
       },
       {
         "year": 2026,
-        "value": 94.06
+        "value": 90.19
       }
     ]
   },
@@ -81489,8 +81489,8 @@
         "September": 6.56,
         "October": -11.51,
         "November": -10.28,
-        "December": 0,
-        "sum": 19.71
+        "December": -0.3,
+        "sum": 19.42
       },
       {
         "year": 2025,
@@ -81665,7 +81665,7 @@
       "September": -1.97,
       "October": 0.31,
       "November": 2.28,
-      "December": 0.03
+      "December": 0.01
     },
     "empirical10Y": {
       "January": 0,
@@ -81699,8 +81699,8 @@
         "September": 6.56,
         "October": -11.51,
         "November": -10.28,
-        "December": 0,
-        "sum": 19.71
+        "December": -0.3,
+        "sum": 19.42
       },
       {
         "year": 2025,
@@ -81779,7 +81779,7 @@
       "September": -2.2,
       "October": 0.25,
       "November": 1.57,
-      "December": 0.2
+      "December": 0.14
     },
     "empirical5Y": {
       "January": 0,
@@ -81836,7 +81836,7 @@
       },
       {
         "year": 2026,
-        "value": 186.45
+        "value": 186.15
       }
     ]
   },
@@ -81856,8 +81856,8 @@
         "September": -5.74,
         "October": 12.73,
         "November": 1.52,
-        "December": 0,
-        "sum": 16.79
+        "December": -3.39,
+        "sum": 13.41
       },
       {
         "year": 2025,
@@ -82032,7 +82032,7 @@
       "September": -2.82,
       "October": 1.3,
       "November": 2.54,
-      "December": -0.58
+      "December": -0.89
     },
     "empirical10Y": {
       "January": 9.09,
@@ -82066,8 +82066,8 @@
         "September": -5.74,
         "October": 12.73,
         "November": 1.52,
-        "December": 0,
-        "sum": 16.79
+        "December": -3.39,
+        "sum": 13.41
       },
       {
         "year": 2025,
@@ -82146,7 +82146,7 @@
       "September": -4.11,
       "October": 2.75,
       "November": 3.8,
-      "December": -1.49
+      "December": -2.17
     },
     "empirical5Y": {
       "January": 20,
@@ -82203,7 +82203,7 @@
       },
       {
         "year": 2026,
-        "value": 52.32
+        "value": 48.94
       }
     ]
   },
@@ -82223,8 +82223,8 @@
         "September": -6.76,
         "October": 10.73,
         "November": 0.58,
-        "December": 0,
-        "sum": 1.23
+        "December": -2.36,
+        "sum": -1.13
       },
       {
         "year": 2025,
@@ -82399,7 +82399,7 @@
       "September": -3.61,
       "October": 2.92,
       "November": 0.8,
-      "December": -0.76
+      "December": -0.98
     },
     "empirical10Y": {
       "January": 0,
@@ -82433,8 +82433,8 @@
         "September": -6.76,
         "October": 10.73,
         "November": 0.58,
-        "December": 0,
-        "sum": 1.23
+        "December": -2.36,
+        "sum": -1.13
       },
       {
         "year": 2025,
@@ -82513,7 +82513,7 @@
       "September": -5.9,
       "October": 2.78,
       "November": 2.58,
-      "December": -2.79
+      "December": -3.27
     },
     "empirical5Y": {
       "January": 0,
@@ -82570,7 +82570,7 @@
       },
       {
         "year": 2026,
-        "value": 58.22
+        "value": 55.86
       }
     ]
   },
@@ -82590,8 +82590,8 @@
         "September": -2.43,
         "October": 9.78,
         "November": -0.75,
-        "December": 0,
-        "sum": 15
+        "December": -2.01,
+        "sum": 12.99
       },
       {
         "year": 2025,
@@ -82766,7 +82766,7 @@
       "September": -1.57,
       "October": 0.65,
       "November": 3.33,
-      "December": -0.46
+      "December": -0.65
     },
     "empirical10Y": {
       "January": 9.09,
@@ -82800,8 +82800,8 @@
         "September": -2.43,
         "October": 9.78,
         "November": -0.75,
-        "December": 0,
-        "sum": 15
+        "December": -2.01,
+        "sum": 12.99
       },
       {
         "year": 2025,
@@ -82880,7 +82880,7 @@
       "September": -1.89,
       "October": 2.82,
       "November": 3.4,
-      "December": -1.61
+      "December": -2.01
     },
     "empirical5Y": {
       "January": 20,
@@ -82937,7 +82937,7 @@
       },
       {
         "year": 2026,
-        "value": 75.13
+        "value": 73.12
       }
     ]
   },
@@ -82957,8 +82957,8 @@
         "September": -5.7,
         "October": 8.2,
         "November": 2.91,
-        "December": 0,
-        "sum": 1.34
+        "December": -2.38,
+        "sum": -1.04
       },
       {
         "year": 2025,
@@ -83133,7 +83133,7 @@
       "September": -2.25,
       "October": 0.26,
       "November": 3.93,
-      "December": -0.53
+      "December": -0.74
     },
     "empirical10Y": {
       "January": 9.09,
@@ -83167,8 +83167,8 @@
         "September": -5.7,
         "October": 8.2,
         "November": 2.91,
-        "December": 0,
-        "sum": 1.34
+        "December": -2.38,
+        "sum": -1.04
       },
       {
         "year": 2025,
@@ -83247,7 +83247,7 @@
       "September": -3.93,
       "October": 0.61,
       "November": 4.5,
-      "December": 0.34
+      "December": -0.14
     },
     "empirical5Y": {
       "January": 20,
@@ -83304,7 +83304,7 @@
       },
       {
         "year": 2026,
-        "value": 85.8
+        "value": 83.41
       }
     ]
   },
@@ -83324,8 +83324,8 @@
         "September": -0.52,
         "October": 11.25,
         "November": -12.22,
-        "December": 0,
-        "sum": 33.23
+        "December": -0.46,
+        "sum": 32.77
       },
       {
         "year": 2025,
@@ -83500,7 +83500,7 @@
       "September": -0.29,
       "October": 2.25,
       "November": -0.5,
-      "December": -1.1
+      "December": -1.14
     },
     "empirical10Y": {
       "January": 18.18,
@@ -83534,8 +83534,8 @@
         "September": -0.52,
         "October": 11.25,
         "November": -12.22,
-        "December": 0,
-        "sum": 33.23
+        "December": -0.46,
+        "sum": 32.77
       },
       {
         "year": 2025,
@@ -83614,7 +83614,7 @@
       "September": -1,
       "October": 5.32,
       "November": -3.31,
-      "December": -1.05
+      "December": -1.14
     },
     "empirical5Y": {
       "January": 40,
@@ -83671,7 +83671,7 @@
       },
       {
         "year": 2026,
-        "value": 86.74
+        "value": 86.28
       }
     ]
   },
@@ -83691,8 +83691,8 @@
         "September": -6.7,
         "October": 8.15,
         "November": -13.78,
-        "December": 0,
-        "sum": 38.94
+        "December": -5.2,
+        "sum": 33.74
       },
       {
         "year": 2025,
@@ -83867,7 +83867,7 @@
       "September": -0.52,
       "October": 0.41,
       "November": 2.07,
-      "December": -1.89
+      "December": -2.37
     },
     "empirical10Y": {
       "January": 18.18,
@@ -83901,8 +83901,8 @@
         "September": -6.7,
         "October": 8.15,
         "November": -13.78,
-        "December": 0,
-        "sum": 38.94
+        "December": -5.2,
+        "sum": 33.74
       },
       {
         "year": 2025,
@@ -83981,7 +83981,7 @@
       "September": -4.77,
       "October": 3.89,
       "November": -0.89,
-      "December": -2.96
+      "December": -4
     },
     "empirical5Y": {
       "January": 40,
@@ -84038,7 +84038,7 @@
       },
       {
         "year": 2026,
-        "value": 118.93
+        "value": 113.73
       }
     ]
   },
@@ -84058,8 +84058,8 @@
         "September": -8.39,
         "October": 4.63,
         "November": -1.03,
-        "December": 0,
-        "sum": 26.51
+        "December": -8.08,
+        "sum": 18.43
       },
       {
         "year": 2025,
@@ -84234,7 +84234,7 @@
       "September": -5.18,
       "October": 1.27,
       "November": 10.72,
-      "December": -5.65
+      "December": -6.39
     },
     "empirical10Y": {
       "January": 0,
@@ -84268,8 +84268,8 @@
         "September": -8.39,
         "October": 4.63,
         "November": -1.03,
-        "December": 0,
-        "sum": 26.51
+        "December": -8.08,
+        "sum": 18.43
       },
       {
         "year": 2025,
@@ -84348,7 +84348,7 @@
       "September": -10.57,
       "October": 3.39,
       "November": 15.91,
-      "December": -1.79
+      "December": -3.4
     },
     "empirical5Y": {
       "January": 0,
@@ -84405,7 +84405,7 @@
       },
       {
         "year": 2026,
-        "value": 289.23
+        "value": 281.15
       }
     ]
   }
