@@ -1521,10 +1521,31 @@
         ],
         "count": 2
       }
+    },
+    "2027-01-01": {
+      "FMP": {
+        "attempts": [],
+        "count": 0
+      },
+      "ALPHA_VANTAGE": {
+        "attempts": [
+          {
+            "id": "CRM:income",
+            "at": "2027-01-01T16:40:03.185Z",
+            "status": "AVAILABLE"
+          },
+          {
+            "id": "CRM:balance",
+            "at": "2027-01-01T16:40:03.563Z",
+            "status": "PREMIUM_REQUIRED"
+          }
+        ],
+        "count": 2
+      }
     }
   },
   "cursor": {
     "FMP": 1,
-    "ALPHA_VANTAGE": 6
+    "ALPHA_VANTAGE": 7
   }
 }
