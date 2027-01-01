@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T12:30:55.157Z",
+  "generatedAt": "2027-01-01T12:58:19.736Z",
   "definition": "Present means the ticker has at least one non-empty sheet value or one SEC-derived annual value with the same metric meaning. FY counts show the number of annual SEC observations; annual values never fill or relabel TTM fields. Presence does not mean the full history is complete.",
   "source": "Google Sheets · Assets, JSON_assets, SEC_Raw, Fundamentals · SEC annual calculations",
   "universeCount": 230,
@@ -16587,7 +16587,8 @@
           "dividendYield",
           "sector",
           "category",
-          "change1d"
+          "change1d",
+          "changeYtd"
         ],
         "sec": [
           "revenue",
@@ -18179,7 +18180,8 @@
           "dividendYield",
           "sector",
           "category",
-          "change1d"
+          "change1d",
+          "changeYtd"
         ],
         "sec": [],
         "calculated": [],
@@ -33576,7 +33578,8 @@
           "dividendYield",
           "sector",
           "category",
-          "change1d"
+          "change1d",
+          "changeYtd"
         ],
         "sec": [
           "revenue",
@@ -38257,13 +38260,13 @@
           "depreciationAndAmortization": 6,
           "interestExpense": 5,
           "dilutedShares": 6,
-          "cash": 6,
-          "currentAssets": 6,
-          "currentLiabilities": 6,
-          "inventory": 6,
-          "totalAssets": 6,
-          "totalLiabilities": 6,
-          "equity": 6,
+          "cash": 5,
+          "currentAssets": 5,
+          "currentLiabilities": 5,
+          "inventory": 5,
+          "totalAssets": 5,
+          "totalLiabilities": 5,
+          "equity": 5,
           "longTermDebt": 0,
           "shortTermDebt": 0
         },
@@ -38277,7 +38280,7 @@
           "freeCashFlow": 6,
           "freeCashFlowPerShare": 6,
           "fcfCagr5y": 0,
-          "currentRatio": 6,
+          "currentRatio": 5,
           "totalDebt": 0,
           "netDebt": 0,
           "debtEquity": 0,
@@ -38287,7 +38290,7 @@
           "interestCoverage": 5,
           "operatingMargin": 6,
           "netMargin": 6,
-          "roe": 5,
+          "roe": 4,
           "roic": 0
         },
         "fundamentals": {
@@ -38310,12 +38313,12 @@
           "net_debt": 0,
           "debt_equity": 0,
           "net_debt_ebitda": 0,
-          "current_ratio": 6,
+          "current_ratio": 5,
           "interest_coverage": 5,
           "gross_margin": 6,
           "operating_margin": 6,
           "net_margin": 6,
-          "roe": 5,
+          "roe": 4,
           "roic": 0,
           "dividend_per_share": 0,
           "dividend_yield": 0,
@@ -40345,6 +40348,7 @@
           "change5d",
           "name",
           "currency",
+          "marketCap",
           "avgVolume",
           "high52",
           "low52",
